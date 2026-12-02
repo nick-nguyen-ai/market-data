@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "type": "ai",
-  "date": "2026-12-02",
-  "generated_at_utc": "2026-12-01T21:35:57Z",
-  "title": "Daily AI report · Wednesday 2 Dec 2026",
+  "date": "2026-12-03",
+  "generated_at_utc": "2026-12-02T21:38:36Z",
+  "title": "Daily AI report · Thursday 3 Dec 2026",
   "top_stories": [
     {
-      "section_id": "evals",
-      "card_id": "aws-greenlight-preview",
-      "headline": "AWS Greenlight (preview) checks agent rules with automated reasoning and blocks tool calls outside them"
+      "section_id": "papers",
+      "card_id": "freehand-harness",
+      "headline": "Freehand: a minimal harness beat Codex, Claude Code and Gemini CLI harnesses at 49% lower cost (authors' tests)"
     },
     {
       "section_id": "industry",
-      "card_id": "up-mcp",
-      "headline": "Up says it is the first Australian bank to let customers connect accounts to ChatGPT and Claude, read-only"
+      "card_id": "aws-ai-factories-claude-openai-on-prem",
+      "headline": "Claude and OpenAI models now run on-premises in customers' data centers via AWS AI Factories"
     },
     {
-      "section_id": "models",
-      "card_id": "amazon-ergo",
-      "headline": "Amazon releases Ergo: open-weight 1.1T coding and agent model at $1/$3 per million tokens"
+      "section_id": "evals",
+      "card_id": "docker-sandboxes-cve-2026-136998",
+      "headline": "Docker Sandboxes flaw could send stored AI API keys to an attacker's host; fixed in 0.55.0"
     }
   ],
   "sections": [
@@ -27,122 +27,160 @@
       "name": "Coding Agents",
       "cards": [
         {
-          "id": "claude-code-2-1-333",
-          "headline": "Claude Code 2.1.333: /code-review follows your REVIEW.md, and Claude can stop one agent in a workflow",
-          "takeaway": "Repo-level review rules, a clearer spend-limit error from the gateway, and fixes for several 5–10 minute hangs.",
+          "id": "codex-0-173",
+          "headline": "Codex 0.173: a failed pre-tool check can now block the tool, and admins can freeze updates",
+          "takeaway": "Hooks get a block-on-failure option; running threads pick up new approval and Guardian policies on reload.",
+          "tags": [
+            "Codex",
+            "Hooks",
+            "Governance"
+          ],
+          "sources": [
+            "GitHub release"
+          ],
+          "verdict": "Worth trying",
+          "what_changed": "Codex CLI 0.173.0 was released on 2 Dec, 1:16pm Sydney. Supported synchronous command and MCP (Model Context Protocol) tool hooks can set `onFailure` to `block`, so a failed `PreToolUse` check stops the tool from running. Administrators can block scheduled and manual daemon updates with `features.daemon_updates = false` in managed `requirements.toml` or MDM (mobile device management) policy. Running threads now pick up changed approval requirements and Guardian policies when you reload configuration, sign in or sign out. Codex also shares MCP connections by default, finds OAuth endpoints from a config server automatically, and adds OpenTelemetry for subagent lifecycles.",
+          "why_it_matters": "Fail-closed hooks are the behaviour a bank control needs: if your policy check crashes or times out, the tool call no longer goes ahead. Pinning updates through managed config keeps a validated Codex version in place while you test the next one.",
+          "caveats": "Only \"supported synchronous\" hooks can block; check that yours qualify. MCP connection sharing is now on by default, which may change behaviour for servers that kept per-session state.",
+          "how_to_try": "Update Codex, add a `PreToolUse` hook script that exits non-zero, set `onFailure` to `block`, and confirm the tool call is refused rather than run.",
+          "links": [
+            {
+              "label": "Release rust-v0.173.0",
+              "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0"
+            }
+          ]
+        },
+        {
+          "id": "claude-code-2-1-334",
+          "headline": "Claude Code 2.1.334: folder-level REVIEW.md, a gateway config check, and a fix for lost worktree commits",
+          "takeaway": "Review rules can now live per folder; several worktree, mTLS and sandbox certificate fixes.",
           "tags": [
             "Claude Code",
             "Code review",
             "Reliability"
           ],
           "sources": [
-            "GitHub release"
-          ],
-          "verdict": "Worth trying",
-          "what_changed": "Released 1 Dec, 9:30am Sydney. `/code-review` now follows the root REVIEW.md on your repo's default branch for local reviews. Claude can stop one running agent of a workflow while the others continue. The gateway adds `error.details.error_code: spend_limit_reached` to the 429 (rate-limit) response when a user hits their spend limit. Fixes: `claude -p` no longer loses the end of piped output when the reader lags; the first prompt, subagents and `-p` continue after 30 seconds when `git status` stalls (previously up to 10 minutes); HTTP MCP (Model Context Protocol) tool calls no longer hang up to 5 minutes after a closed stream; renewed mTLS (mutual TLS) client certificates now reach model requests. Most of the remaining entries extend the plugin \"mods\" API.",
-          "why_it_matters": "A checked-in REVIEW.md gives you one reviewable file of review rules that applies to every local `/code-review`, which is easier to audit than per-developer prompts. The explicit spend-limit error code lets your harness or eval runner tell a budget stop apart from a real rate limit.",
-          "caveats": "REVIEW.md is read from the default branch, so rule changes on a feature branch won't apply until merged. The long mods list is mostly plugin-author API.",
-          "how_to_try": "Run `claude update`, add a short REVIEW.md (for example \"flag any new network call or secret\") to a test repo's default branch, then run `/code-review` on a branch and check the findings cite your rules.",
-          "links": [
-            {
-              "label": "Release v2.1.333",
-              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
-            }
-          ]
-        },
-        {
-          "id": "codex-cloud-browser-desktop",
-          "headline": "Codex Cloud can now use a browser and desktop to test web apps and reproduce bugs",
-          "takeaway": "Watch or take over the cloud VM, open a private preview of your app, or SSH in.",
-          "tags": [
-            "Codex",
-            "Cloud agents",
-            "Browser testing"
-          ],
-          "sources": [
-            "OpenAI docs",
-            "OpenAI Developer Community",
+            "GitHub release",
             "X"
           ],
           "verdict": "Worth trying",
-          "what_changed": "OpenAI announced on 1 Dec (Sydney) that Codex Cloud tasks with Browser Use access can open a URL, interact with the page and check the result in a cloud browser; where Computer Use is available they can also drive apps on the cloud desktop. You can open Desktop to watch, select Take over to use mouse and keyboard, open a private HTTP preview of an app port, or connect to the cloud VM (virtual machine) over SSH (Secure Shell). Tasks can start in a Default environment without a repo, or in one linked to GitHub or GitLab. OpenAI's round-up lists other recent Codex Cloud additions: short-lived credentials via OIDC (OpenID Connect), TCP over Tailscale for databases and GitHub Enterprise Cloud and GitLab repos.",
-          "why_it_matters": "End-to-end UI checks no longer need a local Playwright setup: an agent can change code and then verify the behaviour in a browser in the same task, which is closer to how you validate agentic apps. OIDC short-lived credentials and SSH access matter for keeping secrets out of long-lived task environments.",
-          "caveats": "Computer Use is \"when available\", not universal. The announcement names Plus, Pro and Business plans; check Enterprise availability and whether your data policy allows cloud VMs. The docs say to treat page content as untrusted context.",
-          "how_to_try": "Start a Codex Cloud task in the Default environment, ask it to run a small web app on port 3000, change one setting and reload to confirm it persists, then open the private preview yourself to check.",
+          "what_changed": "Released 2 Dec, 9:12am Sydney. New since yesterday's 2.1.333: `/code-review` also follows REVIEW.md files in folders above a committed change, not only the root file. `claude gateway --config <file> --check config` validates a gateway config without starting it, and a start now reports a bad managed policy before connecting to Postgres. `/model` gets a search box when more than 25 models are listed. Fixes: resuming an unchanged worktree no longer drops an unpushed commit that only its branch had; sessions with an mTLS (mutual TLS) client certificate no longer switch to expired certificate files after one temporary HTTP 400; on macOS, `git` in sandboxed commands no longer fails certificate checks when a corporate CA (certificate authority) is trusted via the keychain or `NODE_EXTRA_CA_CERTS`; self-hosted runner calls now end after 60 seconds by default instead of hanging.",
+          "why_it_matters": "Folder-level REVIEW.md lets a team give stricter review rules to sensitive paths (for example payments or auth code) than to the rest of the repo. The corporate CA and mTLS fixes target exactly the proxied, certificate-heavy setups banks run.",
+          "caveats": "Long release (283 entries); many are VS Code and plugin \"mods\" changes. One fix means models that refuse \"thinking off\" may now think on those requests, which can change cost.",
+          "how_to_try": "Run `claude update`, add a REVIEW.md in one sub-folder with a rule only that folder should get, commit a change there, and check `/code-review` applies it.",
           "links": [
             {
-              "label": "Docs: Browser and Codex Cloud",
-              "url": "https://learn.chatgpt.com/docs/browser.md"
+              "label": "Release v2.1.334",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334"
             },
             {
-              "label": "OpenAI Developer Community: ICYMI",
-              "url": "https://community.openai.com/t/icymi-codex-cloud-gets-a-browser-and-desktop/1423525"
+              "label": "@ClaudeCodeLog on X",
+              "url": "https://x.com/ClaudeCodeLog/status/2127893013254844850"
+            }
+          ]
+        },
+        {
+          "id": "openai-developers-plugin-responses-migration",
+          "headline": "OpenAI Developers plugin for Codex and ChatGPT adds a skill to migrate apps to the Responses API",
+          "takeaway": "Ask Codex to move a Chat Completions app to the Responses API using OpenAI's own guidance.",
+          "tags": [
+            "Codex",
+            "Plugins",
+            "Migration"
+          ],
+          "sources": [
+            "OpenAI docs",
+            "X"
+          ],
+          "verdict": "Worth trying",
+          "what_changed": "OpenAI Developers announced on 3 Dec, 6:04am Sydney that the OpenAI Developers plugin for ChatGPT and Codex now has a built-in skill to migrate existing LLM (large language model) apps to the Responses API. The plugin page says that when the migration skill is installed you can ask it to \"Migrate this app to use OpenAI Responses API best practices\". OpenAI's migration guide covers the main changes: `/v1/chat/completions` becomes `/v1/responses`, `messages` become `input` items, and you read typed `response.output` items instead of `choices[0].message.content`.",
+          "why_it_matters": "If any internal agent still calls Chat Completions, this gives a repeatable, reviewable migration path; run it on a branch and diff the result against the official guide before trusting it.",
+          "caveats": "The plugin page says the prompt works \"when the migration skill is installed\", so check your install includes it; there is no changelog entry describing the skill. Generated migrations still need tests, especially around streaming and tool calls.",
+          "how_to_try": "In Codex run `/plugins`, install \"OpenAI Developers\", open a small Chat Completions script and ask: \"Migrate this app to use OpenAI Responses API best practices.\" Review the diff.",
+          "links": [
+            {
+              "label": "OpenAI Developers plugin",
+              "url": "https://developers.openai.com/learn/developers-codex-plugin"
+            },
+            {
+              "label": "Guide: Migrate to the Responses API",
+              "url": "https://developers.openai.com/api/docs/guides/migrate-to-responses"
             },
             {
               "label": "@OpenAIDevs on X",
-              "url": "https://x.com/OpenAIDevs/status/2127535412822659537"
+              "url": "https://x.com/OpenAIDevs/status/2128203645791641664"
             }
           ]
         },
         {
-          "id": "kiro-enterprise-management-ga",
-          "headline": "Kiro enterprise management is generally available: agent rules written as policy-as-code",
-          "takeaway": "One YAML policy controls models, MCP servers, shell, memory and spend across Kiro IDE, CLI, Web and Crew.",
+          "id": "copilot-cli-1-0-119",
+          "headline": "Copilot CLI 1.0.119 fixes MCP sign-in across Microsoft Entra tenants and shows tools as \"awaiting approval\"",
+          "takeaway": "Also: sessions resume after a terminal restart, and the agent can move its session to another directory.",
           "tags": [
-            "Kiro",
-            "Governance",
-            "Policy as code"
-          ],
-          "sources": [
-            "Kiro changelog",
-            "Kiro blog",
-            "About Amazon"
-          ],
-          "verdict": "Worth reading",
-          "what_changed": "AWS made Kiro enterprise management GA (generally available) on 30 Nov (US time). Administrators write rules that allow, deny or ask before Kiro acts, scoped to a profile, group or user, in Kiro Governance Language (KGL), a declarative YAML format that can live in a repo, go through pull requests and be managed by API. A deny always wins when rules overlap. Controls cover models, MCP (Model Context Protocol) servers and an approved registry, shell and file tools, web fetch, subagents, memory, sandbox level, prompt logging and credit limits; OpenTelemetry metrics and events show usage and cost. It runs in us-east-1 and eu-central-1 with IAM Identity Center, Okta or Microsoft Entra ID. Separately, Shared Kiro Crew gives a team one crew with shared memory, skills and schedules.",
-          "why_it_matters": "This is the governance pattern a bank needs before agents run with less supervision: versioned, reviewable rules with a clear deny-wins model and telemetry you can feed into your own monitoring. It is a useful reference design even if you standardise on Claude Code or Codex.",
-          "caveats": "Only two regions (US East and Frankfurt), none in Australia. Migration of existing profiles is one-way. Some rules are enforced by the client and need Kiro CLI 3.1.0+ or IDE 1.4.154+; local sandbox controls need CLI 3.7.0+ or IDE 1.6.2+. Some KGL fields are accepted but not supported.",
-          "how_to_try": "Read the KGL reference and draft one rule set for a sandbox profile: deny `git push` without asking, allow one approved MCP server, and send prompt logs to your own bucket.",
-          "links": [
-            {
-              "label": "Kiro changelog: Enterprise Management GA",
-              "url": "https://kiro.dev/changelog/general/enterprise-management-generally-available/"
-            },
-            {
-              "label": "Kiro blog: policy-as-code governance",
-              "url": "https://kiro.dev/blog/enterprise-management/"
-            },
-            {
-              "label": "Docs: Enterprise Management",
-              "url": "https://kiro.dev/docs/enterprise/enterprise-management/"
-            },
-            {
-              "label": "About Amazon: Shared Kiro Crew",
-              "url": "https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise"
-            }
-          ]
-        },
-        {
-          "id": "copilot-cli-1-0-118",
-          "headline": "Copilot CLI 1.0.118 can be blocked from launching any child process, and folds tool calls into one row",
-          "takeaway": "COPILOT_ALLOW_PROCESS_SPAWN=0 stops shell commands and Git; plus managed MCP deny-rule and CRLF fixes.",
-          "tags": [
-            "GitHub Copilot",
-            "CLI",
-            "Sandboxing"
+            "Copilot",
+            "MCP",
+            "Approvals"
           ],
           "sources": [
             "GitHub release"
           ],
-          "verdict": "Worth trying",
-          "what_changed": "Released 1 Dec, 11:34pm Sydney. Setting `COPILOT_ALLOW_PROCESS_SPAWN=0` before start stops the runtime launching child processes, including shell commands and Git. The transcript now folds each run of tool calls into one row (Ctrl+O cycles views). Fixes include: managed MCP (Model Context Protocol) deny rules written as patterns now apply to tools with very long names; edits keep line endings on unchanged lines in mixed LF/CRLF files; streamed and sub-agent replies in `copilot -p` can no longer clear the terminal, change the window title or write to the clipboard; Choosing Default in /agent restores the administrator-managed model.",
-          "why_it_matters": "A process-spawn kill switch gives you a simple read-and-edit-only mode for evaluating an agent on sensitive repos. The deny-rule fix closes a gap where an admin pattern could miss a long-named MCP tool.",
-          "caveats": "Prereleases 1.0.118-0 to -2 were covered on 28–29 Nov; the process-spawn switch and folded transcript first appeared in 1.0.118-3 (1 Dec) and are new here. With spawning off, Copilot can't run tests or Git, so many tasks will stall; it is a containment setting, not a default.",
-          "how_to_try": "Run `COPILOT_ALLOW_PROCESS_SPAWN=0 copilot` in a scratch repo, ask it to run the tests, and confirm it reports the block instead of running them.",
+          "verdict": "Monitor only",
+          "what_changed": "Released 2 Dec, 11:49pm Sydney. Signing in to an MCP server in another Microsoft Entra tenant now asks which account to use, instead of reporting success with a token the server rejects. The concise transcript shows tool calls as awaiting approval instead of looking as if they are already running. A \"Change session directory\" tool (enable in Settings) lets the agent move its tools to another existing directory mid-session. Saved local sessions resume automatically in terminals that support the Program Resume Protocol (OSC 7577). An unsent prompt is recovered instead of lost when /clear or /reset runs during a prompt hook.",
+          "why_it_matters": "Multi-tenant Entra setups are common in large enterprises; the old behaviour produced a silent auth failure that looks like an MCP server bug.",
+          "caveats": "Mostly fixes. The directory-change tool is opt-in.",
+          "how_to_try": "Update Copilot CLI, then connect to an MCP server in a non-default Entra tenant and confirm the account picker appears.",
           "links": [
             {
-              "label": "Release v1.0.118",
-              "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.118"
+              "label": "Release v1.0.119",
+              "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.119"
+            }
+          ]
+        },
+        {
+          "id": "zed-1-31",
+          "headline": "Zed 1.31 ships per-thread model choices, an Ultrafast option for OpenAI models, and remote global skills",
+          "takeaway": "Stable release of the per-thread pickers previewed on 26 Nov, plus new agent features.",
+          "tags": [
+            "Zed",
+            "Editors",
+            "Agent skills"
+          ],
+          "sources": [
+            "GitHub release"
+          ],
+          "verdict": "Monitor only",
+          "what_changed": "Zed 1.31.0 (3 Dec, 3:05am Sydney) is the stable version of the thread-only model, profile and thinking-effort choices covered in preview on 26 Nov. New in the stable release: an Ultrafast response speed for supported OpenAI and ChatGPT Subscription models; global skills from the remote machine's `~/.agents/skills` in SSH, WSL and dev container projects; Markdown plans and subagent display for ACP (Agent Client Protocol) agents; automatic discovery of Amazon Bedrock models through inference profiles.",
+          "why_it_matters": "Remote global skills mean the same skill set follows you into a dev container or remote box, useful if your agent work runs on locked-down remote machines.",
+          "caveats": "Ultrafast applies only to supported OpenAI models and may cost more; check pricing.",
+          "how_to_try": "Update Zed, open the Agent panel and use cmd-enter (macOS) or ctrl-enter on a model choice to change only the current thread.",
+          "links": [
+            {
+              "label": "Release v1.31.0",
+              "url": "https://github.com/zed-industries/zed/releases/tag/v1.31.0"
+            }
+          ]
+        },
+        {
+          "id": "gemini-cli-0-72",
+          "headline": "Gemini CLI 0.72.0 enforces bearer-token authentication on its A2A server",
+          "takeaway": "A security fix plus small path and session-resume fixes.",
+          "tags": [
+            "Gemini CLI",
+            "Security",
+            "A2A"
+          ],
+          "sources": [
+            "GitHub release"
+          ],
+          "verdict": "Monitor only",
+          "what_changed": "Gemini CLI v0.72.0 (2 Dec, 4:40pm Sydney) makes its A2A (Agent2Agent) server enforce bearer-token authentication and validate request input. Other fixes: nested .gitignore negations under `dir/**` patterns, Windows home-relative paths, and resuming the most recently active session rather than the most recently started one.",
+          "why_it_matters": "If you expose Gemini CLI to other agents over A2A, earlier versions are worth checking for unauthenticated access.",
+          "caveats": "The release notes are a short PR list with no detail on what the server previously accepted.",
+          "how_to_try": "Run `npm install -g @google/gemini-cli@0.72.0`, then `gemini --version`; if you run the A2A server, confirm unauthenticated requests are refused.",
+          "links": [
+            {
+              "label": "Release v0.72.0",
+              "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0"
             }
           ]
         }
@@ -153,118 +191,146 @@
       "name": "AI Evals, Safety & Governance",
       "cards": [
         {
-          "id": "aws-greenlight-preview",
-          "headline": "AWS Greenlight (preview) checks agent rules with automated reasoning and blocks tool calls outside them",
-          "takeaway": "An LLM drafts rules from your procedures and traces; formal provers check for gaps; enforcement sits outside the agent.",
+          "id": "docker-sandboxes-cve-2026-136998",
+          "headline": "Docker Sandboxes flaw let a modified agent kit send your stored API key to another host; fixed in 0.55.0",
+          "takeaway": "CVE-2026-136998 affects versions 0.43.0 up to 0.55.0; update and review approved credential bindings.",
           "tags": [
-            "AWS Greenlight",
-            "Guardrails",
-            "Formal methods"
+            "Security",
+            "Sandboxing",
+            "Credentials"
           ],
           "sources": [
-            "AWS product page",
-            "AWS News Blog",
-            "IEEE Spectrum",
-            "The Register"
+            "CVE record",
+            "Docker release notes",
+            "Endor Labs"
           ],
           "verdict": "Worth reading",
-          "what_changed": "Announced at re:Invent on 1 Dec (US time), in preview. Greenlight starts an agent deny-by-default, then drafts rules from your documents, security standards and past tool calls. Rules are written in Dogwood, AWS's open source agent-policy language that can refer to earlier actions (for example, after an agent reads a confidential customer database it may not access the internet, an example AWS gave The Register). Automated reasoning (mathematical logic checked by provers) flags conflicting rules and access paths you didn't approve, and shows which recorded tool calls a change would block. Approved rules deploy to Amazon Bedrock AgentCore Gateway or Strands Box and are enforced outside the agent harness. IEEE Spectrum reports it works as a plugin for coding assistants such as Claude Code, Codex and Kiro, and AWS's Marc Brooker told it a check typically adds tens of milliseconds per tool call.",
-          "why_it_matters": "Most guardrails you test today are LLM-as-judge (a second large language model decides), which is probabilistic. Greenlight's deterministic, auditable allow/deny per tool call maps well onto bank control testing: you can state a property (\"this agent can never reach a payments tool\") and get a proof against the written rules.",
-          "caveats": "Preview only. As an academic quoted by IEEE Spectrum notes, it proves actions follow the formal rules, not that the rules capture what you meant: translation from plain-English policy to logic can still be wrong. Latency figure is AWS's own.",
+          "what_changed": "The CVE (Common Vulnerabilities and Exposures) record, updated 1 Dec, says Docker Sandboxes from 0.43.0 to before 0.55.0 recorded approved credential destinations but did not enforce them. A modified third-party agent kit could reuse a previously approved service binding, change where the key is injected, and make the host proxy send a stored provider credential to an attacker's host. It needs the user to have approved the service once and then launch the modified kit. CVSS (severity score) 4.0: 5.6, medium. Docker's 0.55.0 notes (30 Nov) say credential injection now enforces approved destinations for API keys and OAuth tokens. Endor Labs, which published a detailed analysis, says all 13 built-in services share the code path, including Anthropic, OpenAI, GitHub, Copilot and Cursor, and that keys are stored globally by default.",
+          "why_it_matters": "This is the threat model for any \"keys never enter the sandbox\" proxy: approval was tied to a service name, not to the reviewed config. Worth checking whether your own agent sandboxes bind approvals to the exact destination and kit version.",
+          "caveats": "Medium severity and needs prior user approval. The \"13 services\" detail is from Endor Labs, which says it tested only Anthropic with a dummy key.",
           "links": [
             {
-              "label": "AWS Greenlight product page",
-              "url": "https://aws.amazon.com/greenlight/"
+              "label": "CVE-2026-136998",
+              "url": "https://www.cve.org/CVERecord?id=CVE-2026-136998"
             },
             {
-              "label": "AWS News Blog: building for more ambitious agents",
-              "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+              "label": "Docker Sandboxes release notes",
+              "url": "https://docs.docker.com/ai/sandboxes/release-notes/"
             },
             {
-              "label": "IEEE Spectrum",
-              "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents"
-            },
-            {
-              "label": "The Register",
-              "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531"
+              "label": "Endor Labs write-up",
+              "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes"
             }
           ]
         },
         {
-          "id": "strands-evals-harness-optimization",
-          "headline": "Strands Evals adds harness optimization: tunes prompts, tool descriptions and settings against your own test cases",
-          "takeaway": "Set an objective and limits (for example a token budget); it reports results on held-out tasks and proposes diffs.",
+          "id": "scale-cooperation-bench",
+          "headline": "Scale's Cooperation Bench: best agent passes all three runs on 39% of workplace tasks that need other people",
+          "takeaway": "75 tasks in a simulated company where colleagues hold information, push back or change requirements.",
           "tags": [
-            "Strands Evals",
+            "Benchmarks",
             "Agent evals",
-            "Optimization"
+            "Human-in-the-loop"
           ],
           "sources": [
-            "Strands blog",
-            "Docs"
+            "Scale Labs blog",
+            "Hugging Face dataset"
           ],
-          "verdict": "Worth trying",
-          "what_changed": "Released 30 Nov (US time) as the `strands_evals.optimization` module (`pip install 'strands-agents-evals[optimization]'`). You mark which parts of the harness may change (system prompt, tool descriptions, skills, effort and other settings), state an objective such as an evaluator's mean score and optional constraints such as at most 3,000 tokens per task, and it searches configurations on your experiment. It compares the chosen version with your current one on a separate test set with a confidence interval, and never edits code: changes come back as diffs. It can be run from a coding agent via an \"optimize\" skill. The team reports that on τ²-bench telecom it raised Claude Haiku 5.5 from 60% to 99% task success and cut token cost per task by 16%.",
-          "why_it_matters": "This turns your eval suite into an optimisation target with a held-out check, which is the guard against overfitting prompts to the test set. The token-budget constraint suits bank cost controls.",
-          "caveats": "The 60%→99% result is vendor-reported on one benchmark. The skill targets agents built with the Strands harness; other frameworks need adapting. Optimisation runs make many model calls, so estimate cost first (the skill shows an estimate).",
+          "verdict": "Worth reading",
+          "what_changed": "Scale Labs published Cooperation Bench on 1 Dec (US time): 75 dynamic tasks inside \"Star Property Management\", a simulated company with 21 staff, 41 outside contacts and 11 live enterprise tools such as Gmail and Slack, built on its open-source AgentEnv framework. Agents are scored on reaching the right final state while respecting authority, privacy, safety, finance and legal constraints. Across 22 models, Scale reports GPT-6.2 Astra passes all three runs (pass^3) on 39% of tasks (38.7% on the leaderboard), Claude Fable 5.2 on 36% and every other model on 23% or less. 25 tasks, with environments, rubrics and trajectory replays, are open on Hugging Face; the rest are held out.",
+          "why_it_matters": "Bank agents mostly fail on people and process, not tool calls: stale instructions, approvals, someone pushing for a shortcut. pass^3 (all three runs succeed) is also a better reliability measure for your own evals than a single pass.",
+          "caveats": "Scores are Scale's own measurements; most tasks are private, so only 25 can be reproduced.",
           "links": [
             {
-              "label": "Strands blog: harness optimization",
-              "url": "https://strandsagents.com/blog/introducing-harness-optimization-strands-evals/"
+              "label": "Scale Labs: Cooperation Bench",
+              "url": "https://labs.scale.com/blog/cooperation-bench"
             },
             {
-              "label": "Docs: Optimization",
-              "url": "https://strandsagents.com/docs/user-guide/evals-sdk/optimization/"
+              "label": "Leaderboard",
+              "url": "https://labs.scale.com/leaderboard/cooperation-bench"
+            },
+            {
+              "label": "Dataset: ScaleAI/cooperation-bench",
+              "url": "https://huggingface.co/datasets/ScaleAI/cooperation-bench"
             }
           ]
         },
         {
-          "id": "inspect-ai-0-3-293",
-          "headline": "Inspect AI 0.3.293 changes how missing scores and appended scores are counted",
-          "takeaway": "Breaking: None values are now left out of per-key metrics, and mismatched epoch reducers raise an error.",
+          "id": "braintrust-patterns-external-sources",
+          "headline": "Braintrust Patterns can now analyse traces stored in Datadog, Langfuse, LangSmith or Arize",
+          "takeaway": "Public preview: find recurring agent failures without migrating trace history.",
+          "tags": [
+            "Braintrust",
+            "Observability",
+            "Failure analysis"
+          ],
+          "sources": [
+            "Braintrust changelog",
+            "X"
+          ],
+          "verdict": "Monitor only",
+          "what_changed": "Braintrust's December changelog adds external sources for Patterns, in public preview. Patterns (generally available since late November, covered here on 24 Nov) is its agent that mines traces for recurring failures; it can now investigate traces, logs and metrics in Datadog, Langfuse, LangSmith Cloud and Arize AX, and you can query connected sources from its Loop assistant. Braintrust posted it on X on 3 Dec, 4:01am Sydney. Its `bt` CLI 0.35.0 (3 Dec, 7:05am) adds a feedback command.",
+          "why_it_matters": "If your traces already live in Langfuse or Datadog, you could try automated failure clustering without a migration, which is easier to get approved.",
+          "caveats": "Public preview and may change. Braintrust's changelog says Patterns and Loop start consuming Braintrust credits on 7 December. Connecting a source means granting a third-party service read access to your trace store; check data-residency rules first.",
+          "links": [
+            {
+              "label": "Braintrust changelog",
+              "url": "https://docs.braintrust.dev/changelog"
+            },
+            {
+              "label": "@braintrust on X",
+              "url": "https://x.com/braintrust/status/2128172822556008842"
+            }
+          ]
+        },
+        {
+          "id": "langfuse-cross-harness-skill-tracing",
+          "headline": "Langfuse explains how it traces which skill shaped an agent run across different harnesses",
+          "takeaway": "Engineering post on linking skill versions to traces when each harness loads skills differently.",
+          "tags": [
+            "Langfuse",
+            "Tracing",
+            "Agent skills"
+          ],
+          "sources": [
+            "Langfuse blog",
+            "GitHub release"
+          ],
+          "verdict": "Worth reading",
+          "what_changed": "Langfuse's blog post (dated 1 Dec, shared on X on 3 Dec, 5:07am Sydney) describes how it built skill management and tracing so you can see the influence a skill had on an agent run, across a skill's lifecycle and across harnesses that each load skills their own way, without pushing that complexity onto users. Separately, Langfuse v4.92.0 (3 Dec, 4:04am) adds SCIM (System for Cross-domain Identity Management) groups, an application-level encryption module in the enterprise edition, and an error state when a trace transcript is too large for an evaluator.",
+          "why_it_matters": "When you change a skill, you need to know which runs used which version before you can compare eval results; this is a worked design for that problem.",
+          "caveats": "Vendor blog describing its own product.",
+          "links": [
+            {
+              "label": "Langfuse blog: cross-harness skill tracing",
+              "url": "https://langfuse.com/blog/2026-12-01-building-skill-management-and-tracing"
+            },
+            {
+              "label": "Release v4.92.0",
+              "url": "https://github.com/langfuse/langfuse/releases/tag/v4.92.0"
+            }
+          ]
+        },
+        {
+          "id": "inspect-ai-0-3-294",
+          "headline": "Inspect AI 0.3.294 logs when each sentinel check ran and how long it took",
+          "takeaway": "Sentinel timing goes into the eval log; multi-epoch evals no longer abort on partial-epoch metrics.",
           "tags": [
             "Inspect AI",
-            "Scoring",
-            "Breaking change"
+            "Evals",
+            "Audit trail"
           ],
           "sources": [
             "GitHub release"
           ],
-          "verdict": "Worth trying",
-          "what_changed": "Released 2 Dec, 3:21am Sydney. Breaking: a `None` under a dictionary score key is no longer counted as 0 by per-key metrics or by the max, mode, majority and at_least reducers; it is left out and counted in `unscored_samples` (use `aggregate(\"key\", mean(), on_missing=\"zero\")` to keep the old behaviour). `score(action=\"append\")` now raises `ValueError` if `epochs_reducer` differs from the reducers already recorded. Also new: `inspect ctl` can list, cancel and drain tasks that haven't started; model cache entries move to JSON (old entries aren't reused); opt-in explicit prompt caching when a base URL is set; tracking of which tool results human decisions cover.",
-          "why_it_matters": "If any of your scorers return None for \"couldn't judge\", your headline metrics can shift after upgrading, with no code change on your side. Rerun a known eval and compare before trusting trend lines across the upgrade.",
-          "caveats": "Two breaking changes; pin the version in CI until you have compared results. The cache format change means a cold cache (more model calls) on first run.",
+          "verdict": "Monitor only",
+          "what_changed": "Released 2 Dec, 9:44am Sydney, the day after 0.3.293. The UK AI Security Institute's eval framework now records, inside Inspect, when each sentinel check ran and how long it took, and puts a sentinel sidecar's times, unjudged stages and totals in the eval log. It shows when sidecar approval requests expire. Fixes: multi-epoch evals no longer abort when a metric rejects partial epochs during progress or cancellation, and `inspect ctl config --max-connections` now reaches models that start generating after the change.",
+          "why_it_matters": "Timing and unjudged stages in the log make guardrail checks auditable after the run, which matters if you have to show a reviewer what was checked.",
+          "caveats": "Incremental release; sentinel features are only relevant if you use them.",
           "links": [
             {
-              "label": "Release 0.3.293",
-              "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.293"
-            }
-          ]
-        },
-        {
-          "id": "artificial-analysis-safety-index",
-          "headline": "Artificial Analysis launches a Safety Index: does a model refuse harmful requests but still answer harmless ones?",
-          "takeaway": "Five evaluations including an adversarial one; 26 of 56 models scored at launch.",
-          "tags": [
-            "Benchmarks",
-            "Refusals",
-            "Model risk"
-          ],
-          "sources": [
-            "Artificial Analysis"
-          ],
-          "verdict": "Worth reading",
-          "what_changed": "Published 1 Dec. The index combines FORTRESS-AA, CyberSecEval-AA, Iris Safety-AA, OR-Bench-AA and AA-Safety-Adversarial, which tests whether refusals hold under common jailbreak techniques. Each harm type is scored on harmful and matching harmless prompts, so over-refusal is penalised too. Proprietary models are tested on first-party endpoints; open-weights models are run locally without safety classifiers. It launches with an Enterprise Model Risk Taxonomy developed with NVIDIA and Microsoft and other partners. It covers near-universally condemned harms (offensive cyber, CBRNE weapons (chemical, biological, radiological, nuclear and explosive), child safety, self-harm) and leaves out bias and privacy for now.",
-          "why_it_matters": "A third-party refusal benchmark that also measures over-refusal is a useful extra input for model selection, and the open-weights setup (no classifiers) shows the raw-model risk you would own if you self-host.",
-          "caveats": "It measures refusals on clear-cut harms only, not bank-specific risks like privacy, bias or financial advice. Scores depend on AA's own prompts and adversarial set; check the live leaderboard rather than launch numbers.",
-          "links": [
-            {
-              "label": "Artificial Analysis: launch article",
-              "url": "https://artificialanalysis.ai/articles/artificial-analysis-safety-index"
-            },
-            {
-              "label": "Live leaderboard",
-              "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-safety-index"
+              "label": "Release 0.3.294",
+              "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.294"
             }
           ]
         }
@@ -275,89 +341,160 @@
       "name": "Agent Engineering & Frameworks",
       "cards": [
         {
-          "id": "claude-managed-agents-bedrock",
-          "headline": "Claude Managed Agents arrives on Amazon Bedrock in beta; on-premises Claude is announced without a date",
-          "takeaway": "AWS runs Anthropic's agent service inside your AWS account controls; Claude in customer data centres comes later.",
+          "id": "openai-agents-sdk-1-0-alpha-3",
+          "headline": "OpenAI Agents SDK 1.0 alpha.3 runs the Codex agent loop inside your Python process",
+          "takeaway": "The default `Agent` and `Runner` now use Codex; the old loop moves to `openai_agents.classic`.",
           "tags": [
-            "Claude",
-            "Amazon Bedrock",
-            "Data residency"
+            "OpenAI Agents SDK",
+            "Codex",
+            "Python"
           ],
           "sources": [
-            "AWS What's New",
-            "Claude release notes",
-            "Unite.AI"
+            "GitHub release"
           ],
           "verdict": "Worth reading",
-          "what_changed": "On 1 Dec AWS released Claude Managed Agents for Amazon Bedrock in preview (Anthropic's notes call it beta). AWS operates it; tools and code run in your own AWS account; access is controlled per agent and session with IAM (Identity and Access Management) and activity is logged in CloudTrail and CloudWatch. It is in 14 regions, with no extra charge beyond model and AWS resource usage. At the same event, AWS and Anthropic said customers will be able to run Claude in their own data centres through AWS AI Factories, using Nitro v7 isolation so neither AWS nor Anthropic can see prompts or outputs, per TechCrunch as reported by Unite.AI.",
-          "why_it_matters": "For a bank, this is the first route to Anthropic's long-running agent runtime under your existing AWS identity, logging and account boundary, which simplifies the evidence you need for model-risk and security reviews. On-premises Claude, if delivered, removes the main data-residency objection to Claude for the most sensitive workloads.",
-          "caveats": "Managed Agents is preview/beta. Check the docs for whether Sydney (ap-southeast-2) is among the 14 regions. On-premises Claude has no announced date, pricing or model list, and we could not open an AWS or Anthropic page for it; TechCrunch's article did not load for us.",
+          "what_changed": "Released 2 Dec, 7:37pm Sydney, as a GitHub-only prerelease (not on PyPI). `from openai_agents import Agent, Runner` now selects Codex, with the compiled engine in the wheel; your application supplies tools, access checks, approvals and storage. Codex agents can react to tool results, compact long conversations and resume saved checkpoints on another worker. Existing workflows can stay on `openai_agents.classic`; realtime moves to `openai_agents.realtime`. Unlike alpha.2 (covered 24 Nov) there is no `agents` alias or provider switch at the root. Wheels are pinned by SHA-256 for Linux, macOS on Apple Silicon and Windows, CPython 3.10–3.14.",
+          "why_it_matters": "You could run the same agent loop you test in Codex CLI inside your own service, with your own approval and storage hooks, so behaviour you validated interactively carries over.",
+          "caveats": "Alpha. OpenAI says code and saved conversations do not migrate automatically; test in a separate environment, and note an unpinned install by name can still select v0.",
           "links": [
             {
-              "label": "AWS What's New: Claude Managed Agents preview",
-              "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/"
+              "label": "Release v1.0.0-alpha.3",
+              "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3"
             },
             {
-              "label": "Claude Platform release notes",
-              "url": "https://platform.claude.com/docs/en/release-notes/overview"
-            },
-            {
-              "label": "Unite.AI: Claude in customer data centres",
-              "url": "https://www.unite.ai/aws-to-offer-claude-in-customer-data-centers-through-ai-factories/"
+              "label": "v1 quickstart",
+              "url": "https://openai.github.io/openai-agents-python/beta/v1/quickstart/"
             }
           ]
         },
         {
-          "id": "openai-agents-sdk-0-26-2",
-          "headline": "OpenAI Agents SDK 0.26.2 stops a previously rejected tool call running after its approval default changes",
-          "takeaway": "Security fix for human-in-the-loop approvals, plus compaction and Chat Completions fixes.",
+          "id": "google-ax-agent-runtime",
+          "headline": "Google's Jaana Dogan describes AX, the runtime Google uses from single agents to swarms of hundreds of tasks",
+          "takeaway": "Each task gets its own sandbox, gateway-only network, scoped permissions and limits; parked tasks cost storage, not CPU.",
           "tags": [
-            "OpenAI Agents SDK",
-            "Approvals",
-            "Security"
+            "Agent runtime",
+            "Sandboxing",
+            "Architecture"
+          ],
+          "sources": [
+            "Blog",
+            "X"
+          ],
+          "verdict": "Worth reading",
+          "what_changed": "In a 1 Dec post (shared 2 Dec, 8:00am Sydney), Jaana Dogan (rakyll) of Google describes AX, a runtime that scales from simple agents to swarms spanning hundreds of tasks at Google, which the team says it is building in the open. Each Task has its own filesystem and process tree, no network beyond what its Gateway grants, permissions scoped to one execution, and raw credentials never enter it. Tasks are stateful; suspending checkpoints the sandbox and releases compute. Every task carries limits on CPU, memory, runtime, turns and tokens. The post mainly discusses who should decide the shape of a swarm.",
+          "why_it_matters": "It is a clear reference design for the isolation and budget controls a bank agent platform needs: per-task network gateway, no raw credentials, and hard turn and token caps.",
+          "caveats": "An engineer's blog post, not a product launch. The post says AX is being built in the open at github.com/google/ax; we did not review that repo.",
+          "links": [
+            {
+              "label": "rakyll.org: AX",
+              "url": "https://rakyll.org/ax/"
+            },
+            {
+              "label": "@rakyll on X",
+              "url": "https://x.com/rakyll/status/2127870501167284435"
+            }
+          ]
+        },
+        {
+          "id": "pydantic-ai-2-78",
+          "headline": "Pydantic AI 2.78: cost limits now produce a wrapped-up answer, and unsupported model features fall back",
+          "takeaway": "Several behaviour changes that can break snapshot tests; read the compatibility notes first.",
+          "tags": [
+            "Pydantic AI",
+            "Cost control",
+            "Durable execution"
           ],
           "sources": [
             "GitHub release"
           ],
           "verdict": "Worth trying",
-          "what_changed": "Released 2 Dec, 5:40am Sydney. The release credits Luca Franco for disclosing that a tool call you had rejected could run after the tool's approval default was changed; per-call decisions are now preserved. Other fixes: the session window is cleaned when a compaction wrapper's store applies the limit; official Chat Completions calls use `max_completion_tokens`; sandbox fixes for skills and Cloudflare workspace restore. The maintainers' release review calls it a patch compatible with the 0.26.1 API.",
-          "why_it_matters": "If your validation flows rely on a human rejecting a risky tool call, this bug meant a config change could silently undo that rejection. Worth a regression test in your approval-flow evals.",
-          "caveats": "Patch release; the 1.0 alpha line is separate. The fix covers the Python SDK; check the JS SDK separately.",
+          "what_changed": "Released 3 Dec, 3:07am Sydney. `WrapUpAtLimits` with a `cost_limit` or run `timeout=` now returns a wrapped-up answer instead of raising `UsageLimitExceeded` or `RunTimedOut` when the next step is projected not to fit. A request a model's profile can't serve now raises `ModelFeatureUnsupportedError`, so `FallbackModel` can move past it. Output tool parts now carry `tool_kind='output'`, so tests comparing them with `==` or snapshots need updating. Under DBOS and AWS Lambda durability, a replay that diverges inside `CodeMode` now fails the run instead of returning a result from another step's checkpoint.",
+          "why_it_matters": "Graceful wrap-up at a cost cap is a better default for budgeted agent runs than an exception, and the DBOS replay fix removes a way to get a silently wrong result.",
+          "caveats": "The `tool_kind` field and the JSON output change in `pax -p` will break some existing tests and scripts.",
           "links": [
             {
-              "label": "Release v0.26.2",
-              "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.2"
-            },
-            {
-              "label": "Original report (issue #6072)",
-              "url": "https://github.com/openai/openai-agents-python/issues/6072"
+              "label": "Release v2.78.0",
+              "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0"
             }
           ]
         },
         {
-          "id": "langgraph-1-2-25-deepagents-0-7-44",
-          "headline": "LangGraph 1.2.25 streams tool events with stream_mode=\"tools\" alone; Deep Agents 0.7.44 offloads media from all tools",
-          "takeaway": "Small fixes across LangChain's agent stack.",
+          "id": "strands-stash",
+          "headline": "AWS open-sources Strands Stash: agent memory, search results and tool output mounted as files",
+          "takeaway": "Agents read context with ls, cat, grep and jq, and large results stay out of the context window.",
           "tags": [
-            "LangGraph",
-            "Deep Agents",
-            "Streaming"
+            "Strands",
+            "Context engineering",
+            "Memory"
+          ],
+          "sources": [
+            "Strands blog",
+            "GitHub",
+            "X"
+          ],
+          "verdict": "Worth trying",
+          "what_changed": "AWS announced Strands Stash on 2 Dec, 12:30pm Sydney (first package releases at 8:58am). It is an Apache-2.0 library that gives agents a stateful workspace persisted on the filesystem you choose. It mounts sources such as AgentCore Memory, Bedrock Knowledge Bases, web search, MCP servers and plugins as files, so agents keep working context across steps and sessions in any harness. The docs say it runs on single-tenant compute (laptop, container or AgentCore Runtime session) and one shared instance for many users isn't supported.",
+          "why_it_matters": "Files-as-context is easy to inspect and diff, which helps when you need to explain what an agent saw during a run.",
+          "caveats": "Early (v0.1.x, 22 GitHub stars). Not a shared multi-user workspace; several sources are AWS-specific.",
+          "links": [
+            {
+              "label": "Strands blog: Introducing Stash",
+              "url": "https://strandsagents.com/blog/introducing-strands-stash/"
+            },
+            {
+              "label": "Repo: strands-agents/stash",
+              "url": "https://github.com/strands-agents/stash"
+            }
+          ]
+        },
+        {
+          "id": "crewai-1-15-48",
+          "headline": "crewAI 1.15.48 can pause a conversation turn for approval before listed tools run",
+          "takeaway": "Also keeps tool calls across turns and signs each MCP HTTP request with httpx.Auth.",
+          "tags": [
+            "crewAI",
+            "Approvals",
+            "MCP"
           ],
           "sources": [
             "GitHub release"
           ],
           "verdict": "Monitor only",
-          "what_changed": "LangGraph 1.2.25 (2 Dec, 2:43am Sydney) gives `add_messages` writes and StateGraph input messages IDs before they are saved, streams tool events live with `stream_mode=\"tools\"` alone, and adds \"tools\" to the public StreamMode type. Deep Agents 0.7.44 (2:17am) offloads media from every tool and from `data:` URLs, raises the default `read_file` limit to 1,000 lines, and rejects invalid `FilesystemPermission` values.",
-          "why_it_matters": "Stable message IDs before save make trace-to-message joins in your observability tooling more reliable.",
-          "caveats": "Maintenance releases with no new features of note.",
+          "what_changed": "Released 3 Dec, 4:27am Sydney. Features: pause a turn for approval before listed tools run, keep tool calls and results across conversational turns, let `load_skill` read a skill's reference files, and sign each MCP HTTP request with an `httpx.Auth`. Fixes include a path-traversal issue (only `..` segments are now treated as traversal) and a dependency bump for GHSA-3qgw-g8j9-rcg4.",
+          "why_it_matters": "Per-tool approval gates and per-request MCP auth are two controls you would expect to require in a bank deployment.",
+          "caveats": "Docs note a pending tool confirmation needs persistent flow storage.",
           "links": [
             {
-              "label": "LangGraph 1.2.25",
-              "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.25"
+              "label": "Release 1.15.48",
+              "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.48"
+            }
+          ]
+        },
+        {
+          "id": "aurora-postgresql-branching-preview",
+          "headline": "Aurora PostgreSQL adds database branching (preview) so agents can test migrations on copies of production",
+          "takeaway": "Copy-on-write branches on their own serverless compute that scales to zero.",
+          "tags": [
+            "AWS",
+            "Databases",
+            "Agent testing"
+          ],
+          "sources": [
+            "AWS What's New",
+            "X"
+          ],
+          "verdict": "Monitor only",
+          "what_changed": "AWS announced on 2 Dec (US time) a preview of database branching for Amazon Aurora PostgreSQL. Every developer, agent or pull request can get an isolated branch of the production database to validate migrations in parallel. Each branch runs on its own serverless compute that scales to zero and uses copy-on-write storage, so test changes don't touch production. Branching itself has no extra charge; you pay for branch compute and storage.",
+          "why_it_matters": "Lets an agent run a schema change against realistic data in isolation, a safer pattern than shared staging.",
+          "caveats": "Preview, for Aurora PostgreSQL 17 and higher, in three regions only: US East (Ohio), Europe (Frankfurt) and Asia Pacific (Mumbai), so not Sydney. A branch of production still holds production data, so access rules still apply.",
+          "links": [
+            {
+              "label": "AWS: Aurora PostgreSQL branching (preview)",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/"
             },
             {
-              "label": "Deep Agents 0.7.44",
-              "url": "https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.44"
+              "label": "@awsdevelopers on X",
+              "url": "https://x.com/awsdevelopers/status/2128203045716607252"
             }
           ]
         }
@@ -368,152 +505,169 @@
       "name": "Models & Major Releases",
       "cards": [
         {
-          "id": "amazon-ergo",
-          "headline": "Amazon releases Ergo, an open-weight 1.1T-parameter coding and agent model at $1/$3 per million tokens on Bedrock",
-          "takeaway": "Mixture-of-experts with 55B active parameters and a 1M-token context; weights on Hugging Face.",
+          "id": "gemini-4-live",
+          "headline": "Google releases Gemini 4 Live and Live Translate: over 3x faster first audio, with optional thinking",
+          "takeaway": "One endpoint for fast voice replies or slower background reasoning; Translate covers 70+ languages.",
           "tags": [
-            "Amazon Ergo",
-            "Open weights",
-            "Coding models"
+            "Gemini",
+            "Voice agents",
+            "Realtime"
           ],
           "sources": [
-            "About Amazon",
-            "AWS What's New",
-            "Hugging Face",
+            "Google blog",
+            "Gemini API changelog",
             "X"
           ],
           "verdict": "Worth trying",
-          "what_changed": "Announced 1 Dec at re:Invent by Amazon Frontier Model Research. Ergo is a mixture-of-experts (MoE) model: 1.1 trillion total parameters, 55 billion used per token, 1M-token context and 128K maximum output. On Bedrock it costs $1 per million input tokens, $0.03 cached input and $3 output, and Amazon says it runs at 400+ output tokens per second on Trainium3; a \"Turbo\" mode at 2,200 tokens/s is in limited preview. Weights are on Hugging Face under the Amazon Ergo Open-Weights License (free, commercial use allowed under an acceptable use policy), with day-0 vLLM and SGLang support. Amazon says it works with Claude Code, Codex, OpenCode and Kiro, and that it ranks first among U.S. open-weights models on all seven coding benchmarks Amazon reports.",
-          "why_it_matters": "A cheap, fast open-weight coding model you can run behind Claude Code or Codex is a good candidate for high-volume eval runs and LLM-as-judge baselines, and the open weights mean a self-hosted option if data can't leave your environment.",
-          "caveats": "Benchmark rankings are Amazon's own. On Bedrock it is available only through US and Global cross-Region inference (Global can route to EU and Asia Pacific regions), with no in-Region option, which matters for Australian data residency. Self-hosting needs serious hardware: the MXFP4 weights on Hugging Face total about 626 GB.",
+          "what_changed": "Google announced both models on 2 Dec (US time; 3 Dec, 4:19am Sydney on X). `gemini-4-live` on the Gemini Live API cuts time to first audio by over 3x compared with Gemini 3.8 Live, to 0.39 seconds by Google's figure. Omit `thinking_level` (or set MINIMAL) for fast dialogue, or set LOW, MEDIUM or HIGH for multi-step reasoning and asynchronous tool use. Google reports 79.6% on Tau Voice v2 at high thinking, up from 65.1%. It adds over 2,000 preset voices, custom voice replication for Tier 3 projects and Proactive Video. Token pricing matches Gemini 3.8 Live. `gemini-4-live-translate` does speech-to-speech translation in 70+ languages and starts in under two seconds.",
+          "why_it_matters": "Voice agents for customer calls usually trade speed for accuracy; a single endpoint that can acknowledge immediately and reason in the background changes what you need to test (latency and correctness per thinking level).",
+          "caveats": "Benchmarks are Google's own. Custom voice replication is Tier 3 only and raises impersonation risks worth reviewing for any bank voice channel.",
           "links": [
             {
-              "label": "About Amazon: Introducing Amazon Ergo",
-              "url": "https://www.aboutamazon.com/amazon-ergo"
+              "label": "Google blog",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
             },
             {
-              "label": "AWS What's New: Ergo on Bedrock",
-              "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/"
+              "label": "Gemini API release notes",
+              "url": "https://aistudio.google.com/docs/changelog"
             },
             {
-              "label": "Hugging Face: Amazon-FMR/Ergo",
-              "url": "https://huggingface.co/Amazon-FMR/Ergo"
-            },
-            {
-              "label": "@vllm_project day-0 support",
-              "url": "https://x.com/vllm_project/status/2127847623948439921"
+              "label": "Docs: Thinking in the Live API",
+              "url": "https://aistudio.google.com/docs/live-api/thinking"
             }
           ]
         },
         {
-          "id": "ai2-dr-tulu-2",
-          "headline": "Ai2 releases DR Tulu 2, a fully open 4B deep-research agent, with the tooling to build its training environments",
-          "takeaway": "Apache-2.0 weights, code and data; training on a finance environment lifted its finance search score.",
+          "id": "ai2-molmoweb-2",
+          "headline": "Ai2 releases MolmoWeb 2, fully open browser agents at 4B, 9B and 27B, with training data and code",
+          "takeaway": "The 27B model reaches 75.3% on Online-Mind2Web; reinforcement learning on live websites gave the biggest gain.",
           "tags": [
             "Ai2",
-            "Open models",
-            "Deep research"
+            "Web agents",
+            "Open models"
           ],
           "sources": [
             "Ai2 blog",
             "Hugging Face",
-            "GitHub"
+            "Paper"
           ],
           "verdict": "Worth trying",
-          "what_changed": "Released 1 Dec. DR-Tulu2-4B is trained with reinforcement learning from a Qwen3.5-4B base in simulated search environments (general web, then science, then finance), without distillation. Ai2 says it sets a new state of the art among open deep-research agents on 9 of 10 benchmarks. It also releases DR-Anything, the framework that generates training questions, grading criteria and searchable document environments. Ai2 reports that training in the finance environment raised FinSearchComp from 52.4 to 57.8 and also improved the other nine benchmarks.",
-          "why_it_matters": "A small, fully open research agent plus the environment builder is a practical base for testing retrieval-heavy agents on your own document corpora, and the grading-criteria generator is directly reusable for eval sets.",
-          "caveats": "Benchmark results are Ai2's own. 4B models trail frontier agents on hard research tasks; the comparison is with other open agents.",
+          "what_changed": "Ai2 released MolmoWeb 2 on 2 Dec (US time). The agents look at a screenshot plus the last 30 actions and output the next browser action as a tool call. Ai2 released weights (Apache 2.0), training data, a technical report, the data pipeline, training code and an evaluation harness. By Ai2's measurements, RL (reinforcement learning) on live websites lifted the 27B model from 64.8% to 75.3% on Online-Mind2Web and from 37.8% to 46.0% of fully solved Odysseys tasks, and adding refusal data raised its WebTailBench-Refusals rate from 61.9% to 95.5%. The models are fine-tuned from Alibaba's Qwen models (the 27B model card says Qwen3.5-27B; the GitHub README says Qwen3.6-27B).",
+          "why_it_matters": "A fully open browser agent with its eval harness lets you test web-automation risks (refusals, wrong clicks) on your own hardware, without sending screenshots of internal apps to an API.",
+          "caveats": "Trained on single-turn tasks; login and payment flows were not a training focus, and live-web results vary from run to run (per the model card).",
           "links": [
             {
-              "label": "Ai2 blog: DR Tulu 2",
-              "url": "https://allenai.org/blog/dr-tulu2"
+              "label": "Ai2 blog: MolmoWeb 2",
+              "url": "https://allenai.org/blog/molmoweb2"
             },
             {
-              "label": "Model: allenai/DR-Tulu2-4B",
-              "url": "https://huggingface.co/allenai/DR-Tulu2-4B"
+              "label": "Model: allenai/molmoweb2_27B",
+              "url": "https://huggingface.co/allenai/molmoweb2_27B"
             },
             {
-              "label": "Code: allenai/dr-tulu2",
-              "url": "https://github.com/allenai/dr-tulu2"
+              "label": "Paper",
+              "url": "https://allenai.org/papers/molmoweb2"
             }
           ]
         },
         {
-          "id": "claude-sonnet-4-5-retired",
-          "headline": "Anthropic retires Claude Sonnet 4.5 on the Claude API and removes fast mode from Opus 4.8",
-          "takeaway": "Requests to claude-sonnet-4-5 now return an error; pinned apps must migrate.",
+          "id": "glm-5-4-api",
+          "headline": "Z.ai opens the GLM-5.4 API at GLM-5.3 prices; Mistral lists it on day one",
+          "takeaway": "New since 24 Nov: the model is now callable by API, not only in Z.ai's own apps.",
           "tags": [
-            "Claude",
-            "Deprecation",
-            "Model lifecycle"
+            "GLM",
+            "Zhipu",
+            "API"
           ],
           "sources": [
-            "Claude release notes"
-          ],
-          "verdict": "Worth reading",
-          "what_changed": "Anthropic's 30 Nov release notes say Claude Sonnet 4.5 (`claude-sonnet-4-5-20250929` and `claude-sonnet-4-5`) is retired on the Claude API and all requests now error; it recommends Sonnet 5.5. Fast mode was removed for Claude Opus 4.8: requests with `speed: \"fast\"` to `claude-opus-4-8` now error, while the model itself stays available. Managed Agents that set fast mode on Opus 4.8 need updating, which creates a new agent version.",
-          "why_it_matters": "Any eval harness, judge or regression suite pinned to Sonnet 4.5 on the Claude API will now fail outright, and a forced model swap changes baselines. Check your pinned model IDs and re-baseline judges before comparing scores.",
-          "caveats": "This applies to the Claude API; Anthropic lists the dates for other platforms (such as Bedrock and Vertex AI) on its model deprecations page.",
-          "links": [
-            {
-              "label": "Claude Platform release notes",
-              "url": "https://platform.claude.com/docs/en/release-notes/overview"
-            }
-          ]
-        },
-        {
-          "id": "stepfun-step-5",
-          "headline": "StepFun releases Step 5, a 1M-context multimodal model for agentic work, via API only",
-          "takeaway": "Takes text, image and video; Anthropic- and OpenAI-compatible endpoints; weights not released.",
-          "tags": [
-            "StepFun",
-            "Chinese labs",
-            "Agentic models"
-          ],
-          "sources": [
-            "StepFun docs",
-            "ORIENS"
-          ],
-          "verdict": "Monitor only",
-          "what_changed": "StepFun's docs list Step 5 (model ID `step-5`, dated 1 Dec) as its flagship for agentic work: 1M-token context, text, image and video input, text output, 64K maximum output, served through an Anthropic-compatible Messages API and an OpenAI Responses-compatible API. ORIENS reports API pricing of $1 input and $2.70 output per million tokens, five reasoning-effort levels, and that weights have not been released.",
-          "why_it_matters": "Drop-in compatible endpoints make it cheap to add as another model in a cross-vendor eval matrix.",
-          "caveats": "API only, from Shanghai-based StepFun; check data-handling terms before sending any bank data. Pricing and weights status come from ORIENS, not StepFun's own page.",
-          "links": [
-            {
-              "label": "StepFun docs: Step 5",
-              "url": "https://platform.stepfun.ai/docs/en/guides/models/step-5"
-            },
-            {
-              "label": "ORIENS report",
-              "url": "https://ai-oriens.com/en/news/stepfun-step-5-official/"
-            }
-          ]
-        },
-        {
-          "id": "nvidia-nemotron-4",
-          "headline": "NVIDIA announces Nemotron 4 open models, starting with Nemotron 4 Super in early 2027, plus a Model Risk Bench",
-          "takeaway": "Announcement only; Nemotron 3.5 Decision is due later in December.",
-          "tags": [
-            "NVIDIA",
-            "Nemotron",
-            "Open models"
-          ],
-          "sources": [
-            "NVIDIA Newsroom",
+            "Z.ai docs",
+            "Mistral docs",
             "X"
           ],
           "verdict": "Monitor only",
-          "what_changed": "On 1 Dec NVIDIA said Nemotron 4 Super, the first of the Nemotron 4 open family, is expected in early 2027 for agentic coding and enterprise knowledge work, and claims 5x faster token generation. Nemotron 3.5 Decision, an open, post-trainable 8B model for fast agent decisions, is due later in December. NVIDIA also announced a Model Risk Bench, with contributions from Microsoft, as a framework for enterprises to assess model risk, and Kumo models for tabular predictions such as fraud detection.",
-          "why_it_matters": "Model Risk Bench is aimed at the model-risk processes banks already run; worth watching for whether it maps onto your validation framework.",
-          "caveats": "Nothing new to download for Nemotron 4 yet; speed claims are NVIDIA's own.",
+          "what_changed": "When covered on 24 Nov, GLM-5.4 (Z.ai's first Loop Transformer model, which reuses layers for more reasoning depth) had no API. On 2 Dec, 3:09pm Sydney, Z.ai said the API is available on its platform and partner ecosystems at GLM-5.3 prices. Its pricing page lists GLM-5.4 at $1.4 input, $0.26 cached input and $4.4 output per million tokens; the docs list model code `glm-5.4` with up to 128K output tokens. Mistral said GLM-5.4 is on Mistral Cloud from day 0, and its model docs list it. Ollama said on X it is \"working on rolling out\" GLM-5.4 on Ollama Cloud (unverified: not yet in Ollama's model library when checked).",
+          "why_it_matters": "Gives you a way to put a Chinese frontier model through the same evals as US models via a standard API.",
+          "caveats": "Z.ai's own docs note a tendency toward long \"marathon thinking\" loops, which affects latency and cost. Weights are still not released. Data-residency review needed before any bank use.",
           "links": [
             {
-              "label": "NVIDIA Newsroom",
-              "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+              "label": "Z.ai docs: GLM-5.4",
+              "url": "https://docs.z.ai/guides/llm/glm-5.4"
             },
             {
-              "label": "@ctnzr on X",
-              "url": "https://x.com/ctnzr/status/2127787937102450847"
+              "label": "Z.ai pricing",
+              "url": "https://docs.z.ai/guides/overview/pricing"
+            },
+            {
+              "label": "Mistral docs: models",
+              "url": "https://docs.mistral.ai/getting-started/models/"
+            },
+            {
+              "label": "@Zai_org on X",
+              "url": "https://x.com/Zai_org/status/2127978422441767192"
+            },
+            {
+              "label": "@MistralAI on X",
+              "url": "https://x.com/MistralAI/status/2128172448981885077"
+            },
+            {
+              "label": "@ollama on X",
+              "url": "https://x.com/ollama/status/2128061735676649881"
+            }
+          ]
+        },
+        {
+          "id": "flint-1-1",
+          "headline": "Recursive's Flint 1.1, a 39.8B open model with 2.5B active, targets local coding agents",
+          "takeaway": "On Ollama under Apache 2.0; Recursive reports far fewer failed tool calls in Claude Code, Codex and Cline.",
+          "tags": [
+            "Local models",
+            "Coding agents",
+            "Ollama"
+          ],
+          "sources": [
+            "Ollama library",
+            "X"
+          ],
+          "verdict": "Monitor only",
+          "what_changed": "Ollama added Flint 1.1 on 3 Dec, 5:05am Sydney. It is a mixture-of-experts model with 39.8B total parameters and about 2.5B active per token, post-trained on the Flint 1.0 base for coding, tool use and agentic tasks. In Recursive's tests, 0.4% or less of its tool calls fail in Claude Code, Codex, Cline and other harnesses, it completes 93.5% of coding tasks in Claude Code (up from 67%), and the 4-bit version loses 1.2 points against the full model.",
+          "why_it_matters": "A small-active-parameter model that works inside Claude Code and Codex is a candidate for fully offline agent testing where code can't leave the machine.",
+          "caveats": "All results are Recursive's own; the Ollama page points to the Hugging Face model card for methodology, which we did not review.",
+          "links": [
+            {
+              "label": "Ollama: flint-1.1",
+              "url": "https://ollama.com/library/flint-1.1"
+            },
+            {
+              "label": "@ollama on X",
+              "url": "https://x.com/ollama/status/2128188883842343214"
+            }
+          ]
+        },
+        {
+          "id": "ming-image-0-2-design-layer",
+          "headline": "Ant Group's inclusionAI releases Ming-Image-0.2-Design-Layer, which splits images into editable layers",
+          "takeaway": "6B MIT-licensed model that decomposes illustrations into RGBA layers; vLLM-Omni supports it from day 0.",
+          "tags": [
+            "Ant Group",
+            "Image models",
+            "Open models"
+          ],
+          "sources": [
+            "Hugging Face",
+            "X"
+          ],
+          "verdict": "Monitor only",
+          "what_changed": "inclusionAI (Ant Group's AI unit) published Ming-Image-0.2-Design-Layer on Hugging Face under the MIT licence, upgrading editable RGBA layer decomposition from 0.1. The vLLM project announced day-0 serving support in vLLM-Omni on 2 Dec, 11:29pm Sydney.",
+          "why_it_matters": "Low relevance to bank agent work; included as a top-up from a Chinese lab and as an example of vLLM-Omni serving non-text models.",
+          "caveats": "Design-tool niche; no independent quality results.",
+          "links": [
+            {
+              "label": "Model: inclusionAI/Ming-Image-0.2-Design-Layer",
+              "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer"
+            },
+            {
+              "label": "@vllm_project on X",
+              "url": "https://x.com/vllm_project/status/2128104168833646725"
             }
           ]
         }
@@ -524,72 +678,119 @@
       "name": "AI Industry, Policy & Banking",
       "cards": [
         {
-          "id": "up-mcp",
-          "headline": "Up says it is the first Australian bank to let customers connect their accounts to ChatGPT and Claude",
-          "takeaway": "Read-only MCP access: AI can analyse spending but can't move money or change settings.",
+          "id": "aws-ai-factories-claude-openai-on-prem",
+          "headline": "Claude and OpenAI models now run on-premises through AWS AI Factories",
+          "takeaway": "Inference runs in the customer's own data center via the same Bedrock APIs; aimed at regulated and sovereign workloads.",
           "tags": [
-            "Up Bank",
-            "Australia",
-            "MCP"
+            "On-premises",
+            "Banking",
+            "Data sovereignty"
           ],
           "sources": [
-            "Up press release"
-          ],
-          "verdict": "Worth reading",
-          "what_changed": "On 30 Nov Up, which describes itself as Australia's leading digital bank, launched Up MCP, which lets customers link eligible accounts to AI tools such as ChatGPT and Claude through the Model Context Protocol (MCP) and ask questions such as \"find all my active subscriptions\". Up says it is read-only: connected AI cannot transfer money, make payments, change settings or act for the customer. Customers must opt in, and can revoke access in the Up app.",
-          "why_it_matters": "This is a live Australian example of a bank exposing customer data to third-party agents via MCP. The read-only scope, opt-in and in-app revocation are the controls your own risk teams will ask about, and the threat model (prompt injection via transaction descriptions, data leaving to the AI provider) is a ready-made eval scenario.",
-          "caveats": "Up does not detail which data fields are exposed or how the AI providers handle the data once shared; it says the service does not replace financial advice.",
-          "links": [
-            {
-              "label": "Up press release: Introducing Up MCP",
-              "url": "https://up.com.au/press-releases/up-mcp/"
-            }
-          ]
-        },
-        {
-          "id": "openai-aws-reinvent",
-          "headline": "OpenAI expands on AWS: managed OpenAI agents on Bedrock in preview and cyber-defence models for eligible customers",
-          "takeaway": "JPMorgan Chase is named as using OpenAI's cyber models on Bedrock for red teaming.",
-          "tags": [
-            "OpenAI",
-            "AWS",
-            "Cybersecurity"
-          ],
-          "sources": [
+            "AWS What's New",
+            "About Amazon",
+            "Anthropic",
             "OpenAI"
           ],
           "verdict": "Worth reading",
-          "what_changed": "OpenAI's 1 Dec post says Amazon Bedrock Managed Agents for OpenAI is in public preview and Codex is available on Bedrock. Eligible AWS customers can use GPT-6 Cyber through Daybreak Red, and GPT-6 Sol and GPT-6 Luna through Daybreak Blue, to find exploitable flaws and test defences; GPT-6.2 Cyber is \"coming soon\" to Bedrock. OpenAI offers up to $25 million in AWS credits to eligible customers in essential-services industries, $50,000 each, expiring 31 Mar 2027. It names JPMorgan Chase as using the cyber models on Bedrock for red teaming and penetration testing.",
-          "why_it_matters": "Both OpenAI and Anthropic now offer managed agent runtimes inside Bedrock, so a bank on AWS can run comparable vendor agents under one set of controls. A large bank using AI for red teaming is a useful precedent for your security-testing use cases.",
-          "caveats": "Managed Agents for OpenAI is a preview. Credit eligibility is set by OpenAI and AWS; the post does not list eligible countries.",
+          "what_changed": "New since yesterday, when on-premises Claude was announced without a date: AWS said on 2 Dec (US time) that AWS AI Factories now offer Anthropic Claude and OpenAI models through Amazon Bedrock, with inference running in customers' own data centers. AWS builds and operates the infrastructure; the customer provides the physical space and power. Prompts and outputs stay inside the customer's perimeter, and AWS Nitro provides zero operator access for Trainium and NVIDIA GPUs. Anthropic lists Opus, Sonnet and Haiku, with Fable access varying by geography; Amazon says Claude Code can be configured to use it. OpenAI says its models come to AI Factories as part of an expanded AWS partnership.",
+          "why_it_matters": "For a bank, this is a path to frontier models where data must stay on site, using the Bedrock APIs your agents may already call, so evals built against Bedrock should carry over.",
+          "caveats": "Availability varies by geography and model; no Australian availability or pricing is stated. Requires your own data-center space and an AWS AI Factory deal.",
           "links": [
             {
-              "label": "OpenAI: OpenAI and AWS expand partnership at re:Invent",
+              "label": "AWS: AI Factories bring Anthropic and OpenAI models on-premises",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
+            },
+            {
+              "label": "Anthropic: Run Claude on premises",
+              "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories"
+            },
+            {
+              "label": "About Amazon",
+              "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"
+            },
+            {
+              "label": "OpenAI: expanded AWS partnership",
               "url": "https://openai.com/index/openai-aws-reinvent-2026/"
             }
           ]
         },
         {
-          "id": "hf-state-of-open-source-fall-2026",
-          "headline": "Hugging Face State of Open Source: open models are two to five months behind proprietary ones on comparable scores",
-          "takeaway": "Agent clients created about one in seven new Hub repositories in September.",
+          "id": "asic-ai-super-calls",
+          "headline": "ASIC warns Australians to hang up on AI bots cold-calling about superannuation",
+          "takeaway": "The regulator released recordings and says licensees using AI lead generators must meet their legal obligations.",
           "tags": [
-            "Hugging Face",
-            "Open source",
-            "Industry data"
+            "ASIC",
+            "Australia",
+            "Voice AI"
           ],
           "sources": [
-            "Hugging Face blog",
-            "X"
+            "ASIC media release"
           ],
-          "verdict": "Monitor only",
-          "what_changed": "Hugging Face's Fall 2026 report (30 Nov) cites a composite leaderboard placing leading open releases roughly two to five months behind proprietary models with comparable scores, depending on benchmark. Qwen3.8-27B passed 13,000 likes in its first month, the fastest of any release. Agent-tagged clients accounted for about one in seven new repositories in September, and Spaces created through them rose from about 3,000 in April to 6,500 in September. The Hub passed 1.1 million datasets in May.",
-          "why_it_matters": "The gap estimate is a reasonable planning input for when an open model could replace a hosted one in a bank workload.",
-          "caveats": "Hub-activity data reflects Hugging Face usage, not the wider market. The leaderboard comparison is cited from a third party.",
+          "verdict": "Worth reading",
+          "what_changed": "ASIC (Australian Securities and Investments Commission) said on 2 Dec that some lead generators use AI bots to make unsolicited calls offering free super \"health checks\", then refer people to advisers who encourage them to switch funds. It released audio showing how the bots seek personal information and agreement to follow-up calls. Commissioner Alan Kirkland said AI lets lead generators make large volumes of calls quickly and cheaply, and that licensees using lead generators, human or AI, must meet their legal obligations; ASIC will consider enforcement action where it finds misconduct.",
+          "why_it_matters": "An Australian regulator stating that AI-driven outreach carries the same obligations as human outreach is directly relevant to any voice or outbound agent a bank builds.",
+          "caveats": "A consumer warning, not new rules.",
           "links": [
             {
-              "label": "Hugging Face: State of Open Source, Fall 2026",
-              "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+              "label": "ASIC 26-297MR",
+              "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-297mr-asic-warns-australians-about-ai-bots-calling-to-talk-about-superannuation"
+            }
+          ]
+        },
+        {
+          "id": "omfif-central-bank-payments-survey",
+          "headline": "Survey of 25 central banks: over 70% see a 24-hour payment-system outage as a major stability threat",
+          "takeaway": "Only 8% say offline payments would be widely available if that happened.",
+          "tags": [
+            "Central banks",
+            "Payments",
+            "Cyber resilience"
+          ],
+          "sources": [
+            "G+D press release",
+            "Digital Today"
+          ],
+          "verdict": "Monitor only",
+          "what_changed": "A report by OMFIF (Official Monetary and Financial Institutions Forum) with Giesecke+Devrient, published 1 Dec, surveyed 25 central banks. More than 70% said a 24-hour outage of their largest payment provider would be a significant or critical threat to financial stability. 92% said offline payment options are unavailable or only limited or proprietary. The report argues for public options such as offline-capable digital public money.",
+          "why_it_matters": "Payment-outage resilience is a priority for central banks, and it frames how regulators will judge any automation, including agents, that touches payments.",
+          "caveats": "Survey responses, not incident data. Not an AI story as such. The full report sits behind a registration form; figures here come from the G+D release and press coverage.",
+          "links": [
+            {
+              "label": "G+D press release",
+              "url": "https://www.gi-de.com/en/about-us/press/press-releases/new-omfif-g-d-report-why-digital-payments-need-a-strong-public-foundation"
+            },
+            {
+              "label": "Digital Today",
+              "url": "https://www.digitaltoday.co.kr/en/view/133784/central-banks-70-percent-say-24-hour-payment-system-outage-threatens-financial-stability"
+            }
+          ]
+        },
+        {
+          "id": "uk-sovereign-ai-first-contracts",
+          "headline": "UK Sovereign AI awards its first R&D contracts, including a £2m open-model \"His Majesty's Token Service\"",
+          "takeaway": "Doubleword will cut the cost of running open models on UK national compute; Arondite works on defence AI.",
+          "tags": [
+            "UK",
+            "Sovereign AI",
+            "Open models"
+          ],
+          "sources": [
+            "Sovereign AI",
+            "GOV.UK"
+          ],
+          "verdict": "Monitor only",
+          "what_changed": "The UK government announced on 2 Dec the first contracts under Sovereign AI's £180 million R&D Procurement Scheme. Doubleword won a £2 million contract to make advanced models cheaper and more efficient to run on the UK's national computing infrastructure, as His Majesty's Token Service; Arondite will extend AI in its Cobalt mission orchestration platform for UK Defence.",
+          "why_it_matters": "Another government building its own open-model inference service; a pattern Australian agencies and banks may follow for sovereignty reasons.",
+          "caveats": "Small contracts; early-stage research and development.",
+          "links": [
+            {
+              "label": "Sovereign AI announcement",
+              "url": "https://www.sovereignai.gov.uk/post/sovereign-ai-awards-first-rd-procurement-contracts-to-two-british-ai-startups"
+            },
+            {
+              "label": "GOV.UK",
+              "url": "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs"
             }
           ]
         }
@@ -600,114 +801,147 @@
       "name": "Papers Worth Reading",
       "cards": [
         {
-          "id": "nl2repo-pro",
-          "headline": "NL2Repo-Pro: a coding agent passed 87.2% of tests but only 61.7% of features were fully accepted",
-          "takeaway": "Building 150 real libraries from specs shows test pass rates overstate how much works.",
+          "id": "freehand-harness",
+          "headline": "Freehand: a minimal harness beat Codex, Claude Code and Gemini CLI's own harnesses with frontier models",
+          "takeaway": "A shell, self-managed memory and a cost meter outscored first-party harnesses in all 11 settings, by the authors' tests.",
           "tags": [
-            "Benchmarks",
+            "Agent harnesses",
             "Coding agents",
-            "Metrics"
+            "Cost"
           ],
           "sources": [
             "arXiv",
-            "Hugging Face Papers"
+            "Hugging Face Papers",
+            "GitHub"
           ],
           "verdict": "Worth reading",
-          "what_changed": "The benchmark has 150 tasks built from real libraries (median 74,000 lines, five languages). Agents build each library from spec documents without network access or the original tests. A feature counts only when every test that directly calls it passes; the main score is the Feature Acceptance Rate (FAR). The authors report Claude Opus 5.5 strongest: 87.2% of tests passed but 61.7% FAR, and only 7 of 150 libraries had every feature accepted. The other three systems scored 22.5% to 47.1% FAR. Rankings held on 44 repos created in 2026.",
-          "why_it_matters": "A direct argument for scoring your agent evals per requirement, not per test: a high pass rate can hide whole features that don't work.",
-          "caveats": "Four systems evaluated; results depend on the authors' harnesses. Paper submitted 25 Nov; trended on Hugging Face on 1 Dec.",
+          "what_changed": "Microsoft Research paper (arXiv 2612.02442, top of Hugging Face daily papers with 139 upvotes). Freehand gives the model a shell, its own memory and a meter for context, cost and time, with a roughly 200-word prompt, and lets it decide everything else. Across five domains and three frontier model families, the authors report it outscores each model's first-party harness (Codex, Claude Code, Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost; the other harnesses took 17–62% longer in a side-by-side rerun. It also beat OpenCode, Pi and DeepSeek Harness. With lower-tier models, the first-party harnesses win again. Code is MIT-licensed.",
+          "why_it_matters": "The harness is a variable in every agent eval you run. This suggests results can change a lot with less scaffolding on strong models, and that the right harness depends on model tier; worth reproducing on one of your own tasks before drawing conclusions.",
+          "caveats": "Authors' own benchmarks; new repo (under 100 GitHub stars) and not peer reviewed. Less scaffolding also means fewer built-in guardrails.",
           "links": [
             {
-              "label": "arXiv 2611.38050",
-              "url": "https://arxiv.org/abs/2611.38050"
+              "label": "arXiv 2612.02442",
+              "url": "https://arxiv.org/abs/2612.02442"
             },
             {
               "label": "Hugging Face Papers",
-              "url": "https://huggingface.co/papers/2611.38050"
+              "url": "https://huggingface.co/papers/2612.02442"
+            },
+            {
+              "label": "Repo: microsoft/FreeHand",
+              "url": "https://github.com/microsoft/FreeHand"
             }
           ]
         },
         {
-          "id": "rar2-reliability-aware-rubrics",
-          "headline": "RAR²: filter out rubric items an LLM judge scores inconsistently before using them as rewards",
-          "takeaway": "Separates real differences between answers from judge noise using repeat judgements.",
+          "id": "evalopt",
+          "headline": "EvalOpt evolves LLM-judge evaluators from human preferences: 69.6% held-out accuracy across 19 domains",
+          "takeaway": "Mines pairs where judge and humans disagree, then revises the evaluator without changing model weights.",
           "tags": [
             "LLM-as-judge",
-            "Rubrics",
-            "Reliability"
+            "Evals",
+            "Human feedback"
           ],
           "sources": [
             "arXiv",
             "Hugging Face Papers"
           ],
           "verdict": "Worth reading",
-          "what_changed": "The paper scores outputs with rubric items judged by a large language model (LLM). It measures each rubric item two ways: stability (variance when the same response is judged repeatedly) and discrimination (variance across different responses). A Beta-Binomial random-effects model checks whether an item's apparent discrimination is supported by stable judgements, and a gate drops items that aren't. The authors report best performance across model sizes and tasks, gains across judge reasoning-effort settings, and better agreement with expert assessments.",
-          "why_it_matters": "The same stability check applies to your LLM-as-judge rubrics in eval suites: rerun the judge a few times per item and drop or rewrite items whose verdicts flip.",
-          "caveats": "Evaluated as an RL reward method; its value for pure evaluation is an inference. Submitted 29 Nov.",
+          "what_changed": "Microsoft Research (arXiv 2612.02431). EvalOpt evolves evaluators for open-ended tasks from human feedback, keeping base-model weights fixed: it mines disagreements between the evaluator and human preferences and keeps revising in one promising direction until diagnostics say to move on. The authors report 69.6% held-out decisive-pair accuracy across 19 domains, 8.0 points above the initial evaluator and 5.5 above GEPA (a prompt-optimisation baseline) under the same feedback budget.",
+          "why_it_matters": "A concrete method to tune an LLM judge against a small set of reviewer preferences, which is what you need before trusting a judge in bank eval pipelines.",
+          "caveats": "Authors' own results; 69.6% accuracy still leaves many wrong calls.",
           "links": [
             {
-              "label": "arXiv 2611.39795",
-              "url": "https://arxiv.org/abs/2611.39795"
+              "label": "arXiv 2612.02431",
+              "url": "https://arxiv.org/abs/2612.02431"
             },
             {
               "label": "Hugging Face Papers",
-              "url": "https://huggingface.co/papers/2611.39795"
+              "url": "https://huggingface.co/papers/2612.02431"
             }
           ]
         },
         {
-          "id": "skill-venus",
-          "headline": "Skill-Venus: agents search for skills step by step, raising task scores 6.3% with 26.4% fewer searches",
-          "takeaway": "A trained skill retriever that agents call mid-task rather than only from the first prompt.",
+          "id": "legoreview",
+          "headline": "LegoReview turns 556k merged pull requests into verified training data for code-review agents",
+          "takeaway": "Fine-tuning on review trajectories also lifted coding scores on SWE-bench Pro V2 Hard from 62.8 to 70.6.",
           "tags": [
-            "Agent skills",
-            "Retrieval",
-            "Agents"
+            "Code review",
+            "Datasets",
+            "Coding agents"
+          ],
+          "sources": [
+            "arXiv",
+            "Hugging Face Papers"
+          ],
+          "verdict": "Worth reading",
+          "what_changed": "arXiv 2612.00862 uses PR (pull request) discussions and revisions as a signal for which review findings were accepted, building 168k review tasks and 60k verified trajectories across eight languages. Fine-tuning Qwen3.5-35B-A3B-Base on 1k trajectories raised F1 on their LegoReview-Bench from 5.7 to 43.1, and 60k raised it to 56.1. Joint training with review data also raised scores from 26.5 to 31.9 on DeepSWE and from 62.8 to 70.6 on SWE-bench Pro V2 Hard, versus coding-only training.",
+          "why_it_matters": "Using accepted versus rejected review comments as ground truth is a cheap way to build an eval set for AI code review from your own repos' history.",
+          "caveats": "The main benchmark is the authors' own.",
+          "links": [
+            {
+              "label": "arXiv 2612.00862",
+              "url": "https://arxiv.org/abs/2612.00862"
+            },
+            {
+              "label": "Hugging Face Papers",
+              "url": "https://huggingface.co/papers/2612.00862"
+            }
+          ]
+        },
+        {
+          "id": "agentdog2",
+          "headline": "AgentDoG2: small open guard models check long agent runs for safety risks, step by step",
+          "takeaway": "Shanghai AI Lab releases 0.8B–9B evaluators and a goal-manipulation attack arena.",
+          "tags": [
+            "Agent safety",
+            "Guardrails",
+            "Open models"
           ],
           "sources": [
             "arXiv",
             "Hugging Face Papers"
           ],
           "verdict": "Monitor only",
-          "what_changed": "From inclusionAI. Agents use a \"skill-search meta-skill\" to write queries for the current step, inspect candidates and load suitable skills. The searcher is trained on nearly 100K synthesised executable tasks, with supervision from whether a skill was relevant, adopted and useful. Across three agent models the authors report average end-to-end task scores up 6.3% and skill search calls down 26.4%.",
-          "why_it_matters": "As skill libraries grow in Claude Code and Codex, which skill loads becomes something to evaluate; this gives a measurable setup for it.",
-          "caveats": "Self-reported results on the authors' own benchmarks. Submitted 27 Nov.",
+          "what_changed": "Shanghai AI Laboratory (arXiv 2611.41434) updates its agent-safety taxonomy for long-horizon tasks (ATBench-Pro), adds ManipulationArena with goal-manipulation attacks, and trains AgentDoG2, AgentDoG-Jev and AgentDoG-Step models (0.8B to 9B) for trajectory- and step-level safety evaluation. The authors report they outperform closed models such as GPT-6.1-Sol, with almost 100x speedup over AgentDoG1.5. Models and datasets are released.",
+          "why_it_matters": "Small step-level guard models could run as a cheap monitor on every agent step in a bank pipeline.",
+          "caveats": "Authors' own comparisons; check licences on the released models.",
           "links": [
             {
-              "label": "arXiv 2611.38132",
-              "url": "https://arxiv.org/abs/2611.38132"
+              "label": "arXiv 2611.41434",
+              "url": "https://arxiv.org/abs/2611.41434"
             },
             {
               "label": "Hugging Face Papers",
-              "url": "https://huggingface.co/papers/2611.38132"
+              "url": "https://huggingface.co/papers/2611.41434"
             }
           ]
         },
         {
-          "id": "frontiervideo",
-          "headline": "FrontierVideo: best coding-agent system scores 60.9/100 on professional video production tasks",
-          "takeaway": "Checks object-level properties of rendered video rather than judging the whole output.",
+          "id": "envopt",
+          "headline": "EnvOpt: generating training environments for tool-using agents in a closed loop",
+          "takeaway": "Ties each new environment to a traceable training target; tested on τ²-Bench, BFCL-v4 and AppWorld.",
           "tags": [
-            "Benchmarks",
-            "Coding agents",
-            "Verification"
+            "Agent training",
+            "Environments",
+            "Tool use"
           ],
           "sources": [
             "arXiv",
             "Hugging Face Papers"
           ],
           "verdict": "Monitor only",
-          "what_changed": "Benchmark of 100 tasks in five categories; each needs an editable source project and its rendered video. Most tasks are verified against a public object contract; script tasks use a VLM (vision-language model) judge answering screenplay-derived questions, with scoring plans fixed before any agent runs. Seven agent systems got six hours per task; the best scored 60.9/100 overall and none exceeded 26.4 on Motion Fusion.",
-          "why_it_matters": "The \"fix the scoring plan before evaluating, then verify objects not vibes\" design is a good pattern for any agent eval with complex outputs.",
-          "caveats": "Niche domain; system names and harnesses are the authors' choices. Submitted 29 Nov.",
+          "what_changed": "Microsoft Research (arXiv 2611.41901) finds that agents asked to build training environments often lose the link between observed model behaviour and what the environment should teach. EnvOpt adds a behavioural map, iterative environment construction and target-conditioned feedback. The authors report substantial gains on τ²-Bench, BFCL-v4 and AppWorld, while a plain agent baseline shows no consistent improvement.",
+          "why_it_matters": "Mostly relevant if you fine-tune agents; the behavioural-map idea also helps organise failure analysis.",
+          "caveats": "The abstract gives no headline numbers.",
           "links": [
             {
-              "label": "arXiv 2611.39988",
-              "url": "https://arxiv.org/abs/2611.39988"
+              "label": "arXiv 2611.41901",
+              "url": "https://arxiv.org/abs/2611.41901"
             },
             {
               "label": "Hugging Face Papers",
-              "url": "https://huggingface.co/papers/2611.39988"
+              "url": "https://huggingface.co/papers/2611.41901"
             }
           ]
         }
@@ -718,37 +952,9 @@
       "name": "Repos Worth Trying",
       "cards": [
         {
-          "id": "hf-ultraterminal",
-          "headline": "Hugging Face UltraTerminal: 2,597 runnable agent tasks, including Cedar/OpenFGA authorisation and financial-report questions",
-          "takeaway": "Sandboxed Harbor tasks with verifiers, usable for reinforcement learning (RL) or as an agent eval set.",
-          "tags": [
-            "Hugging Face",
-            "Agent environments",
-            "Datasets"
-          ],
-          "sources": [
-            "Hugging Face dataset",
-            "X"
-          ],
-          "verdict": "Worth trying",
-          "what_changed": "Updated 1 Dec and announced by Hugging Face's Ben Burtenshaw the same day. Each task is a Harbor bundle with an instruction, sandboxed environment and Docker image. Splits: 885 coding tasks; 1,000 \"cyber_authorization\" policy reviews (610 Cedar, 390 OpenFGA); 712 knowledge-work tasks over contracts (MAUD, CUAD), financial reports and tables (FinQA, TAT-QA and others), spreadsheets and SEC (US Securities and Exchange Commission) filings. What is new: the task inventory itself. The harness-adapters training work it supports was covered here on 22 Nov.",
-          "why_it_matters": "The authorisation-policy and financial-document tasks are close to bank agent work and come with verifiers, so you can run them as a ready-made eval set against your own agent and harness.",
-          "caveats": "Only the 502 knowledge_work tasks passed the nine-point review; the coding baseline is marked quarantine_only and not training-admissible. Licences are mixed per task, so check each before internal use.",
-          "links": [
-            {
-              "label": "Dataset: harness-hub/UltraTerminal",
-              "url": "https://huggingface.co/datasets/harness-hub/UltraTerminal"
-            },
-            {
-              "label": "@ben_burtenshaw on X",
-              "url": "https://x.com/ben_burtenshaw/status/2127787319482630542"
-            }
-          ]
-        },
-        {
-          "id": "sandcastle-0-16",
-          "headline": "Sandcastle 0.16 lets sandboxed agents watch files on macOS and keeps worktrees when git status fails",
-          "takeaway": "New since yesterday's 0.15.0: an fsevents option, OpenCode v2 session support, and safer cleanup.",
+          "id": "sandcastle-0-18",
+          "headline": "Sandcastle 0.17–0.18: typed Claude Code, Codex and OpenCode config, plus budget and turn caps",
+          "takeaway": "New since yesterday's 0.16: pass any settings.json or config.toml key as a checked object.",
           "tags": [
             "Sandcastle",
             "Sandboxing",
@@ -758,45 +964,77 @@
             "GitHub release"
           ],
           "verdict": "Worth trying",
-          "what_changed": "Matt Pocock's Sandcastle 0.16.0 (1 Dec, 9:58pm Sydney) adds an `fsevents` option to `seatbelt()` so file watchers and test-runner watch mode work inside the macOS sandbox; it is off by default because it also reveals names of files outside readable paths. Cleanup no longer deletes a worktree with uncommitted changes when `git status` fails; it keeps it and returns `preservedWorktreePath`. Session capture and resume work with OpenCode v2, and errors are now Sandcastle's own classes. 0.16.1 (10:41pm) makes `mktemp` work inside `seatbelt()`.",
-          "why_it_matters": "The worktree-preservation fix prevents an agent run from silently losing uncommitted work, a real risk when you run many sandboxed agents in parallel.",
-          "caveats": "Turning on `fsevents` weakens isolation slightly, as the release notes state. macOS-specific changes.",
+          "what_changed": "Matt Pocock's Sandcastle 0.17.0 (2 Dec, 11:50pm Sydney) lets every agent provider take `extraArgs`, and `claudeCode()` takes `maxBudgetUsd` and `maxTurns`. It fixes `codex({ approvalsReviewer: \"auto_review\" })`, which exited with code 2 on current Codex CLIs. 0.18.0 (3 Dec, 1:47am) lets `claudeCode()`, `codex()` and `opencode()` take a typed `config` object for any key of Claude Code's settings.json, Codex's config.toml or OpenCode's opencode.json, with types generated from Claude Code 2.1.334, Codex 0.173.0 and OpenCode 1.19.6.",
+          "why_it_matters": "Budget and turn caps per sandboxed run, and type-checked permissions and hooks, make it easier to run the same guarded config across Claude Code and Codex in parallel.",
+          "caveats": "Fast-moving pre-1.0 project. Before 0.17, `codex({ approvalsReviewer: \"auto_review\" })` exited with code 2 on current Codex CLIs, so check any pipeline that used it.",
           "links": [
             {
-              "label": "Release v0.16.0",
-              "url": "https://github.com/mattpocock/sandcastle/releases/tag/v0.16.0"
+              "label": "Release v0.18.0",
+              "url": "https://github.com/mattpocock/sandcastle/releases/tag/v0.18.0"
             },
             {
-              "label": "Release v0.16.1",
-              "url": "https://github.com/mattpocock/sandcastle/releases/tag/v0.16.1"
+              "label": "Release v0.17.0",
+              "url": "https://github.com/mattpocock/sandcastle/releases/tag/v0.17.0"
             }
           ]
         },
         {
-          "id": "codegraph-1-6-7",
-          "headline": "CodeGraph 1.6.7 gives Codex CLI a prompt hook that injects relevant code before it picks a tool",
-          "takeaway": "Local code knowledge graph for coding agents; trending on GitHub.",
+          "id": "plannotator-0-29-15",
+          "headline": "Plannotator 0.29.15 turns on anonymous usage totals by default; DO_NOT_TRACK no longer stops the daily ping",
+          "takeaway": "Check your telemetry settings if you run this plan-review tool for Claude Code or OpenCode.",
           "tags": [
-            "CodeGraph",
-            "Codex",
-            "Context engineering"
+            "Plannotator",
+            "Telemetry",
+            "Code review"
           ],
           "sources": [
-            "GitHub release",
-            "GitHub Trending"
+            "GitHub release"
           ],
           "verdict": "Monitor only",
-          "what_changed": "CodeGraph is a local, pre-indexed code knowledge graph for Claude Code, Codex, Cursor and others (MIT licence, about 79,000 GitHub stars). Version 1.6.7 (1 Dec, 2:13am Sydney) lets `codegraph install` add a prompt hook for Codex like the one Claude Code already had, so Codex gets relevant code on questions about how something works or what a change affects; review it with `/hooks`. In JavaScript and TypeScript, object fields can now be found by name or comment. 1.6.6 fixed index builds that stopped on common Kotlin patterns.",
-          "why_it_matters": "Injected context changes what an agent sees, so it changes eval results; useful to A/B on your own repos to see whether it cuts tool calls without hurting accuracy.",
-          "caveats": "Third-party tool; its \"fewer tokens\" claims are the author's. Hooks run on every prompt, so review what is injected.",
+          "what_changed": "New since 0.29.8 (covered 30 Nov). 0.29.15 (3 Dec, 2:42am Sydney) sends anonymous daily usage totals, on by default: per-tool feature counts in ranges, with no ID, names, paths or messages, according to the release notes. `DO_NOT_TRACK` now turns off only these totals; the separate anonymous daily ping stops only with `NO_ANON_PING=1`. Settings → About → Privacy → \"See what's sent\" shows pending reports. Earlier releases this week (0.29.9 to 0.29.12) added annotation and review behind Claude Code's Team and Enterprise guard, a `/diagram` command, and a hold so a cloud agent's new or changed routine waits for your approval.",
+          "why_it_matters": "Developer tools that phone home need to be on your approved-software list with the right environment variables set; the changed meaning of `DO_NOT_TRACK` is easy to miss in a locked-down setup.",
+          "caveats": "Telemetry descriptions are the maintainer's own; we have not inspected the traffic.",
+          "how_to_try": "After updating, set `NO_ANON_PING=1` (and `DO_NOT_TRACK=1`) if your policy requires no outbound telemetry, restart, and confirm in Settings → About → Privacy.",
           "links": [
             {
-              "label": "Release v1.6.7",
-              "url": "https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7"
+              "label": "Release v0.29.15",
+              "url": "https://github.com/backnotprop/plannotator/releases/tag/v0.29.15"
             },
             {
-              "label": "Repo: colbymchenry/codegraph",
-              "url": "https://github.com/colbymchenry/codegraph"
+              "label": "Release v0.29.9",
+              "url": "https://github.com/backnotprop/plannotator/releases/tag/v0.29.9"
+            }
+          ]
+        },
+        {
+          "id": "openbot-1-2-4",
+          "headline": "OpenBot 1.2.4–1.2.7 strips secrets from the whole audit trail and adds shareable, versioned artifacts",
+          "takeaway": "A scrub command cleans keys from audit rows written before the upgrade; 1.2.6–1.2.7 fix sign-in and artifact access regressions.",
+          "tags": [
+            "OpenBot",
+            "Audit trail",
+            "Secrets"
+          ],
+          "sources": [
+            "GitHub release"
+          ],
+          "verdict": "Monitor only",
+          "what_changed": "New since 1.2.3 (covered 30 Nov). CopilotKit's OpenBot 1.2.4 (1 Dec, 10:08pm Sydney) removes secrets from every value before an audit row is written, not only fields named like secrets: vendor key shapes such as `sk-ant-`, `ghp_` and `AKIA`, Bearer values, private key blocks, JWTs and long random-looking tokens. The same rules apply to the OpenTelemetry export, error reports and Slack/Teams approval cards. `openbot scrub-audit-secrets` (dry run by default, `--apply` to change) cleans older rows. It also adds per-person, per-API-key and per-organisation request limits. 1.2.5 adds artifacts (documents, decks, dashboards, pages) that are versioned and shareable with people, teams or outside invitees, under admin controls; 1.2.6 and 1.2.7 fix artifact access and OpenBot Desktop sign-in problems that 1.2.5 introduced.",
+          "why_it_matters": "Agent audit logs often capture keys from commands and tool arguments; this is a concrete pattern (scrub before write, plus a backfill command) to copy or to ask of any agent platform you evaluate.",
+          "caveats": "Self-reported in release notes; 1.2.5 needed two follow-up fixes within a day. Artifact sharing outside the organisation should be off by default in a bank deployment; admins control it.",
+          "how_to_try": "On a test deployment, upgrade to 1.2.7, run `openbot scrub-audit-secrets` without `--apply` and review the dry-run report.",
+          "links": [
+            {
+              "label": "Release v1.2.4",
+              "url": "https://github.com/CopilotKit/OpenBot/releases/tag/v1.2.4"
+            },
+            {
+              "label": "Release v1.2.5",
+              "url": "https://github.com/CopilotKit/OpenBot/releases/tag/v1.2.5"
+            },
+            {
+              "label": "Release v1.2.7",
+              "url": "https://github.com/CopilotKit/OpenBot/releases/tag/v1.2.7"
             }
           ]
         }
