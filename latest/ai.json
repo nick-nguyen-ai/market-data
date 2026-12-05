@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "type": "ai",
-  "date": "2026-12-05",
-  "generated_at_utc": "2026-12-04T21:29:26Z",
-  "title": "Daily AI report · Saturday 5 Dec 2026",
+  "date": "2026-12-06",
+  "generated_at_utc": "2026-12-05T21:44:20Z",
+  "title": "Daily AI report · Sunday 6 Dec 2026",
   "top_stories": [
     {
-      "section_id": "models",
-      "card_id": "qwen4-35b-a3b",
-      "headline": "Alibaba releases Qwen4-35B-A3B: an Apache 2.0 multimodal model with 1M-token context, ready for local agents"
+      "section_id": "evals",
+      "card_id": "openai-apollo-access-dispute",
+      "headline": "OpenAI and Apollo Research publicly dispute how much access its 'embedded' safety evaluator gets"
     },
     {
       "section_id": "evals",
-      "card_id": "doj-si-compliance-guidance",
-      "headline": "US Justice Department guidance: prosecutors will look for scoped agent authority, real-time monitoring and independent testing"
+      "card_id": "braintrust-pi-vs-antigravity",
+      "headline": "Braintrust: the same Gemini 4 Neon model cost 45% less in Pi than in Antigravity on an MCP eval"
     },
     {
-      "section_id": "coding",
-      "card_id": "copilot-fusion-aa-index",
-      "headline": "Copilot Fusion tops Artificial Analysis's Coding Agent Index at about a third of the cost per task of Opus 5.5 in Claude Code"
+      "section_id": "models",
+      "card_id": "nvidia-nim-tuning",
+      "headline": "NVIDIA NIM ships auto-tuned profiles for 37 open models: 1.39x mean throughput, up to 2x"
     }
   ],
   "sections": [
@@ -27,116 +27,82 @@
       "name": "Coding Agents",
       "cards": [
         {
-          "id": "copilot-fusion-aa-index",
-          "headline": "Copilot Fusion tops Artificial Analysis's Coding Agent Index v2.1 at about a third of the cost per task of Opus 5.5 in Claude Code",
-          "takeaway": "Fusion (max) scores 60 at $4.13 per task; Opus 5.5 in Claude Code costs $12.61.",
+          "id": "opencode-2-4-5",
+          "headline": "OpenCode 2.4.5: MCP servers survive dropped connections",
+          "takeaway": "Tools stay listed and reconnect on the next call; a click-to-answer question UI lands in Desktop.",
           "tags": [
-            "Copilot",
-            "Benchmarks",
-            "Cost"
-          ],
-          "sources": [
-            "Artificial Analysis on X",
-            "GitHub docs"
-          ],
-          "verdict": "Worth reading",
-          "what_changed": "Artificial Analysis (AA), an independent benchmarking firm, posted on 5 Dec (4:01am Sydney) that Copilot Fusion (max) in GitHub Copilot CLI scores 60 on its Coding Agent Index v2.1, ahead of Gemini 4 Neon in Antigravity CLI (xhigh, 59), Claude Fable 5.2 in Claude Code (xhigh, 58) and Devin Fusion with Opus 5.5 + GPT-6 Luna (58). AA puts its cost per task at $4.13, against $6.86 for Gemini 4 Neon, $8.75 for Devin Fusion and $12.61 for Opus 5.5 in Claude Code (max). Fusion is a router that picks and combines Anthropic and OpenAI models per task. GitHub's docs give paid plans a 30% discount on model costs when using Fusion, through 31 Dec 2026.",
-          "why_it_matters": "A third-party score with cost per task is a useful input when your team weighs Copilot against Claude Code or Codex seats. Cost per task is the number to compare, not price per token.",
-          "caveats": "AA's index scores agent and model pairs on three benchmarks, so a 1–2 point lead is small. You don't choose which model Fusion uses, and the 30% Fusion discount runs only to 31 Dec 2026.",
-          "how_to_try": "Pick Copilot Fusion at its Max tier in Copilot CLI's model picker, run a task you've already timed in Claude Code or Codex, and compare cost and result.",
-          "links": [
-            {
-              "label": "Artificial Analysis on X",
-              "url": "https://x.com/ArtificialAnlys/status/2128897423720202341"
-            },
-            {
-              "label": "GitHub docs: About Copilot Fusion",
-              "url": "https://docs.github.com/en/copilot/concepts/models/copilot-fusion"
-            },
-            {
-              "label": "AA: index methodology",
-              "url": "https://artificialanalysis.ai/methodology/coding-agents-benchmarking"
-            },
-            {
-              "label": "@pierceboggan on X",
-              "url": "https://x.com/pierceboggan/status/2128899564019327157"
-            }
-          ]
-        },
-        {
-          "id": "codex-0-174",
-          "headline": "Codex 0.174: codex exec now follows your approval policy, plus Cloud chats from the terminal",
-          "takeaway": "Headless runs refuse requests that need a person to approve; /status shows live rate limits and permissions.",
-          "tags": [
-            "Codex",
-            "Approvals",
-            "CI"
+            "OpenCode",
+            "MCP",
+            "Reliability"
           ],
           "sources": [
             "GitHub release"
           ],
           "verdict": "Worth trying",
-          "what_changed": "Released 4 Dec (1:05pm Sydney). `codex exec` honours configured approvals for new chats, inherits the saved policy and reviewer when resuming or forking, warns when a human reviewer is required and declines requests that need interactive approval. `codex --cloud` starts a Cloud chat (`--env` picks the environment). `/status` opens a tabbed report with usage, rate limits and the chat's confirmed permissions. Sign-in offers guided setup for Google Cloud Vertex AI and custom gateways, which can fill the model picker from their `/models` endpoint. Remote plugin installs check the digest and signature of signed archives, and Linux and Windows sandboxes enforce file rules through symlinks and junctions.",
-          "why_it_matters": "If you run Codex in CI or scripts, the approval policy you set now holds in headless mode instead of being bypassed. Gateway support helps where all model traffic must go through an internal proxy.",
-          "caveats": "Cloud features need a Codex Cloud environment. 0.176 alphas are already out with no release notes.",
-          "how_to_try": "Update Codex, run `codex exec` on a task that needs a write approval and confirm it declines; then open `/status` in the TUI to check your permissions.",
+          "what_changed": "Released 5 Dec (10:55am Sydney). When an MCP (Model Context Protocol) server drops, its tools stay available and reconnect on the next call; failed first starts retry, and new sessions start from each server's saved tool list instead of waiting. A server that is gone (missing command, or a URL answering 404/410) is dropped. The `mcp_resilience` flag is removed, so this is now default. Also: `opencode run` without `-m` uses your most recent session's model; Anthropic-compatible endpoints that stream thinking without a signature (GLM, DeepSeek and others) keep thinking across turns; Desktop gets a question UI and a Run now button for timer automations.",
+          "why_it_matters": "Flaky MCP connections are a common cause of agent runs failing mid-task. Default reconnect behaviour makes long OpenCode sessions against internal MCP servers more dependable.",
+          "caveats": "Silent reconnects can hide an unhealthy server; check logs if a tool starts failing. The model-fallback change means runs without `-m` depend on your last session.",
+          "how_to_try": "Upgrade OpenCode, point it at an MCP server you can restart, kill the server mid-session and confirm the next tool call reconnects.",
           "links": [
             {
-              "label": "Release rust-v0.174.0",
-              "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0"
+              "label": "Release v2.4.5",
+              "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.5"
             }
           ]
         },
         {
-          "id": "claude-code-2-1-337",
-          "headline": "Claude Code 2.1.337: plugin install from a git address, background skills, and a built_in flag for hooks",
-          "takeaway": "Hooks can now tell Desktop's own MCP servers apart; a worktree fix stops refusals on paths like tests/eval.",
+          "id": "copilot-cli-1-0-122-pre",
+          "headline": "Copilot CLI 1.0.122 prerelease: orgs can allow \"allow-all\" only with a mandatory sandbox",
+          "takeaway": "Admins can permit allow-all mode only when sandboxing is enforced; local OpenTelemetry exports get size-based rollover.",
+          "tags": [
+            "Copilot",
+            "Sandboxing",
+            "Governance"
+          ],
+          "sources": [
+            "GitHub release"
+          ],
+          "verdict": "Monitor only",
+          "what_changed": "Two prereleases on 5 Dec (7:14am and 10:05am Sydney). 1.0.122-1 lets organisations permit allow-all mode only with mandatory sandbox enforcement, while external tools stay separately authorised; it also keeps an org-pinned Copilot Fusion tier when attaching local sessions. 1.0.122-0 adds `COPILOT_OTEL_FILE_EXPORTER_MAX_BYTES` for size-based rollover of local OpenTelemetry (OTel) exports (archives are never auto-deleted), `workspaceIndependent: true` for faster local MCP tools, and automatic renewal of rejected Microsoft Entra sign-ins.",
+          "why_it_matters": "Allow-all only inside a sandbox is the kind of guardrail a bank can sign off on for coding agents. OTel rollover helps if you keep local agent traces for audit.",
+          "caveats": "Prerelease builds; wait for the stable 1.0.122 notes before rolling out. The sandbox policy is an org setting, not a per-user one.",
+          "how_to_try": "If you admin a Copilot org, review the allow-all and sandbox policy once 1.0.122 ships stable; meanwhile test the prerelease with `COPILOT_OTEL_FILE_EXPORTER_MAX_BYTES` set.",
+          "links": [
+            {
+              "label": "Release v1.0.122-1",
+              "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.122-1"
+            },
+            {
+              "label": "Release v1.0.122-0",
+              "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.122-0"
+            }
+          ]
+        },
+        {
+          "id": "claude-changelog-hub",
+          "headline": "Anthropic launches one changelog for Claude, Claude Code and the Claude Platform",
+          "takeaway": "claude.com/changelog collects product updates with filters by surface (CLI, IDE, Desktop), model and plan.",
           "tags": [
             "Claude Code",
-            "Hooks",
-            "Plugins"
+            "Changelog"
           ],
           "sources": [
-            "GitHub release",
-            "X"
+            "Claude changelog",
+            "@addyosmani on X"
           ],
-          "verdict": "Worth trying",
-          "what_changed": "Released 5 Dec (6:25am Sydney). `/plugin install` in the terminal accepts a `git@`, `https://` or `owner/repo` address and activates the plugin at once. MCP (Model Context Protocol) server details passed to hooks gain `built_in`, which Claude Desktop sets on its own servers, some of which run commands or control the computer. Running skills can go to the background in Desktop, cloud and Remote Control sessions, except on third-party providers (`background: false` keeps one in the conversation). Fixes include worktree sessions and subagents refusing commands that name paths such as `tests/eval`, launches failing when `--allowedTools` held an old tool name (a 2.1.333 regression), and an MCP sign-in from one surface deleting another session's working sign-in.",
-          "why_it_matters": "`built_in` lets a pre-tool hook apply stricter rules to Desktop servers that can run commands, which matters if you write guardrail hooks for a team. The `--allowedTools` fix matters if your scripts pin a tool list.",
-          "caveats": "Background skills don't run on Bedrock, Vertex or other third-party providers. A plugin installed from any git address runs code on your machine, so check the source first.",
-          "how_to_try": "Run `claude update`, then log the `built_in` field in a PreToolUse hook to see which MCP servers your setup treats as built in.",
+          "verdict": "Monitor only",
+          "what_changed": "Anthropic's Addy Osmani posted on 5 Dec (6:04pm Sydney) that claude.com/changelog is the new home for updates across Claude, Claude Code and the Claude Platform. The page filters by feature, surface (including CLI and IDE), model, department and account type; recent entries include file checks for inference hooks (beta, 4 Dec) and the Terraform provider (beta, 3 Dec).",
+          "why_it_matters": "One filterable page (CLI, Enterprise, Security and compliance) is easier to watch for governance-relevant Claude Code changes than release notes spread across several sites.",
+          "caveats": "Detailed Claude Code version notes still live in the GitHub releases; the hub summarises.",
+          "how_to_try": "Bookmark claude.com/changelog and filter Surface = CLI and Feature = Security and compliance.",
           "links": [
             {
-              "label": "Release v2.1.337",
-              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
+              "label": "Claude changelog",
+              "url": "https://claude.com/changelog"
             },
             {
-              "label": "@ClaudeCodeLog on X",
-              "url": "https://x.com/ClaudeCodeLog/status/2128938020690645469"
-            }
-          ]
-        },
-        {
-          "id": "copilot-cli-1-0-121",
-          "headline": "Copilot CLI 1.0.121: git branch and tag commands now need normal approval",
-          "takeaway": "Plan mode no longer treats \"make a branch\" as permission to proceed; plugins can be installed from ZIP files with SHA-256 checks.",
-          "tags": [
-            "Copilot",
-            "Permissions",
-            "Plugins"
-          ],
-          "sources": [
-            "GitHub release"
-          ],
-          "verdict": "Worth trying",
-          "what_changed": "Released 5 Dec (4:16am Sydney). Commands that create, change or delete git branches or tags follow normal shell approval rules instead of being treated as read-only. In plan mode, Assisted Permissions no longer reads a request to make changes as approval to proceed, and Autopilot keeps reviewing other tool calls after auto-denying a subagent's call. Marketplace plugins can be installed from HTTPS ZIP archives with optional SHA-256 verification. In Copilot Fusion sessions, expanded task details show the model each subagent actually ran on.",
-          "why_it_matters": "These close gaps where an agent could change repository state without the approval step you expected, the kind of control a bank's change process relies on.",
-          "caveats": "Permission behaviour changes may add prompts to existing Autopilot workflows. 1.0.122-0 is a pre-release with more changes.",
-          "how_to_try": "Update Copilot CLI and ask it in plan mode to create a branch; check that it now asks for approval.",
-          "links": [
-            {
-              "label": "Release v1.0.121",
-              "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.121"
+              "label": "@addyosmani on X",
+              "url": "https://x.com/addyosmani/status/2129109534765703570"
             }
           ]
         }
@@ -147,137 +113,86 @@
       "name": "AI Evals, Safety & Governance",
       "cards": [
         {
-          "id": "doj-si-compliance-guidance",
-          "headline": "US Justice Department sets out how prosecutors will judge AI compliance programs",
-          "takeaway": "No new rules, but it expects scoped agent authority, real-time monitoring and independent testing.",
+          "id": "openai-apollo-access-dispute",
+          "headline": "OpenAI and Apollo Research dispute how much access the 'embedded' safety evaluator actually has",
+          "takeaway": "Apollo says its scope was cut to 'one part of one model's training'; OpenAI's head of research says Apollo had access to its highest-compute RL run to date.",
           "tags": [
-            "Regulation",
-            "Agent governance",
-            "US"
+            "Third-party evals",
+            "Safety",
+            "OpenAI"
           ],
           "sources": [
-            "DOJ press release",
-            "The Record",
-            "Law-firm briefing"
+            "TechCrunch",
+            "OpenAI",
+            "Apollo Research"
           ],
           "verdict": "Worth reading",
-          "what_changed": "On 3 Dec (US time), the Department of Justice and its Super Intelligence (SI) Task Force issued guidance that prosecutors will use when evaluating compliance programs at companies that develop, deploy or use AI, which DOJ calls SI. Associate Deputy Attorney General Stephen Weiss said participants should \"scope agent authority, monitor impact in real time, and welcome independent testing\". The Record reports DOJ said it will not act as a \"general regulator\" of AI. Law-firm summaries say it creates no new legal obligations and points to inventories of AI uses, qualified human oversight, records of instructions and system actions, and tested safeguards.",
-          "why_it_matters": "This is close to a checklist for agent validation: permission scope, action logs, monitoring and independent tests. Mapping your existing controls to it is cheap evidence for audit and model-risk teams.",
-          "caveats": "US guidance only, and it is about how prosecutors assess programs, not a statute. The detailed points come from the memo as summarised by law firms; read the memo itself before citing it.",
+          "what_changed": "OpenAI signed Apollo Research, METR, Transluce and Goodfire on 16 Nov for 'embedded assessments' with deep access to internal models. Apollo's head of research Alex Meinke posted that OpenAI 'has interpreted the full scope of our assessment to be one part of one model's training'. OpenAI head of research Mark Chen called that a 'mischaracterization' and said the evaluators had access to OpenAI's 'highest-compute RL run to date', plus documentation, sampling access to checkpoints, all training transcripts, monitors and staff; he added that Apollo can request more access. Under the pilot's terms OpenAI can redact confidential information from Apollo's final report.",
+          "why_it_matters": "When a vendor cites independent safety testing, this shows why to ask what scope the assessor actually had and what could be redacted. That question belongs in your model-risk reviews.",
+          "caveats": "Both accounts come from the parties themselves; discussions are reported as ongoing. RL = reinforcement learning.",
           "links": [
             {
-              "label": "DOJ press release",
-              "url": "https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance"
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
             },
             {
-              "label": "The Record",
-              "url": "https://therecord.media/artificial-intelligence-doj-regulation"
+              "label": "OpenAI: embedded assessments (16 Nov)",
+              "url": "https://openai.com/index/our-first-phase-of-embedded-assessments/"
             },
             {
-              "label": "Seyfarth Shaw briefing",
-              "url": "https://www.seyfarth.com/news-insights/doj-applies-its-corporate-compliance-framework-to-super-intelligence-what-companies-and-government-contractors-should-know.html"
+              "label": "Apollo: pilot announcement (16 Nov)",
+              "url": "https://www.apolloresearch.ai/blog/pilot-towards-embedded-evaluations"
             }
           ]
         },
         {
-          "id": "inspect-ai-0-3-295",
-          "headline": "Inspect AI 0.3.295 keeps API credentials out of eval logs",
-          "takeaway": "Also fixes a numeric scorer that marked \"160%\" correct against \"60%\"; retries of old logs may need keys passed again.",
+          "id": "braintrust-pi-vs-antigravity",
+          "headline": "Braintrust eval: Gemini 4 Neon costs 45% less in Pi (Code Mode) than in Antigravity (direct MCP)",
+          "takeaway": "Same 20 trace questions, all correct; Pi used 70% fewer tokens, but Opus 5.5 in Claude Code was cheaper than both.",
           "tags": [
-            "Inspect AI",
             "Evals",
-            "Secrets"
+            "Cost",
+            "MCP"
           ],
           "sources": [
-            "GitHub release"
-          ],
-          "verdict": "Worth trying",
-          "what_changed": "Released 5 Dec (4:22am Sydney). Credentials in model args and request headers are no longer written to eval logs, and download and retry logs drop URL credentials. Breaking: `eval_retry()` refuses a log whose config held a credential, so pass it again with `extra_headers`, `model_args` or `model_roles`. Also: `match(numeric=True)` no longer scores \"160%\" correct against a \"60%\" target, cost limits refuse calls to models with no cost data, and `turn_limit(N)` allows N generations.",
-          "why_it_matters": "Eval logs get shared with reviewers and stored for audit; keys in them are a real leak path. The scorer fix may change numeric-match results you already reported.",
-          "caveats": "Logs with a redacted base URL can't be retried. Re-run any numeric-match evals whose scores you rely on.",
-          "links": [
-            {
-              "label": "Release 0.3.295",
-              "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.295"
-            }
-          ]
-        },
-        {
-          "id": "claude-inference-hooks-file-checks",
-          "headline": "Claude Enterprise: inference hooks can now allow or block uploaded files (beta)",
-          "takeaway": "Your own security server checks some claude.ai uploads before they are stored.",
-          "tags": [
-            "Claude Enterprise",
-            "DLP",
-            "Guardrails"
-          ],
-          "sources": [
-            "Claude release notes"
+            "Braintrust eval",
+            "Braintrust on X"
           ],
           "verdict": "Worth reading",
-          "what_changed": "Anthropic's release notes for 4 Dec say file checks for inference hooks are in beta for Claude Enterprise organizations: \"Your AI security server can allow or deny some files that members upload on claude.ai before they're stored.\"",
-          "why_it_matters": "DLP (data-loss prevention) on uploads is a common blocker for rolling Claude out to bank staff; this puts the decision in a server your security team controls.",
-          "caveats": "Beta, Enterprise only, and the notes say \"some files\" without listing which types are covered.",
+          "what_changed": "Braintrust published on 5 Dec (7:02am Sydney) an eval of 20 questions over 4,000 traces via the Braintrust MCP server. Pi 1.7.0 with Code Mode: $0.97 per correct answer, $19.44 estimated spend, 16.64M tokens, 1,249 MCP calls. Antigravity with direct MCP calls: $1.78 per correct answer, $35.57, 55.92M tokens, 783 calls. Both scored 20/20. Claude Code with Opus 5.5 cost $0.78 per correct answer from Braintrust's earlier run. Braintrust says most of the avoided tokens were cheap cache reads; uncached input and output account for most of the $16.13 saving.",
+          "why_it_matters": "Same model, different harness, almost double the cost: when you compare agents for a bank workload, measure cost per correct answer by harness, not just by model.",
+          "caveats": "Vendor-run eval on one task type (trace investigation) with 20 questions. Costs are estimated from token counts.",
           "links": [
             {
-              "label": "Claude Platform release notes",
-              "url": "https://platform.claude.com/docs/en/release-notes/overview"
-            }
-          ]
-        },
-        {
-          "id": "langfuse-4-94",
-          "headline": "Langfuse 4.94 adds model access policies to its AI gateway and a confirm step before traces go public",
-          "takeaway": "Admins can limit which models a gateway serves; Enterprise Edition can encrypt the S3 event bucket.",
-          "tags": [
-            "Langfuse",
-            "Observability",
-            "Access control"
-          ],
-          "sources": [
-            "GitHub release",
-            "X"
-          ],
-          "verdict": "Worth trying",
-          "what_changed": "Released 4 Dec (9:53pm Sydney). The AI gateway gains model access policies. Making a trace or session public now asks for confirmation. Enterprise Edition can encrypt the S3 event bucket. Metadata keys can be shown as tracing-table columns, and Topics shows when clusters were processed and when they run each day.",
-          "why_it_matters": "Model allow-lists at the gateway and a guard on public trace links are both controls an internal audit would ask about for an LLM observability stack.",
-          "caveats": "S3 bucket encryption is an Enterprise Edition feature. Release notes are brief; check the docs for how policies are scoped.",
-          "links": [
-            {
-              "label": "Release v4.94.0",
-              "url": "https://github.com/langfuse/langfuse/releases/tag/v4.94.0"
+              "label": "Braintrust: Pi vs Antigravity eval",
+              "url": "https://www.braintrust.dev/evals/gemini-4-neon-trace-investigations"
             },
             {
-              "label": "@langfuse on X",
-              "url": "https://x.com/langfuse/status/2128872289747824816"
+              "label": "Braintrust on X",
+              "url": "https://x.com/braintrust/status/2128943160483106869"
             }
           ]
         },
         {
-          "id": "white-house-ai-accord-deadlines",
-          "headline": "White House AI task force sets deadlines for frontier labs: external safety auditors by 31 Dec",
-          "takeaway": "Voluntary accord signatories are also to set internal-control standards by 31 Jan 2027.",
+          "id": "aparna-judge-in-ci",
+          "headline": "Arize's Aparna Dhinakaran on when to run LLM-as-judge in CI/CD (unverified)",
+          "takeaway": "Argues judges add cost and latency to every build but catch behaviour deterministic checks miss.",
           "tags": [
-            "Policy",
-            "Frontier safety",
-            "US"
+            "LLM-as-judge",
+            "CI",
+            "Evals"
           ],
           "sources": [
-            "Semafor",
-            "InsideAI News"
+            "@aparnadhinak on X"
           ],
           "verdict": "Monitor only",
-          "what_changed": "Semafor reported on 3 Dec (US time), citing an administration official, that signatories of the White House AI accord (SpaceX, Google, Meta, Nvidia, OpenAI and Anthropic) committed to form internal safety teams and hire external auditors by 31 Dec 2026, and to announce a process for internal controls that check models don't access digital or technical systems in unexpected ways. By 31 Jan 2027 they are to have minimum internal-control standards and independent committees reviewing compliance. The task force will work through the Frontier Model Forum.",
-          "why_it_matters": "External audits and internal controls at the model vendors may give banks more vendor assurance material for third-party risk reviews.",
-          "caveats": "Voluntary, with no stated penalties, and \"critical areas\" is not fully defined. Details come from press reports, not a published White House document.",
+          "what_changed": "Arize AI founder Aparna Dhinakaran posted on 5 Dec (12:24pm Sydney) that LLM-as-judge evals in CI/CD (continuous integration and delivery) add cost and latency to every build, but deterministic evals can't cover every behavioural path. The Arize write-up she quoted, an X article, compares four CI designs on Arize's docs repo: deterministic rules were cheapest and most consistent but caught no content defects; an LLM judge caught the most defects but blocked the most clean PRs; a hybrid had the best accuracy but higher latency.",
+          "why_it_matters": "This is the exact trade-off in gating agent releases: a cheap deterministic suite on every commit, with judge evals on a narrower trigger.",
+          "caveats": "Vendor-run benchmark on one docs repo, published only on X; Arize says run records will follow, so the results can't yet be checked.",
           "links": [
             {
-              "label": "Semafor",
-              "url": "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs"
-            },
-            {
-              "label": "InsideAI News",
-              "url": "https://insideai.news/news/ai-policy-and-regulation/white-house-ai-accord-implementation/16557/"
+              "label": "@aparnadhinak on X",
+              "url": "https://x.com/aparnadhinak/status/2129023960444457450"
             }
           ]
         }
@@ -288,151 +203,73 @@
       "name": "Agent Engineering & Frameworks",
       "cards": [
         {
-          "id": "ai-sdk-7-1",
-          "headline": "Vercel AI SDK 7.1: steering, typed decisions, code mode and harness adapters for Copilot, Cursor and Cline",
-          "takeaway": "One release adds mid-run corrections, probability-scored decisions and on-demand tool search.",
+          "id": "pydantic-ai-2-79",
+          "headline": "Pydantic AI 2.79: tool behaviour annotations, plus loop detection on by default in Coder",
+          "takeaway": "Tools can declare read_only, destructive, idempotent, open_world and long_running; durable runs refuse unsupported capabilities.",
           "tags": [
-            "AI SDK",
-            "TypeScript",
-            "Agents"
+            "Pydantic AI",
+            "Tool safety",
+            "Durable agents"
           ],
           "sources": [
             "GitHub release"
           ],
           "verdict": "Worth trying",
-          "what_changed": "Released 4 Dec (7:32am Sydney). New `HarnessAgent` adapters cover Cline, Cursor, fx, GitHub Copilot and Grok Build, and the Codex adapter supports steering during a turn. `experimental_createSteering()` adds `steer()` (inject at the next step) and `queue()` (hold until the task ends). `experimental_decide` answers typed choice, score, boolean and bounding-box questions, with a probability on boolean answers. `@ai-sdk/code-mode` lets models write JS/TS that calls tools in a QuickJS sandbox, and `toolSearch()` loads tools marked `deferLoading` on demand. Also: batch jobs, `toolCallConcurrency`, `streamRetries` and a `firstChunkMs` timeout.",
-          "why_it_matters": "Typed decisions with probabilities are a ready-made building block for LLM-as-judge (an LLM grading outputs) gates with thresholds. Steering and per-step error hooks help keep long agent runs controllable.",
-          "caveats": "Most new APIs carry the `experimental_` prefix and may change. Probabilities depend on provider support.",
+          "what_changed": "Released 5 Dec (8:37am Sydney). `ToolDefinition` gains `ToolAnnotations` behaviour facts (`read_only`, `destructive`, `idempotent`, `open_world`, `long_running`). `DetectLoops` and `WrapUpAtLimits` are now on by default in `Coder`, with off switches. Capabilities that cannot run durably are refused wherever they enter a durable run, and `AskUser` / deferred tool-call handlers can wait durably in a pgtask task. Also new: `ConvertFiles` (converts images a model cannot read) and public response-validation hooks on `OpenAIChatModel`.",
+          "why_it_matters": "Marking tools destructive or read-only gives you a typed hook for approval policies, which is exactly what reviewers ask for in agentic banking apps.",
+          "caveats": "Annotations are declarations; you still need your own policy to act on them. Check behaviour changes if you use `Coder`.",
           "links": [
             {
-              "label": "Release ai@7.1.0",
-              "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.0"
-            },
-            {
-              "label": "AI SDK docs: decisions",
-              "url": "https://ai-sdk.dev/docs/ai-sdk-core/decisions"
+              "label": "Release v2.79.0",
+              "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0"
             }
           ]
         },
         {
-          "id": "gemini-system-input",
-          "headline": "Gemini API lets you change system instructions and tools mid-conversation without losing the cache",
-          "takeaway": "A new system_input step carries system-level authority at any turn (preview).",
+          "id": "hwchase-tickets-agents",
+          "headline": "Harrison Chase: ticketing systems solve hard agent problems (specs, async human review, long-horizon state)",
+          "takeaway": "An X article from LangChain's CEO arguing tickets work as the interface between humans and agents.",
           "tags": [
-            "Gemini API",
-            "Context engineering",
-            "Caching"
+            "Agent patterns",
+            "Human-in-the-loop"
           ],
           "sources": [
-            "Google blog",
-            "Gemini docs",
-            "X"
+            "@hwchase17 on X"
           ],
-          "verdict": "Worth trying",
-          "what_changed": "Announced 3 Dec (US time) in preview in the Interactions API. You can send a `system_input` step at any turn with new system instructions or tool changes. Google says it carries the same authority as the top-level system instruction, takes precedence over user messages, and keeps earlier turns cached. Previously developers either put rules in a user message, which carries less weight and users can imitate, or rewrote the system prompt and paid to reprocess the whole history.",
-          "why_it_matters": "Long-running agents often gain or lose permissions mid-session; this lets you tighten rules (for example after a risk check) without a cache miss or burying policy in user text.",
-          "caveats": "Preview, Interactions API only; generateContent isn't supported.",
+          "verdict": "Monitor only",
+          "what_changed": "LangChain CEO Harrison Chase posted an X article on 6 Dec (4:03am Sydney) arguing ticketing systems address three agent-engineering problems: human to agent (evals and specs), agent to human (asynchronous human-in-the-loop, HITL) and agent to agent (long-horizon state). In a follow-up he agreed tickets are also useful for audits.",
+          "why_it_matters": "Tickets already carry approvals and audit trails in a bank, so using them as the agent hand-off point could reuse controls you already have.",
+          "caveats": "Opinion piece, not a release. Read on X only.",
           "links": [
             {
-              "label": "Google blog",
-              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/"
+              "label": "X article",
+              "url": "https://x.com/i/article/2129254598766628864"
             },
             {
-              "label": "Gemini docs",
-              "url": "https://aistudio.google.com/docs/mid-conversation-instructions"
-            },
-            {
-              "label": "@_philschmid on X",
-              "url": "https://x.com/_philschmid/status/2128766079128473762"
+              "label": "@hwchase17 on X",
+              "url": "https://x.com/hwchase17/status/2129260263098679585"
             }
           ]
         },
         {
-          "id": "openai-agents-sdk-1-0-alpha-4",
-          "headline": "OpenAI Agents SDK 1.0 alpha.4: your instructions now replace the Codex base prompt",
-          "takeaway": "Also adds JSON Schema checks on final answers, an A2A client and offline tests with scripted replies.",
+          "id": "crewai-1-15-50",
+          "headline": "crewAI 1.15.50: approvals can record a reason when a paused call resumes",
+          "takeaway": "Small release adding an approval stand-in with a reason field, plus schema-preservation fixes.",
           "tags": [
-            "OpenAI Agents SDK",
-            "Python",
-            "Testing"
+            "crewAI",
+            "Approvals"
           ],
           "sources": [
             "GitHub release"
           ],
           "verdict": "Monitor only",
-          "what_changed": "Released 4 Dec (2:46pm Sydney). Custom instructions passed to `Agent` now replace the Codex base prompt; set `instructions_mode=\"codex\"` to append as in alpha.3. Highlights: validate final answers against JSON Schema, tool policies and deferred function definitions, MCP servers including stdio servers in sandboxes, agents callable as tools, an A2A (Agent2Agent protocol) client for approved endpoints, Redis session checkpoints, OpenTelemetry tracing, and offline testing with scripted Responses API replies.",
-          "why_it_matters": "Scripted offline replies make agent tests deterministic in CI, and schema validation catches malformed outputs before they reach downstream systems.",
-          "caveats": "Alpha, with a silent behaviour change for anyone on alpha.3. v0 and v1 share the `openai-agents` package name, so use separate environments.",
+          "what_changed": "Released 5 Dec (9:04am Sydney). Adds an \"approval stand-in\" to specify the reason for a resumed call, and fixes preservation of any-value schemas in strict anyOf/oneOf.",
+          "why_it_matters": "A recorded reason on each approval is useful audit evidence for human-approved tool calls.",
+          "caveats": "Short release notes; behaviour details are in the linked PRs only.",
           "links": [
             {
-              "label": "Release v1.0.0-alpha.4",
-              "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4"
-            }
-          ]
-        },
-        {
-          "id": "anthropic-terraform-provider",
-          "headline": "Anthropic Terraform provider (beta) manages workspaces, service accounts and Managed Agents as code",
-          "takeaway": "Agents, environments, vaults and skills become reviewable Terraform resources.",
-          "tags": [
-            "Terraform",
-            "Claude Platform",
-            "Infra as code"
-          ],
-          "sources": [
-            "Claude release notes",
-            "GitHub release",
-            "Terraform Registry"
-          ],
-          "verdict": "Worth trying",
-          "what_changed": "v0.1.0 was released 4 Dec (5:54am Sydney) as a public beta. It manages organization resources (workspaces, service accounts, Workload Identity Federation issuers and federation rules) and Claude Managed Agents resources (agents, environments, vaults and skills). Coverage is narrower on Claude via Google Cloud, Claude Platform on AWS and Managed Agents on Amazon Bedrock. Install from the Terraform Registry as `anthropics/anthropic`.",
-          "why_it_matters": "Defining agents and their access in Terraform puts them through the same code review, change records and drift checks as the rest of a bank's infrastructure.",
-          "caveats": "Beta: breaking changes are possible. Resource coverage differs by platform.",
-          "links": [
-            {
-              "label": "Claude release notes",
-              "url": "https://platform.claude.com/docs/en/release-notes/overview"
-            },
-            {
-              "label": "GitHub releases",
-              "url": "https://github.com/anthropics/terraform-provider-anthropic/releases"
-            },
-            {
-              "label": "Terraform Registry",
-              "url": "https://registry.terraform.io/providers/anthropics/anthropic/latest"
-            }
-          ]
-        },
-        {
-          "id": "hf-container-repos",
-          "headline": "Hugging Face Hub now hosts Docker images next to models and datasets",
-          "takeaway": "Container Repos use the same org permissions and tokens; changed layers upload only what changed.",
-          "tags": [
-            "Hugging Face",
-            "Containers",
-            "MLOps"
-          ],
-          "sources": [
-            "HF changelog",
-            "HF docs",
-            "X"
-          ],
-          "verdict": "Monitor only",
-          "what_changed": "Launched 4 Dec. Container Repos host Docker and other OCI images on the Hub, served from the cr.hf.co registry, and are turned on in account or organization settings. Hugging Face says they share org permissions, tokens and storage with other repos, and that its Xet storage deduplicates layers at the chunk level, so a small change to a large inference image re-uploads only that part.",
-          "why_it_matters": "Keeping an eval or inference image beside the model it serves, under one access policy, makes it easier to reproduce a validated setup later.",
-          "caveats": "New and opt-in. Check whether your organization allows public registries before using it.",
-          "links": [
-            {
-              "label": "HF changelog",
-              "url": "https://huggingface.co/changelog/enable-container-repos"
-            },
-            {
-              "label": "HF docs: Container Repos",
-              "url": "https://huggingface.co/docs/hub/containers"
-            },
-            {
-              "label": "@huggingface on X",
-              "url": "https://x.com/huggingface/status/2128879369602867696"
+              "label": "Release 1.15.50",
+              "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.50"
             }
           ]
         }
@@ -443,105 +280,80 @@
       "name": "Models & Major Releases",
       "cards": [
         {
-          "id": "qwen4-35b-a3b",
-          "headline": "Alibaba releases Qwen4-35B-A3B: an Apache 2.0 multimodal model with 1M-token context",
-          "takeaway": "Small enough to run locally; Ollama and vLLM supported it on day one.",
+          "id": "nvidia-nim-tuning",
+          "headline": "NVIDIA NIM ships auto-tuned serving profiles for 37 open models: 1.39x mean throughput, up to 2x",
+          "takeaway": "An agent-driven tuning loop beat default vLLM/SGLang settings on the same model and GPU, within latency caps.",
           "tags": [
-            "Qwen",
-            "Open weights",
-            "Local models"
-          ],
-          "sources": [
-            "HF blog",
-            "Model card",
-            "vLLM blog",
-            "Ollama release",
-            "X"
-          ],
-          "verdict": "Worth trying",
-          "what_changed": "Released 4 Dec (about 1pm Sydney) under Apache 2.0. Hugging Face describes a mixture-of-experts (MoE) model with 256 routed experts, about 35B main parameters and about 3.8B active per token, plus about 20.5B per-layer n-gram embedding parameters (about 56B total), taking text, image and video input with a 1M-token native context. vLLM says the FP8 checkpoint generates 514 tokens/s for a single request on one B300 and fits a 1M context on one GPU. Ollama 0.40.21 adds it. Qwen says it outperforms dense Qwen3.8-27B and matches Qwen3.8-Flash-Next at about a third of the size.",
-          "why_it_matters": "A permissively licensed local model with tool use and long context is a realistic candidate for on-premises agent experiments where data can't leave the bank.",
-          "caveats": "Benchmark claims are Qwen's own. Sources differ on active parameters: Qwen's post says 3B, Hugging Face says about 3.8B.",
-          "links": [
-            {
-              "label": "HF blog: Welcome Qwen 4",
-              "url": "https://huggingface.co/blog/qwen4"
-            },
-            {
-              "label": "Model card",
-              "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
-            },
-            {
-              "label": "vLLM blog",
-              "url": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b"
-            },
-            {
-              "label": "Ollama v0.40.21",
-              "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21"
-            },
-            {
-              "label": "@Alibaba_Qwen on X",
-              "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077"
-            }
-          ]
-        },
-        {
-          "id": "molmo-3",
-          "headline": "Ai2 releases Molmo 3: open 4B and 8B vision-language models for 3D understanding and pointing",
-          "takeaway": "Released with training data and code; aimed at spatial and embodied tasks.",
-          "tags": [
-            "Ai2",
             "Open models",
-            "Vision"
+            "Inference",
+            "NVIDIA"
           ],
           "sources": [
-            "Ai2 blog",
-            "Hugging Face"
+            "NVIDIA technical blog",
+            "NVIDIA AI on X"
           ],
-          "verdict": "Monitor only",
-          "what_changed": "Announced 3 Dec (US time). Molmo 3 comes in 4B and 8B sizes with the data used to train them and the training code. It builds on the token-based pointing design from MolmoPoint, adds segmentation, depth and surface-orientation understanding, and was trained in two stages: images first, then video and multi-image input, drawing on 22.32 million unique training examples in the second stage.",
-          "why_it_matters": "Fully open weights, data and code make it a useful reference for auditing how a vision model was trained, though it's not a coding or text model.",
-          "caveats": "Results are Ai2's own. Focused on vision and robotics-style tasks.",
+          "verdict": "Worth reading",
+          "what_changed": "NVIDIA said on 5 Dec (11:27am Sydney) that NIM microservices now ship tuned, validated configurations for 37 open models. Across 58 model–GPU combinations on B200, H200 and GB300 NVL72, NVIDIA reports a geometric mean of 1.39x output-token throughput per GPU over the default open-source engine, with mean inter-token latency ≤ 20 ms and time to first token ≤ 10 s. Top results: Gemma 4 26B 2.01x on one H200; Llama 3.1 8B 1.96x on GB300. Changes include FP8 KV cache, batching budgets, CUDA graph sizes and speculative decoding; weights, precision and context length are held constant. Some models gained ~3% or less.",
+          "why_it_matters": "If your bank self-hosts open models, serving configuration alone can be worth more than a GPU upgrade; the blog lists what was changed so you can test it on vLLM yourself.",
+          "caveats": "Vendor-measured. Gains vary widely by model and GPU; NIM requires NVIDIA licensing for production.",
           "links": [
             {
-              "label": "Ai2 blog: Molmo 3",
-              "url": "https://allenai.org/blog/molmo3"
+              "label": "NVIDIA technical blog",
+              "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/"
             },
             {
-              "label": "HF blog: Molmo 3",
-              "url": "https://huggingface.co/blog/allenai/molmo3"
+              "label": "NVIDIA AI on X",
+              "url": "https://x.com/NVIDIAAI/status/2129009645079695859"
             }
           ]
         },
         {
-          "id": "subq-savant",
-          "headline": "Subquadratic launches SubQ Savant, a reasoning model with a 4M-token context window",
-          "takeaway": "Sparse attention keeps compute per token flat as context grows, the company says.",
+          "id": "gemini-api-neon-quota",
+          "headline": "Gemini API adds instant quota tier upgrades as Neon passes 100 trillion tokens (unverified)",
+          "takeaway": "Google's Logan Kilpatrick also cites caching changes lifting hit rates by more than 10% in many cases.",
           "tags": [
-            "Long context",
-            "Sparse attention",
-            "API"
+            "Gemini",
+            "API",
+            "Caching"
           ],
           "sources": [
-            "Subquadratic blog",
-            "SubQ docs"
+            "@OfficialLoganK on X"
           ],
           "verdict": "Monitor only",
-          "what_changed": "Announced 2 Dec. Subquadratic says Savant combines a 4 million-token context window with reliable retrieval and constant compute per token, using its sparse attention architecture, and targets whole codebases, large document sets and long agent histories. The API model ID is `subq-savant-1.4`, via Chat Completions and Responses APIs, with input and output sharing the 4M window. The Neuron reports announced pricing of $0.10 per million input tokens and $0.50 per million output tokens.",
-          "why_it_matters": "If it holds up, it's an alternative to retrieval pipelines for reviewing large repos or long agent traces in one pass.",
-          "caveats": "All capability claims are the vendor's; there's no independent long-context evaluation yet. The pricing figure comes from a newsletter, not the docs page we checked.",
+          "what_changed": "Logan Kilpatrick posted on 5 Dec (9:52am Sydney) that the Gemini API rolled out instant quota tier upgrades and caching improvements driving cache hit rates 'in many cases' more than 10% higher, and at 11:34am that Gemini 4 Neon has processed 100 trillion tokens in the API.",
+          "why_it_matters": "Higher cache hit rates cut the cost of long agent sessions; worth checking in your own usage dashboards if you run Neon.",
+          "caveats": "X posts only; no official changelog entry found. Hit-rate gains are self-reported and vary.",
           "links": [
             {
-              "label": "Subquadratic: Introducing SubQ Savant",
-              "url": "https://subq.ai/introducing-subq-savant"
+              "label": "@OfficialLoganK: quota and caching",
+              "url": "https://x.com/OfficialLoganK/status/2128985771411673205"
             },
             {
-              "label": "SubQ docs: models",
-              "url": "https://docs.subq.ai/using-the-api/models/"
-            },
+              "label": "@OfficialLoganK: 100T tokens",
+              "url": "https://x.com/OfficialLoganK/status/2129011456029122582"
+            }
+          ]
+        },
+        {
+          "id": "ollama-0-40-22-rc0",
+          "headline": "Ollama 0.40.22 release candidate: Qwen4 reasoning-effort levels and faster Inkling 2 Mini on Mac",
+          "takeaway": "Early build tidies support for this week's Qwen4 release.",
+          "tags": [
+            "Ollama",
+            "Local models",
+            "Qwen4"
+          ],
+          "sources": [
+            "GitHub release"
+          ],
+          "verdict": "Monitor only",
+          "what_changed": "Released 6 Dec (3:41am Sydney) as a prerelease. Ollama now advertises only the reasoning-effort levels Qwen4 supports, speeds up Inkling 2 Mini on Metal (Apple GPUs), and persists inactive conversation caches in the MLX runner.",
+          "why_it_matters": "If you are trying Qwen4 locally for agent tests, this fixes the effort settings exposed to clients.",
+          "caveats": "Release candidate; wait for the stable build.",
+          "links": [
             {
-              "label": "The Neuron, 4 Dec",
-              "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-4-2026/"
+              "label": "Release v0.40.22-rc0",
+              "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0"
             }
           ]
         }
@@ -552,122 +364,78 @@
       "name": "AI Industry, Policy & Banking",
       "cards": [
         {
-          "id": "apra-asic-super-ai-roundtables",
-          "headline": "APRA and ASIC tell super funds to check how AI is used in practice, not just whether a policy exists",
-          "takeaway": "Regulators flag continuous monitoring, control testing and concentration on a few tech providers.",
+          "id": "f5-zenity",
+          "headline": "F5 to buy AI agent security company Zenity for about $700M",
+          "takeaway": "Its third AI security deal in 15 months, after CalypsoAI and SurePath AI.",
           "tags": [
-            "APRA",
-            "ASIC",
-            "Australia"
+            "Agent security",
+            "M&A"
           ],
           "sources": [
-            "APRA"
+            "F5 press release",
+            "SecurityWeek"
           ],
           "verdict": "Worth reading",
-          "what_changed": "Published 4 Dec. APRA and ASIC summarised two Superannuation CEO Roundtables held on 22 and 28 Oct on geopolitical preparedness, cyber risk and frontier AI. Participants said AI is increasing the speed and scale of cyber threats and that periodic reviews may not suffice, favouring more continuous threat monitoring, control testing and assessment of technology providers. Trustees discussed moving beyond whether an AI policy exists to how AI is used, how outputs are checked against business rules and member obligations, and how third-party integrations are governed. Reliance on a small group of technology, cloud, custody and payments providers was a recurring concern.",
-          "why_it_matters": "The same regulators supervise banks. \"How outputs are checked against business rules\" is exactly what an agent eval suite evidences, so it supports continuous rather than one-off validation.",
-          "caveats": "A summary of discussions among super trustees, not new prudential standards or guidance for banks.",
+          "what_changed": "F5 announced on 3 Dec (US time) its intent to acquire Zenity, which sells AI agent security and governance, and will integrate it into one AI security platform covering users, models and agents. SecurityWeek reports the price at about $700 million and says it follows F5's purchases of CalypsoAI ($180M) and SurePath AI ($50M). Securities.io reports funding from cash and a new $500 million term loan.",
+          "why_it_matters": "Agent security is consolidating into network and API gateway vendors that banks already run, which may change where agent guardrails sit in your architecture.",
+          "caveats": "Deal not yet closed. The price is reported by press, not in the F5 release.",
           "links": [
             {
-              "label": "APRA: roundtables summary",
-              "url": "https://www.apra.gov.au/news-and-publications/apra-and-asic-host-superannuation-ceo-roundtables-october-2026"
-            }
-          ]
-        },
-        {
-          "id": "cognition-78b",
-          "headline": "Cognition raises over $3B at a $78B valuation; Devin run-rate revenue tops $1.4B",
-          "takeaway": "Daily merged Devin PRs are up 95% since September, the company says.",
-          "tags": [
-            "Cognition",
-            "Coding agents",
-            "Funding"
-          ],
-          "sources": [
-            "Cognition blog"
-          ],
-          "verdict": "Monitor only",
-          "what_changed": "Announced 3 Dec (US time). Cognition says it raised over $3 billion at a $78 billion valuation, led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. Since its last round in September, it says daily merged Devin pull requests rose 95% and revenue run-rate grew from nearly $900M to over $1.4B. It also cites the launch of Devin Bots and Devin Security 2.0.",
-          "why_it_matters": "Shows how fast enterprise spend on autonomous coding agents is growing, a useful benchmark when your bank sizes its own agent budget.",
-          "caveats": "Growth figures are company-reported, and run-rate is not audited revenue.",
-          "links": [
-            {
-              "label": "Cognition: Cognition at $78B",
-              "url": "https://cognition.com/blog/cognition-at-78b"
-            }
-          ]
-        },
-        {
-          "id": "baseten-series-g",
-          "headline": "Baseten raises a $3B Series G for model inference and training infrastructure",
-          "takeaway": "The inference provider pitches itself as an \"operating system for intelligence\".",
-          "tags": [
-            "Baseten",
-            "Inference",
-            "Funding"
-          ],
-          "sources": [
-            "Baseten blog"
-          ],
-          "verdict": "Monitor only",
-          "what_changed": "Announced 3 Dec. Baseten, which runs dedicated inference for custom models, model APIs, training and agent sandboxes, announced a $3 billion Series G. It is one of two $3B AI rounds announced the same day, alongside Cognition's.",
-          "why_it_matters": "Large rounds for inference platforms point to more competition on hosting open models such as Qwen4, relevant if you plan to self-host evaluation or agent models.",
-          "caveats": "The announcement focuses on positioning; check the post for valuation and investor details before quoting them.",
-          "links": [
-            {
-              "label": "Baseten: Series G",
-              "url": "https://www.baseten.co/blog/announcing-our-series-g/"
-            }
-          ]
-        },
-        {
-          "id": "openai-california-government",
-          "headline": "OpenAI signs a statewide deal giving California public servants its tools at half the usage price",
-          "takeaway": "No minimum seat count or spending commitment for state and local agencies.",
-          "tags": [
-            "OpenAI",
-            "Government",
-            "Enterprise"
-          ],
-          "sources": [
-            "OpenAI"
-          ],
-          "verdict": "Monitor only",
-          "what_changed": "Announced 4 Dec. OpenAI for Government's statewide agreement with California makes its AI tools available to state and local government employees, with a 50% discount on usage and no minimum seat count or spending commitment, according to OpenAI.",
-          "why_it_matters": "Usage-based enterprise pricing with no seat minimum is a template worth knowing when your bank negotiates its own model contracts.",
-          "caveats": "US government deal; terms for other customers aren't stated.",
-          "links": [
-            {
-              "label": "OpenAI: Expanding AI access for California",
-              "url": "https://openai.com/index/expanding-ai-access-california-government"
-            }
-          ]
-        },
-        {
-          "id": "anthropic-india-lab",
-          "headline": "Anthropic plans an applied frontier AI lab in India from early 2027",
-          "takeaway": "A small local team in Bengaluru and New Delhi will work on public-benefit projects.",
-          "tags": [
-            "Anthropic",
-            "India",
-            "Public sector"
-          ],
-          "sources": [
-            "India Today",
-            "The Hindu"
-          ],
-          "verdict": "Monitor only",
-          "what_changed": "Reported 3–4 Dec during an India visit by Anthropic's Chief Global Affairs Officer, Mariano-Florentino Cuéllar. The lab is to open in early 2027 with local engineers in Bengaluru and New Delhi, applying existing Claude models with government agencies, research institutions and non-profits, initially in citizen services, cyber defence, healthcare, agriculture and education.",
-          "why_it_matters": "Another sign that vendors are building regional teams, which can matter for data residency and support questions in the Asia-Pacific.",
-          "caveats": "Based on media reports; no Anthropic announcement page was found.",
-          "links": [
-            {
-              "label": "India Today",
-              "url": "https://www.indiatoday.in/technology/news/story/anthropic-is-opening-a-frontier-ai-lab-in-india-md-irina-ghosh-says-this-is-just-the-beginning-3053866-2026-12-04"
+              "label": "F5 press release",
+              "url": "https://www.f5.com/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity"
             },
             {
-              "label": "The Hindu",
-              "url": "https://www.thehindu.com/business/anthropic-plans-to-establish-an-applied-frontier-ai-lab-in-india/article71774111.ece"
+              "label": "SecurityWeek",
+              "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/"
+            }
+          ]
+        },
+        {
+          "id": "ft-rand-sl3",
+          "headline": "FT: security reviews put Anthropic and OpenAI at or just below RAND Security Level 3",
+          "takeaway": "SL-3 deters criminals but is not built for nation-state attackers trying to steal model weights.",
+          "tags": [
+            "Security",
+            "Frontier labs"
+          ],
+          "sources": [
+            "Financial Times",
+            "AI Weekly"
+          ],
+          "verdict": "Monitor only",
+          "what_changed": "The Financial Times reported on 4 Dec that security reviews put Anthropic and OpenAI at or just below Level 3 of RAND's five-level framework for securing model weights; Level 3 is designed for cybercrime syndicates and insider threats, and Levels 4 and 5 for state-backed attackers. Former NSC official Brianna Rosen said the labs are 'not even fully at Rand SL-3'. An Anthropic spokesperson said protecting frontier models from nation states 'is a national security challenge' that industry and government need to keep working on together.",
+          "why_it_matters": "Relevant to third-party risk assessments of AI vendors: it is a reminder to ask providers which RAND level they claim and what is out of scope.",
+          "caveats": "The FT article is paywalled; details here come from AI Weekly's summary of it. No breach is described.",
+          "links": [
+            {
+              "label": "Financial Times",
+              "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3"
+            },
+            {
+              "label": "AI Weekly summary",
+              "url": "https://aiweekly.co/alerts/anthropic-openai-fall-short-of-rand-nation-state-security-bar"
+            }
+          ]
+        },
+        {
+          "id": "nvidia-12b-25",
+          "headline": "Nvidia delays its quarterly filing and discloses material weaknesses in internal controls",
+          "takeaway": "SEC notice cites management \"tone at the top\" and unreported relationships; Nvidia says past results were not misstated.",
+          "tags": [
+            "Nvidia",
+            "Governance"
+          ],
+          "sources": [
+            "SEC filing"
+          ],
+          "verdict": "Monitor only",
+          "what_changed": "Nvidia filed a Form 12b-25 with the SEC on 4 Dec (US time) saying it cannot file its quarterly report for the period ended 25 Oct on time and intends to file within the extension period. It lists four material weaknesses in internal control over financial reporting, including senior management failing to 'set an appropriate tone at the top' and not reporting relationships as its conflict-of-interest policy requires. It says the weaknesses did not result in a misstatement of past statements.",
+          "why_it_matters": "Nvidia supplies most of the GPUs behind AI vendors; governance issues at the supplier are worth tracking for concentration risk, though no operational impact is reported.",
+          "caveats": "A filing notice, not a restatement. A board investigation is reported as ongoing.",
+          "links": [
+            {
+              "label": "SEC Form 12b-25",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
             }
           ]
         }
@@ -678,142 +446,79 @@
       "name": "Papers Worth Reading",
       "cards": [
         {
-          "id": "anthropic-loss-pacing",
-          "headline": "Anthropic publishes its pretraining loss curve and argues loss alone can't pace frontier AI",
-          "takeaway": "A reply to OpenAI's proposal: big gains from RL barely move loss.",
+          "id": "krier-intelligence-as-resource",
+          "headline": "Google DeepMind's Krier: treat AI as modular services controlled by harnesses, not as an alien mind",
+          "takeaway": "A 33-page working paper reframes safety as system design: segmentation, permissions and audit layers.",
           "tags": [
-            "Anthropic",
-            "Frontier safety",
-            "Measurement"
+            "AI safety",
+            "Governance",
+            "Harnesses"
           ],
           "sources": [
-            "Anthropic research",
-            "X"
+            "arXiv"
           ],
           "verdict": "Worth reading",
-          "what_changed": "Published 4 Dec (US time) by Jared Kaplan, Anthropic's Chief Science Officer, responding to OpenAI chief scientist Jakub Pachocki's proposal to use pretraining loss (perplexity) as a shared limit. Anthropic shares its own loss curve and lists three drawbacks: loss misses much of what makes models capable (large-scale reinforcement learning, or RL, brought big gains on the Epoch Capabilities Index with almost no change in loss); it is easy to game; and limiting only pretraining would push labs toward more RL, possibly a more dangerous path.",
-          "why_it_matters": "The same point applies to your own evals: a single proxy metric can look stable while capability changes underneath. Capability-based measures are harder to game.",
-          "caveats": "A position piece, not a peer-reviewed study. New development on the OpenAI proposal covered on 1 Dec.",
+          "what_changed": "Sébastien Krier (Google DeepMind) submitted 'Intelligence as a Resource' to arXiv on 2 Dec (UTC). It draws on Drexler's Comprehensive AI Services framework and argues modern AI is better understood as ecosystems of modular, task-bounded services, giving developers control through multi-agent segmentation, harness-enforced abstraction boundaries and iterative engineering.",
+          "why_it_matters": "It gives a vocabulary for the controls you already apply (narrow permissions, harness checks, audit) when explaining agent risk to governance committees.",
+          "caveats": "Conceptual argument, no experiments.",
           "links": [
             {
-              "label": "Anthropic: Measuring model capabilities for pacing the frontier",
-              "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
-            },
-            {
-              "label": "@AnthropicAI on X",
-              "url": "https://x.com/AnthropicAI/status/2128932614069444731"
+              "label": "arXiv 2612.04545",
+              "url": "https://arxiv.org/abs/2612.04545"
             }
           ]
         },
         {
-          "id": "prismguard",
-          "headline": "PrismGuard: a runtime guard for tool-using agents that scores safety questions instead of writing verdicts",
-          "takeaway": "Up to 91.02% F1, with false-positive rates cut by up to 22.95 points.",
+          "id": "tensorlean",
+          "headline": "TensorLean formally verifies production GPU kernels from compiled PTX",
+          "takeaway": "Checks data-race freedom, termination and correctness against shared tensor-level specs.",
           "tags": [
-            "Guardrails",
-            "Agent security",
-            "Monitoring"
+            "Formal verification",
+            "GPU kernels"
           ],
           "sources": [
             "arXiv",
             "HF Papers"
           ],
           "verdict": "Worth reading",
-          "what_changed": "Posted 3 Dec. PrismGuard keeps a running summary of the user's goals and restrictions and of what the agent has done, separate from any verdict. A guard model reads that state, the pending tool call and typed safety questions, and scores all answer options in one pass with no generated tokens. Deterministic rules combine the scores, so operators can tune strictness or add questions without retraining. Across four offline action-safety benchmarks it reaches up to 91.02% F1 and beats baselines by up to 10.60 F1 points on multi-step attacks.",
-          "why_it_matters": "Tunable rules over scored signals fit bank risk appetites better than a single block/allow model, and early constraints don't get lost as transcripts grow.",
-          "caveats": "Offline benchmarks only; production latency and cost aren't shown.",
+          "what_changed": "TensorLean verifies a kernel's compiled PTX (NVIDIA's GPU assembly) against tensor-level specifications that can be shared across kernels and their instances. It builds a symbolic happens-before graph covering all valid inputs, launch configurations and concurrent schedules in one run, first proving data-race freedom and termination. The authors call it the first framework to formally verify production GPU kernels.",
+          "why_it_matters": "Silent kernel bugs can corrupt model outputs; this is the direction for assurance below the model layer.",
+          "caveats": "Research tool; coverage of real kernels is as reported by the authors.",
           "links": [
             {
-              "label": "arXiv 2612.06137",
-              "url": "https://arxiv.org/abs/2612.06137"
+              "label": "arXiv 2612.05654",
+              "url": "https://arxiv.org/abs/2612.05654"
             },
             {
               "label": "HF Papers",
-              "url": "https://huggingface.co/papers/2612.06137"
+              "url": "https://huggingface.co/papers/2612.05654"
             }
           ]
         },
         {
-          "id": "tmin-reward-hacking",
-          "headline": "TMin: RL for terminal agents on four workstation GPUs, used to study reward hacking",
-          "takeaway": "TMin-4B matches TMax-4B on TerminalBench at about a tenth of the compute.",
+          "id": "time-to-ground",
+          "headline": "ScreenSpot-Efficiency: a 9,160-task benchmark comparing GUI agent speed with human experts",
+          "takeaway": "Measures grounding time, not just accuracy, across 36 real-screen scenario types.",
           "tags": [
-            "Reward hacking",
-            "RL",
-            "Coding agents"
-          ],
-          "sources": [
-            "arXiv",
-            "HF Papers"
-          ],
-          "verdict": "Worth reading",
-          "what_changed": "Posted 3 Dec. TMin trains on a small, adaptive pool of learnable tasks, swapping tasks as the model improves. On four 48 GB RTX 6000 Ada GPUs, TMin-4B (from Qwen3.5-4B) matches the released TMax-4B on TerminalBench-Lite and TerminalBench 2.1 at an order of magnitude lower compute per run, and TMin-27B matches TMax-27B with one eighth of the GPUs. The authors use it as a low-cost model organism to study how reward and environment design affect agents passing tests without doing the task.",
-          "why_it_matters": "Agents gaming automated tests is the failure your validation work has to catch; this gives a cheap way to reproduce and study it.",
-          "caveats": "Academic results on terminal tasks; numbers are the authors' own.",
-          "links": [
-            {
-              "label": "arXiv 2612.04874",
-              "url": "https://arxiv.org/abs/2612.04874"
-            },
-            {
-              "label": "HF Papers",
-              "url": "https://huggingface.co/papers/2612.04874"
-            }
-          ]
-        },
-        {
-          "id": "prevision-product-world-models",
-          "headline": "PreVision: coding agents trained to predict whether official tests will pass do better",
-          "takeaway": "Up to 10.4 points higher task success than agent-only training.",
-          "tags": [
-            "Coding agents",
-            "World models",
-            "Training"
-          ],
-          "sources": [
-            "arXiv",
-            "HF Papers"
-          ],
-          "verdict": "Worth reading",
-          "what_changed": "Posted 3 Dec. The authors argue coding agents should forecast the state of the product (whether code passes official tests and how the program behaves) rather than the next observation, since an edit's confirmation looks the same whether or not it fixes a bug. PreVision writes verified product forecasts into the agent's reasoning at key decisions during training. On ProWM-Bench it improves task success by 10.4 points on SWE-MM and 7.7 points on SWE-rebench V2 + ScaleSWE.",
-          "why_it_matters": "Supports a practical eval idea: score agents on predicted versus actual test outcomes, not just on whether they say a fix is done.",
-          "caveats": "A training method, not a tool you can use today. The benchmark is the authors' own.",
-          "links": [
-            {
-              "label": "arXiv 2612.04946",
-              "url": "https://arxiv.org/abs/2612.04946"
-            },
-            {
-              "label": "HF Papers",
-              "url": "https://huggingface.co/papers/2612.04946"
-            }
-          ]
-        },
-        {
-          "id": "dream-folding-bench",
-          "headline": "Dream-Folding-Bench: coding agents near AlphaFold 3 only when they can look up similar structures",
-          "takeaway": "The best agent scores 56.9 GDT_TS with database access and 24.1 without.",
-          "tags": [
-            "Benchmarks",
-            "Coding agents",
-            "Science"
+            "Computer-use agents",
+            "Benchmarks"
           ],
           "sources": [
             "arXiv",
             "HF Papers"
           ],
           "verdict": "Monitor only",
-          "what_changed": "Posted 3 Dec. The benchmark asks 12 frontier coding agents from Google, OpenAI and Anthropic to predict all-atom protein structures for CASP16 targets under fixed time budgets, without auxiliary neural networks. The best, Fable 5.2, averages a GDT_TS (a structure-similarity score) of 56.9 with sequence and structure databases and 24.1 without. With database access, agents approach AlphaFold 3 on targets with close templates, but fall below half its score when no template matches.",
-          "why_it_matters": "A clear example of agents looking capable mainly through retrieval: a useful pattern to test for in any domain agent you validate.",
-          "caveats": "Far from banking work; included for its eval design.",
+          "what_changed": "The paper introduces ScreenSpot-Efficiency (SS-E), 9,160 GUI grounding tasks from real screen recordings across 36 scenario types, including time-sensitive tasks. Every task in SS-E and four existing grounding benchmarks is annotated with human expert completion time, to test whether agents that zoom, crop and reason at length are efficient enough to be practical.",
+          "why_it_matters": "If you evaluate computer-use agents, latency against a human baseline is a metric worth adding next to success rate.",
+          "caveats": "Submitted 30 Nov, so slightly older than the usual window; abstract-level read only.",
           "links": [
             {
-              "label": "arXiv 2612.05675",
-              "url": "https://arxiv.org/abs/2612.05675"
+              "label": "arXiv 2611.41659",
+              "url": "https://arxiv.org/abs/2611.41659"
             },
             {
               "label": "HF Papers",
-              "url": "https://huggingface.co/papers/2612.05675"
+              "url": "https://huggingface.co/papers/2611.41659"
             }
           ]
         }
@@ -824,118 +529,73 @@
       "name": "Repos Worth Trying",
       "cards": [
         {
-          "id": "hf-qwen4-cyber-recipe",
-          "headline": "Hugging Face recipe: RL-train Qwen4-35B-A3B to triage security alerts with cited evidence",
-          "takeaway": "TRL async GRPO with a LoRA adapter, on a two-GPU Hugging Face Job.",
+          "id": "sandcastle-0-19",
+          "headline": "Sandcastle 0.19: pass hardening flags straight to docker run / podman run",
+          "takeaway": "Matt Pocock's agent sandbox adds runArgs and a project-aware init that no longer assumes npm.",
           "tags": [
-            "TRL",
-            "RL fine-tuning",
-            "Security"
+            "Sandboxing",
+            "Coding agents"
           ],
           "sources": [
-            "HF blog",
-            "X"
+            "GitHub release"
           ],
           "verdict": "Worth trying",
-          "what_changed": "Published 4 Dec in Hugging Face's Qwen 4 post. The recipe uses TRL's AsyncGRPOTrainer (GRPO, a reinforcement-learning method) to train a LoRA adapter: vLLM samples several replies to a sanitised alert, each earns 1 if its triage label and cited evidence match the analyst's criteria and 0 otherwise, and the trainer updates on relative rewards within each group. It then compares triage accuracy, citation accuracy and missed escalations on held-out incidents, running vLLM on one GPU and training on the other. Ben Burtenshaw said on X that the model, dataset and evals are being open-sourced.",
-          "why_it_matters": "Rewarding correct citations, not just labels, is a pattern you can reuse for any bank triage agent where evidence must be traceable.",
-          "caveats": "Needs two H200-class GPUs. The open-sourcing of the dataset and evals is stated on X; some parts were still \"incoming\".",
+          "what_changed": "Released 5 Dec (11:06pm Sydney). `docker()` and `podman()` accept `runArgs`, e.g. `[\"--security-opt\", \"no-new-privileges\", \"--init\"]`; flags Sandcastle already controls (such as `-v`, `--network`, `--user`) throw with the option to use instead. `sandcastle init` detects pnpm, yarn, bun or npm, only writes install and verify steps when `package.json` has them, and ends with a prompt for your coding agent to fit the files to your project.",
+          "why_it_matters": "Lets you apply your container hardening baseline to Claude Code or Codex sandboxes without forking the tool.",
+          "caveats": "Pre-1.0 and changing fast; four minor versions in a week.",
           "links": [
             {
-              "label": "HF blog: Qwen 4 (cyber RL section)",
-              "url": "https://huggingface.co/blog/qwen4"
-            },
-            {
-              "label": "@ben_burtenshaw on X",
-              "url": "https://x.com/ben_burtenshaw/status/2128866928173466031"
-            },
-            {
-              "label": "trl-lib on HF",
-              "url": "https://huggingface.co/trl-lib"
+              "label": "Release v0.19.0",
+              "url": "https://github.com/mattpocock/sandcastle/releases/tag/v0.19.0"
             }
           ]
         },
         {
-          "id": "orca-1-4-290",
-          "headline": "Orca 1.4.290 brings Copilot CLI sessions into its multi-agent workspace",
-          "takeaway": "Run Claude Code, Codex, Copilot and others side by side, each in its own git worktree.",
+          "id": "loopforge-0-4-4",
+          "headline": "Tencent LoopForge 0.4.4 binds knowledge MCP services to workflow nodes and chats",
+          "takeaway": "Self-hosted agent platform release, with digest-pinned images.",
           "tags": [
-            "Orca",
-            "Multi-agent",
-            "Worktrees"
+            "Agent platform",
+            "MCP"
           ],
           "sources": [
-            "GitHub release",
-            "GitHub Trending"
+            "GitHub release"
           ],
           "verdict": "Monitor only",
-          "what_changed": "Released 4 Dec (7:49pm Sydney). Orca (MIT, about 156,000 stars, 2,417 stars on today's TypeScript trending list) runs several coding agents in parallel in isolated git worktrees, on desktop, mobile or a remote runtime. This release lets you continue a Copilot CLI terminal session in native chat with Build and Plan modes, send a whole message queue at once and track DeepSeek balances.",
-          "why_it_matters": "Useful if you compare Claude Code, Codex and Copilot on the same task in parallel.",
-          "caveats": "Featured here on 18 Oct; today's news is the release. It drives agents with your own subscriptions.",
+          "what_changed": "Released 6 Dec (2:37am Sydney). Knowledge MCP services can be bound to workflow nodes and chat sessions, privileged Docker sandboxes get cgroup v2 delegation, and the chat sidebar splits personal and scheduled tasks with a run-now action. The release pins platform and browser-sidecar images by digest.",
+          "why_it_matters": "Digest-pinned images and per-node knowledge access are the right shape for a controlled internal agent platform trial.",
+          "caveats": "Some release notes are in Chinese only; read the upgrade instructions in CHANGELOG.md before upgrading.",
           "links": [
             {
-              "label": "Release v1.4.290",
-              "url": "https://github.com/stablyai/orca/releases/tag/v1.4.290"
-            },
-            {
-              "label": "GitHub: stablyai/orca",
-              "url": "https://github.com/stablyai/orca"
+              "label": "Release v0.4.4",
+              "url": "https://github.com/Tencent/LoopForge/releases/tag/v0.4.4"
             }
           ]
         },
         {
-          "id": "infisical-mcp-secrets",
-          "headline": "Infisical v0.167.22 adds MCP tools to import secrets and find stale ones",
-          "takeaway": "Agents can query the secrets platform for unused secrets.",
+          "id": "chrome-devtools-mcp-trending",
+          "headline": "Chrome DevTools MCP trends on GitHub: Chrome's debugging tools for coding agents",
+          "takeaway": "The official ChromeDevTools repo gained 346 stars in a day on GitHub Trending.",
           "tags": [
-            "Secrets",
             "MCP",
-            "Security"
+            "Browser testing"
           ],
           "sources": [
-            "GitHub release",
+            "GitHub",
             "GitHub Trending"
           ],
           "verdict": "Monitor only",
-          "what_changed": "Released 4 Dec (12:17pm Sydney). Infisical, an open-source platform for secrets, certificates and access (about 31,000 stars, on today's trending lists), adds MCP tools for importing environments and secrets and a tool that finds stale secrets.",
-          "why_it_matters": "Stale-secret discovery through MCP could become a routine hygiene task for an agent, with the platform keeping the audit trail.",
-          "caveats": "Giving an agent access to a secrets manager is high-risk; scope its permissions tightly. The repo uses mixed licensing.",
+          "what_changed": "ChromeDevTools/chrome-devtools-mcp, described as 'Chrome DevTools for coding agents', appeared on GitHub's daily trending list on 6 Dec with 346 stars that day.",
+          "why_it_matters": "Gives Claude Code or Codex a way to inspect pages and network activity when testing web front ends of agent apps.",
+          "caveats": "Trending is a discovery signal only; no new release was checked today.",
           "links": [
             {
-              "label": "Release v0.167.22",
-              "url": "https://github.com/Infisical/infisical/releases/tag/v0.167.22"
+              "label": "GitHub: chrome-devtools-mcp",
+              "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
             },
             {
-              "label": "GitHub: Infisical",
-              "url": "https://github.com/Infisical/infisical"
-            }
-          ]
-        },
-        {
-          "id": "tradingagents-1-0-2",
-          "headline": "TradingAgents 1.0.2: budget-limited research runs now end with a partial answer that says what is missing",
-          "takeaway": "A multi-agent finance research framework also fixes how reports pass between agents.",
-          "tags": [
-            "Multi-agent",
-            "Finance",
-            "Budgets"
-          ],
-          "sources": [
-            "GitHub release",
-            "GitHub Trending"
-          ],
-          "verdict": "Monitor only",
-          "what_changed": "Released 5 Dec (6:04am Sydney). In TradingAgents (Apache 2.0, about 125,000 stars), a question that hits its time, step or token limit now ends with an answer written from the research so far, stating what is missing. A specialist's report reaches the lead agent whole, with long text pointing to the rest. Replies cut off by OpenAI-compatible servers are retried, and the news list marks when a time is a listing time rather than a publication time.",
-          "why_it_matters": "\"Say what's missing when the budget runs out\" is a good default to copy into any bank research or analyst agent.",
-          "caveats": "A research framework, not investment advice. Featured here on 19 Oct; today's news is the release.",
-          "links": [
-            {
-              "label": "Release v1.0.2",
-              "url": "https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.2"
-            },
-            {
-              "label": "GitHub: TradingAgents",
-              "url": "https://github.com/TauricResearch/TradingAgents"
+              "label": "GitHub Trending",
+              "url": "https://github.com/trending?since=daily"
             }
           ]
         }
