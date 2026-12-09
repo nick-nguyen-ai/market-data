@@ -1,1421 +1,21 @@
 {
   "schema_version": 1,
   "type": "markets",
-  "date": "2026-12-09",
-  "generated_at_utc": "2026-12-09T05:41:59Z",
-  "title": "Markets: Wednesday 9 December",
+  "date": "2026-12-10",
+  "generated_at_utc": "2026-12-09T21:35:27Z",
+  "title": "Markets: Thursday 10 December",
   "edition": "weekday",
   "morning": {
-    "cutoff_local": "2026-12-09T07:30:00+11:00",
-    "session_note": "Weekday ASX edition · before the 10:00 open · US dashboard closes are Monday's (Tuesday's US session was still trading at cutoff)",
+    "cutoff_local": "2026-12-10T07:30:00+11:00",
+    "session_note": "Weekday ASX edition · before the 10:00 open · US dashboard closes are Monday's (Wednesday's US session was still trading at cutoff)",
     "summary": [
-      "ASX 200 futures were down 17 points (0.2%) at 9,149 near 6:00am, after an earlier reading of −31 points ([SMH (AP)](https://www.smh.com.au/business/markets/asx-set-to-decline-wall-street-wobbles-ahead-of-fed-decision-20261209-p61kvz.html)); in New York the Nasdaq was up 0.9% at 3:15pm (7:15am AEDT), with technology and communication services stocks leading the S&P 500 higher ([AFR](https://www.afr.com/markets/equity-markets/asx-to-slip-us-stocks-swing-20261209-p61kvr)). The ASX 200 closed Tuesday at 9,135.8 (−0.1%) on our dashboard.",
-      "For Australia: the RBNZ is expected to lift its cash rate to 3.0% at noon, a day after the RBA held at 4.85%, and China's November CPI and PPI follow at 12:30pm, with a Reuters poll expecting both to ease ([RNZ](https://www.rnz.co.nz/news/business/3103611/rbnz-rate-rise-looms-despite-october-surprise)) ([etnet (Reuters poll)](https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=china&newsid=20261208848)). Woolworths online shopping remained offline overnight ([ABC News](https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270)).",
-      "Next: the Fed at 6:00am Thursday, with about a 95% chance of a 25 bp hike on CME FedWatch (MarketPulse, 8 Dec), US CPI at 12:30am Friday and a US funding deadline at 4:00pm Saturday Sydney time ([MarketPulse (OANDA)](https://www.marketpulse.com/markets/fomc-december-2026-trading-playbook-fed-rate-hike-and-2027-dot-plot-in-focus/)) ([CBS News](https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/))."
+      "The Fed raised rates to 4–4.25% and officials projected at least two more hikes in 2027 ([Federal Reserve](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)); US stocks fell to session lows afterwards ([WSJ](https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/stocks-slide-to-session-lows-after-fed-statement-uTPVfoqIQTAgjR1m7ejs)). The ASX 200 closed Wednesday at 9,084.4 (−0.6%) on our dashboard, and futures reports point to a near-flat open ([AFR](https://www.afr.com/markets/equity-markets/asx-futures-modestly-higher-as-fed-rate-decision-awaited-20261210-p61l92)).",
+      "For Australia: the Australian dollar was US$0.6593 at Wednesday's RBA fix, and higher US rates can weigh on it. NAB said a denial-of-service attack took internet banking down for hours, and Woolworths' online shopping is still offline ([Straits Times (AFP)](https://www.straitstimes.com/asia/australianz/australian-bank-confirms-cyberattack-as-supermarkets-also-fight-hack)) ([ABC News](https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258)).",
+      "Next: US November CPI at 12:30am Friday (FactSet median 3.7%) ([FactSet](https://insight.factset.com/consumer-price-index-cpi-for-november-2026-is-projected-to-rise-3.7-year-over-year)), then MYEFO on Friday and the US funding deadline at 4:00pm Saturday Sydney time ([Yahoo News](https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html))."
     ],
     "prices": {
-      "retrieved_at_utc": "2026-12-08 21:28Z",
-      "cutoff_utc": "2026-12-08T20:30:00Z",
-      "quotes": [
-        {
-          "id": "asx200",
-          "display_name": "S&P/ASX 200",
-          "tier": "primary",
-          "instrument_type": "equity_index",
-          "quote_kind": "index_close",
-          "unit": "pts",
-          "currency": "AUD",
-          "decimals": 1,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-08",
-          "observation_timezone": "Australia/Sydney",
-          "status": "ok",
-          "provider": "Yahoo Finance (^AXJO)",
-          "provider_url": "https://finance.yahoo.com/quote/%5EAXJO/",
-          "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
-          "official": false,
-          "source_label": "delayed, unofficial",
-          "value": 9135.799805,
-          "display_value": "9,135.8",
-          "market_session_date": "2026-12-08",
-          "observation_timestamp_utc": "2026-12-08T06:07:45Z",
-          "as_of_sydney": "8 Dec 2026, 17:07 AEDT",
-          "comparison_date": "2026-12-07",
-          "comparison_value": 9142.099609,
-          "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-08 21:28Z",
-          "change_abs": -6.3,
-          "change_pct": -0.07,
-          "display_change": "−0.1%"
-        },
-        {
-          "id": "sp500",
-          "display_name": "S&P 500",
-          "tier": "primary",
-          "instrument_type": "equity_index",
-          "quote_kind": "index_close",
-          "unit": "pts",
-          "currency": "USD",
-          "decimals": 1,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-07",
-          "observation_timezone": "America/New_York",
-          "status": "ok",
-          "provider": "Yahoo Finance (^GSPC)",
-          "provider_url": "https://finance.yahoo.com/quote/%5EGSPC/",
-          "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
-          "official": false,
-          "source_label": "delayed, unofficial",
-          "value": 7222.540039,
-          "display_value": "7,222.5",
-          "market_session_date": "2026-12-07",
-          "observation_timestamp_utc": "2026-12-07T21:00:00Z",
-          "as_of_sydney": "8 Dec 2026, 08:00 AEDT",
-          "comparison_date": "2026-12-04",
-          "comparison_value": 7297.069824,
-          "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-08 21:28Z",
-          "change_abs": -74.5,
-          "change_pct": -1.02,
-          "display_change": "−1.0%",
-          "cross_checks": [
-            {
-              "provider": "FRED SP500 (S&P Dow Jones Indices)",
-              "value": 7222.54,
-              "session_date": "2026-12-07"
-            }
-          ]
-        },
-        {
-          "id": "audusd",
-          "display_name": "AUD/USD",
-          "tier": "primary",
-          "instrument_type": "fx",
-          "quote_kind": "spot",
-          "unit": "USD",
-          "currency": "USD",
-          "decimals": 4,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-08",
-          "observation_timezone": "Australia/Sydney",
-          "note": "RBA 4pm Sydney rate (WM/Reuters); not the overnight move.",
-          "status": "ok",
-          "provider": "RBA F11.1 (4pm AEST/AEDT)",
-          "provider_url": "https://www.rba.gov.au/statistics/tables/#exchange-rates",
-          "licence_note": "RBA statistical tables, CC BY 4.0 (attribution: Reserve Bank of Australia).",
-          "official": true,
-          "source_label": "official",
-          "value": 0.6561,
-          "display_value": "0.6561",
-          "market_session_date": "2026-12-08",
-          "observation_timestamp_utc": "2026-12-08T05:00:00Z",
-          "as_of_sydney": "8 Dec 2026, 16:00 AEDT",
-          "comparison_date": "2026-12-07",
-          "comparison_value": 0.6578,
-          "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-08 21:28Z",
-          "change_abs": -0.0017,
-          "change_pct": -0.26,
-          "display_change": "−0.26%"
-        },
-        {
-          "id": "au10y",
-          "display_name": "Australia 10Y",
-          "tier": "primary",
-          "instrument_type": "government_bond",
-          "quote_kind": "yield",
-          "unit": "%",
-          "currency": "AUD",
-          "decimals": 2,
-          "change_unit": "bp",
-          "expected_session_date": "2026-12-08",
-          "observation_timezone": "Australia/Sydney",
-          "note": "RBA interpolated 10-year yield; published with a lag of about two business days.",
-          "status": "ok",
-          "provider": "RBA F2 capital market yields",
-          "provider_url": "https://www.rba.gov.au/statistics/tables/#interest-rates",
-          "licence_note": "RBA statistical tables, CC BY 4.0 (attribution: Reserve Bank of Australia).",
-          "official": true,
-          "source_label": "official",
-          "value": 4.917,
-          "display_value": "4.92%",
-          "market_session_date": "2026-12-02",
-          "observation_timestamp_utc": "2026-12-02T05:30:00Z",
-          "as_of_sydney": "2 Dec 2026, 16:30 AEDT",
-          "comparison_date": "2026-12-01",
-          "comparison_value": 4.861,
-          "freshness_state": "scheduled_lag",
-          "source_vintage": "retrieved 2026-12-08 21:28Z",
-          "change_bp": 5.6,
-          "display_change": "+6 bp"
-        },
-        {
-          "id": "brent_spot",
-          "display_name": "Brent (spot)",
-          "tier": "primary",
-          "instrument_type": "commodity",
-          "quote_kind": "spot",
-          "unit": "USD/bbl",
-          "currency": "USD",
-          "decimals": 2,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-08",
-          "observation_timezone": "America/New_York",
-          "note": "EIA Europe Brent spot assessment via FRED. Not the futures price quoted in most news reports.",
-          "status": "ok",
-          "provider": "FRED DCOILBRENTEU (EIA)",
-          "provider_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-          "licence_note": "FRED DCOILBRENTEU; source US EIA (public data). Spot assessment, published with a lag of several days.",
-          "official": true,
-          "source_label": "official",
-          "value": 98.28,
-          "display_value": "98.28",
-          "market_session_date": "2026-12-01",
-          "observation_timestamp_utc": "2026-12-01T19:30:00Z",
-          "as_of_sydney": "2 Dec 2026, 06:30 AEDT",
-          "comparison_date": "2026-11-30",
-          "comparison_value": 99.13,
-          "freshness_state": "scheduled_lag",
-          "source_vintage": "retrieved 2026-12-08 21:28Z",
-          "change_abs": -0.85,
-          "change_pct": -0.86,
-          "display_change": "−0.9%"
-        },
-        {
-          "id": "vix",
-          "display_name": "VIX",
-          "tier": "primary",
-          "instrument_type": "volatility_index",
-          "quote_kind": "index_close",
-          "unit": "pts",
-          "currency": "",
-          "decimals": 2,
-          "change_unit": "pts",
-          "expected_session_date": "2026-12-07",
-          "observation_timezone": "America/New_York",
-          "status": "ok",
-          "provider": "Cboe VIX History",
-          "provider_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-          "licence_note": "Cboe Global Markets daily VIX history CSV; cite Cboe; personal non-commercial display of single closes.",
-          "official": true,
-          "source_label": "official",
-          "value": 23.26,
-          "display_value": "23.26",
-          "market_session_date": "2026-12-07",
-          "observation_timestamp_utc": "2026-12-07T21:00:00Z",
-          "as_of_sydney": "8 Dec 2026, 08:00 AEDT",
-          "comparison_date": "2026-12-04",
-          "comparison_value": 21.67,
-          "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-08 21:28Z",
-          "change_abs": 1.59,
-          "change_pct": 7.34,
-          "display_change": "+1.59 pts"
-        },
-        {
-          "id": "nasdaq",
-          "display_name": "Nasdaq Composite",
-          "tier": "expanded",
-          "instrument_type": "equity_index",
-          "quote_kind": "index_close",
-          "unit": "pts",
-          "currency": "USD",
-          "decimals": 1,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-07",
-          "observation_timezone": "America/New_York",
-          "status": "ok",
-          "provider": "Yahoo Finance (^IXIC)",
-          "provider_url": "https://finance.yahoo.com/quote/%5EIXIC/",
-          "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
-          "official": false,
-          "source_label": "delayed, unofficial",
-          "value": 23826.039062,
-          "display_value": "23,826.0",
-          "market_session_date": "2026-12-07",
-          "observation_timestamp_utc": "2026-12-07T21:00:00Z",
-          "as_of_sydney": "8 Dec 2026, 08:00 AEDT",
-          "comparison_date": "2026-12-04",
-          "comparison_value": 24186.779297,
-          "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-08 21:28Z",
-          "change_abs": -360.7,
-          "change_pct": -1.49,
-          "display_change": "−1.5%",
-          "cross_checks": [
-            {
-              "provider": "FRED NASDAQCOM (Nasdaq)",
-              "value": 23826.04,
-              "session_date": "2026-12-07"
-            }
-          ]
-        },
-        {
-          "id": "au2y",
-          "display_name": "Australia 2Y",
-          "tier": "expanded",
-          "instrument_type": "government_bond",
-          "quote_kind": "yield",
-          "unit": "%",
-          "currency": "AUD",
-          "decimals": 2,
-          "change_unit": "bp",
-          "expected_session_date": "2026-12-08",
-          "observation_timezone": "Australia/Sydney",
-          "status": "ok",
-          "provider": "RBA F2 capital market yields",
-          "provider_url": "https://www.rba.gov.au/statistics/tables/#interest-rates",
-          "licence_note": "RBA statistical tables, CC BY 4.0 (attribution: Reserve Bank of Australia).",
-          "official": true,
-          "source_label": "official",
-          "value": 4.668,
-          "display_value": "4.67%",
-          "market_session_date": "2026-12-02",
-          "observation_timestamp_utc": "2026-12-02T05:30:00Z",
-          "as_of_sydney": "2 Dec 2026, 16:30 AEDT",
-          "comparison_date": "2026-12-01",
-          "comparison_value": 4.635,
-          "freshness_state": "scheduled_lag",
-          "source_vintage": "retrieved 2026-12-08 21:28Z",
-          "change_bp": 3.3,
-          "display_change": "+3 bp"
-        },
-        {
-          "id": "au_curve",
-          "display_name": "AU 10Y–2Y curve",
-          "tier": "expanded",
-          "instrument_type": "spread",
-          "quote_kind": "spread",
-          "unit": "bp",
-          "currency": "AUD",
-          "decimals": 0,
-          "change_unit": "bp",
-          "observation_timezone": "Australia/Sydney",
-          "expected_session_date": "2026-12-08",
-          "status": "ok",
-          "provider": "Derived from RBA F2 (10Y minus 2Y)",
-          "provider_url": "https://www.rba.gov.au/statistics/tables/#interest-rates",
-          "licence_note": "RBA statistical tables, CC BY 4.0 (attribution: Reserve Bank of Australia).",
-          "official": true,
-          "source_label": "official",
-          "value": 24.9,
-          "display_value": "+25 bp",
-          "market_session_date": "2026-12-02",
-          "observation_timestamp_utc": "2026-12-02T05:30:00Z",
-          "as_of_sydney": "2 Dec 2026, 16:30 AEDT",
-          "comparison_date": "2026-12-01",
-          "comparison_value": 22.6,
-          "change_bp": 2.3,
-          "display_change": "+2 bp",
-          "freshness_state": "scheduled_lag",
-          "source_vintage": "retrieved 2026-12-08 21:28Z",
-          "note": "Derived from lagged RBA F2 legs; not a live curve mark."
-        },
-        {
-          "id": "us10y",
-          "display_name": "US 10Y",
-          "tier": "expanded",
-          "instrument_type": "government_bond",
-          "quote_kind": "yield",
-          "unit": "%",
-          "currency": "USD",
-          "decimals": 2,
-          "change_unit": "bp",
-          "expected_session_date": "2026-12-08",
-          "observation_timezone": "America/New_York",
-          "status": "ok",
-          "provider": "US Treasury par yield curve",
-          "provider_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-          "licence_note": "US Treasury daily par yield curve; US-government public data.",
-          "official": true,
-          "source_label": "official",
-          "value": 5.01,
-          "display_value": "5.01%",
-          "market_session_date": "2026-12-08",
-          "observation_timestamp_utc": "2026-12-08T20:30:00Z",
-          "as_of_sydney": "9 Dec 2026, 07:30 AEDT",
-          "comparison_date": "2026-12-07",
-          "comparison_value": 5.01,
-          "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-08 21:28Z",
-          "change_bp": 0.0,
-          "display_change": "±0 bp"
-        },
-        {
-          "id": "us2y",
-          "display_name": "US 2Y",
-          "tier": "expanded",
-          "instrument_type": "government_bond",
-          "quote_kind": "yield",
-          "unit": "%",
-          "currency": "USD",
-          "decimals": 2,
-          "change_unit": "bp",
-          "expected_session_date": "2026-12-08",
-          "observation_timezone": "America/New_York",
-          "status": "ok",
-          "provider": "US Treasury par yield curve",
-          "provider_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-          "licence_note": "US Treasury daily par yield curve; US-government public data.",
-          "official": true,
-          "source_label": "official",
-          "value": 4.83,
-          "display_value": "4.83%",
-          "market_session_date": "2026-12-08",
-          "observation_timestamp_utc": "2026-12-08T20:30:00Z",
-          "as_of_sydney": "9 Dec 2026, 07:30 AEDT",
-          "comparison_date": "2026-12-07",
-          "comparison_value": 4.79,
-          "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-08 21:28Z",
-          "change_bp": 4.0,
-          "display_change": "+4 bp"
-        },
-        {
-          "id": "brent_fut",
-          "display_name": "Brent (futures)",
-          "tier": "expanded",
-          "instrument_type": "commodity",
-          "quote_kind": "futures_last",
-          "unit": "USD/bbl",
-          "currency": "USD",
-          "decimals": 2,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-08",
-          "observation_timezone": "America/New_York",
-          "note": "Yahoo BZ=F: front-month Brent last-day financial futures (NYMEX), daily close. Differs from the spot assessment.",
-          "status": "ok",
-          "provider": "Yahoo Finance (BZ=F)",
-          "provider_url": "https://finance.yahoo.com/quote/BZ%3DF/",
-          "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
-          "official": false,
-          "source_label": "delayed, unofficial",
-          "value": 90.800003,
-          "display_value": "90.80",
-          "market_session_date": "2026-12-08",
-          "observation_timestamp_utc": "2026-12-08T21:18:10Z",
-          "as_of_sydney": "9 Dec 2026, 08:18 AEDT",
-          "comparison_date": "2026-12-07",
-          "comparison_value": 89.889999,
-          "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-08 21:28Z",
-          "change_abs": 0.91,
-          "change_pct": 1.01,
-          "display_change": "+1.0%"
-        },
-        {
-          "id": "gold_fut",
-          "display_name": "Gold (COMEX futures)",
-          "tier": "expanded",
-          "instrument_type": "commodity",
-          "quote_kind": "futures_last",
-          "unit": "USD/oz",
-          "currency": "USD",
-          "decimals": 1,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-08",
-          "observation_timezone": "America/New_York",
-          "note": "Yahoo GC=F: active COMEX gold futures contract, not the spot or LBMA price.",
-          "status": "ok",
-          "provider": "Yahoo Finance (GC=F)",
-          "provider_url": "https://finance.yahoo.com/quote/GC%3DF/",
-          "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
-          "official": false,
-          "source_label": "delayed, unofficial",
-          "value": 3782.800049,
-          "display_value": "3,782.8",
-          "market_session_date": "2026-12-08",
-          "observation_timestamp_utc": "2026-12-08T21:18:14Z",
-          "as_of_sydney": "9 Dec 2026, 08:18 AEDT",
-          "comparison_date": "2026-12-07",
-          "comparison_value": 3784.800049,
-          "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-08 21:28Z",
-          "change_abs": -2.0,
-          "change_pct": -0.05,
-          "display_change": "−0.1%"
-        },
-        {
-          "id": "rba_cash",
-          "display_name": "RBA cash rate target",
-          "tier": "expanded",
-          "instrument_type": "policy_rate",
-          "quote_kind": "yield",
-          "unit": "%",
-          "currency": "AUD",
-          "decimals": 2,
-          "change_unit": "bp",
-          "expected_session_date": "2026-12-08",
-          "observation_timezone": "Australia/Sydney",
-          "status": "ok",
-          "provider": "RBA F1 cash rate target",
-          "provider_url": "https://www.rba.gov.au/statistics/cash-rate/",
-          "licence_note": "RBA statistical tables, CC BY 4.0 (attribution: Reserve Bank of Australia).",
-          "official": true,
-          "source_label": "official",
-          "value": 4.85,
-          "display_value": "4.85%",
-          "market_session_date": "2026-12-07",
-          "observation_timestamp_utc": "2026-12-07T05:00:00Z",
-          "as_of_sydney": "7 Dec 2026, 16:00 AEDT",
-          "comparison_date": "2026-11-03",
-          "comparison_value": 4.6,
-          "freshness_state": "scheduled_lag",
-          "source_vintage": "retrieved 2026-12-08 21:28Z",
-          "change_bp": 25.0,
-          "display_change": "last move +25 bp (4 Nov)"
-        },
-        {
-          "id": "asx200_fut",
-          "display_name": "ASX SPI 200 futures",
-          "tier": "expanded",
-          "instrument_type": "equity_index_future",
-          "quote_kind": "futures_last",
-          "unit": "pts",
-          "currency": "AUD",
-          "decimals": 0,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-08",
-          "observation_timezone": "Australia/Sydney",
-          "status": "unavailable",
-          "freshness_state": "unavailable",
-          "unavailable_reason": "No free, permitted feed for ASX 24 SPI 200 futures (licensed exchange data).",
-          "provider": null,
-          "provider_url": null,
-          "licence_note": null,
-          "official": null
-        },
-        {
-          "id": "iron_ore",
-          "display_name": "Iron ore 62% Fe",
-          "tier": "expanded",
-          "instrument_type": "commodity",
-          "quote_kind": "futures_last",
-          "unit": "USD/t",
-          "currency": "USD",
-          "decimals": 2,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-08",
-          "observation_timezone": "America/New_York",
-          "status": "unavailable",
-          "freshness_state": "unavailable",
-          "unavailable_reason": "No free, permitted daily benchmark (SGX/Platts are licensed); the only free series (IMF via FRED) is monthly.",
-          "provider": null,
-          "provider_url": null,
-          "licence_note": null,
-          "official": null
-        }
-      ]
-    },
-    "sections": [
-      {
-        "id": "market-drivers",
-        "cards": [
-          {
-            "id": "wall-st-fed-wait-0912",
-            "headline": "Wall Street turns higher before the Fed; Nasdaq up 0.9% late in the session",
-            "takeaway": "US indexes switched between gains and losses, then rose in the afternoon as investors waited for Thursday morning's Fed decision.",
-            "tags": [
-              "US",
-              "Equities",
-              "AI"
-            ],
-            "new_since_last_issue": "New: Tuesday's US session. Monday's tech-led fall (covered yesterday) did not extend at the index level.",
-            "what_happened": "Around midday New York time the S&P 500 was up 0.2%, the Dow up 118 points and the Nasdaq up 0.4% after switching between gains and losses; most S&P 500 stocks were lower ([SMH (AP)](https://www.smh.com.au/business/markets/asx-set-to-decline-wall-street-wobbles-ahead-of-fed-decision-20261209-p61kvz.html)). Microsoft rose 2.5% while Advanced Micro Devices fell 2.8%, Broadcom 1.3% and Nvidia 0.6%, after Nvidia's 5.7% fall on Monday; Tesla fell a further 3.3% after Monday's 10.4% drop on the end of SpaceX merger talks ([SMH (AP)](https://www.smh.com.au/business/markets/asx-set-to-decline-wall-street-wobbles-ahead-of-fed-decision-20261209-p61kvz.html)). By 3:15pm New York time the Nasdaq was up 0.9%, with technology and communication services stocks leading the S&P 500's gain ([AFR](https://www.afr.com/markets/equity-markets/asx-to-slip-us-stocks-swing-20261209-p61kvr)). The session was still trading at our 7:30am cutoff.",
-            "why_it_matters": "Swings in AI-linked stocks have led recent US moves and are a reference for ASX technology names. Nvidia's delayed quarterly filing (10-Q) is due Wednesday US time, and CEO Jensen Huang is scheduled to appear before the House Intelligence Committee on 10 December US time ([Reuters](https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/)) ([Politico](https://www.politico.com/newsletters/morning-money/2026/12/08/the-sec-filing-hanging-over-wall-streets-head-01197755)).",
-            "market_reaction": "On our dashboard (Monday's close, the latest complete US session at cutoff) the S&P 500 was 7,222.5 (−1.0%), the Nasdaq 23,826.0 (−1.5%) and the VIX 23.26 (+1.59 pts). Around midday Tuesday the 10-year Treasury yield was 4.98%, down from 5.01% late Monday ([SMH (AP)](https://www.smh.com.au/business/markets/asx-set-to-decline-wall-street-wobbles-ahead-of-fed-decision-20261209-p61kvz.html)).",
-            "what_to_watch": "The Fed at 6:00am Thursday Sydney time; Nvidia's 10-Q (due Wednesday US time) and Huang's appearance on Thursday 10 December US time.",
-            "competing_views": [
-              {
-                "who": "Dan Ives, Yorkville Ives & Co.",
-                "view": "Calls the delayed 10-Q \"a dark cloud over Nvidia\" and says the control issues need to be fixed quickly to stop investors panicking.",
-                "source": {
-                  "label": "Politico: The SEC filing hanging over Wall Street's head",
-                  "url": "https://www.politico.com/newsletters/morning-money/2026/12/08/the-sec-filing-hanging-over-wall-streets-head-01197755",
-                  "claim_type": "reporting",
-                  "date": "8 Dec 2026",
-                  "perspective": "US political news site"
-                }
-              }
-            ],
-            "sources": [
-              {
-                "label": "SMH (AP): ASX set to decline, Wall Street wobbles ahead of Fed decision",
-                "url": "https://www.smh.com.au/business/markets/asx-set-to-decline-wall-street-wobbles-ahead-of-fed-decision-20261209-p61kvz.html",
-                "claim_type": "reporting",
-                "date": "9 Dec 2026, 5:22am",
-                "perspective": "US newswire via Australian daily"
-              },
-              {
-                "label": "Reuters: S&P 500, Nasdaq tread water as tech rebound falters ahead of Fed meeting",
-                "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/",
-                "claim_type": "reporting",
-                "date": "8 Dec 2026",
-                "perspective": "global newswire"
-              },
-              {
-                "label": "AFR: ASX to slip, Nasdaq paces gains in New York (live blog)",
-                "url": "https://www.afr.com/markets/equity-markets/asx-to-slip-us-stocks-swing-20261209-p61kvr",
-                "claim_type": "reporting",
-                "date": "9 Dec 2026, about 7:15am",
-                "perspective": "Australian business daily"
-              },
-              {
-                "label": "Politico: The SEC filing hanging over Wall Street's head",
-                "url": "https://www.politico.com/newsletters/morning-money/2026/12/08/the-sec-filing-hanging-over-wall-streets-head-01197755",
-                "claim_type": "reporting",
-                "date": "8 Dec 2026",
-                "perspective": "US political news site"
-              }
-            ]
-          },
-          {
-            "id": "oil-eia-0912",
-            "headline": "Oil steadies near US$90; EIA forecasts lower prices in 2027",
-            "takeaway": "Tanker attacks in the Gulf were set against forecasts of a 2027 supply surplus.",
-            "tags": [
-              "Oil",
-              "Commodities",
-              "EIA"
-            ],
-            "key_figure": "EIA Brent forecast: US$85/bbl average in 2027 (STEO, 8 Dec)",
-            "new_since_last_issue": "New: the EIA's December Short-Term Energy Outlook, and Brent's rise on Tuesday after three sessions of declines.",
-            "what_happened": "The US Energy Information Administration estimated global oil stocks are building by more than 1 million barrels a day in the fourth quarter despite Middle East outages, and forecast Brent to average US$85 a barrel in 2027 as Middle East output recovers ([EIA](https://www.eia.gov/outlooks/steo/)). Brent traded at its lowest in two weeks early on Tuesday before rising; Reuters cited OPEC+ keeping quotas into 2027 and Saudi Aramco's January price cuts for Asian buyers on one side and Hormuz disruptions on the other ([Reuters](https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/)). China's November crude imports topped 50 million tonnes ([Bloomberg (via Energy Connects)](https://www.energyconnects.com/news/oil/2026/december/oil-extends-decline-as-ample-supply-outweighs-tanker-attacks/)).",
-            "why_it_matters": "Oil prices feed into Australian fuel costs and inflation, and into energy stocks such as Woodside and Santos. Sources showed different Brent figures depending on time of day (see table).",
-            "market_reaction": "Brent futures were 90.62 (+0.8%) on our dashboard at 7:23am AEDT; gold futures 3,788.4 (+0.1%). The daily official Brent spot series (FRED/EIA) lags; its latest reading is 98.28 for 1 December.",
-            "what_to_watch": "The IEA's monthly Oil Market Report, scheduled for 11 December on the IEA's calendar ([IEA](https://www.iea.org/events/oil-market-report-december-2026)); one Bloomberg-sourced report gave 10 December ([Transport Topics](https://www.ttnews.com/articles/oil-prices-concerns-supply)). Also US EIA weekly inventory data.",
-            "competing_views": [
-              {
-                "who": "Tamas Varga, PVM Oil Associates",
-                "view": "Brent is in a range of about US$88–98, with buyers more active near the lower end.",
-                "source": {
-                  "label": "Reuters: Oil prices rise as Hormuz shipping risk outweighs surplus concern",
-                  "url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/",
-                  "claim_type": "reporting",
-                  "date": "8 Dec 2026",
-                  "perspective": "global newswire"
-                }
-              },
-              {
-                "who": "Haris Khurshid, Karobaar Capital",
-                "view": "Geopolitical risk can keep a floor under prices, but it would take an actual loss of supply to push them sustainably higher.",
-                "source": {
-                  "label": "Bloomberg (via Energy Connects): Oil extends decline as ample supply outweighs tanker attacks",
-                  "url": "https://www.energyconnects.com/news/oil/2026/december/oil-extends-decline-as-ample-supply-outweighs-tanker-attacks/",
-                  "claim_type": "reporting",
-                  "date": "8 Dec 2026",
-                  "perspective": "global business newswire"
-                }
-              },
-              {
-                "who": "ANZ",
-                "view": "The risk to oil flows is significantly higher if attacks shift to vessels near Fujairah.",
-                "source": {
-                  "label": "Reuters: Oil prices rise as Hormuz shipping risk outweighs surplus concern",
-                  "url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/",
-                  "claim_type": "reporting",
-                  "date": "8 Dec 2026",
-                  "perspective": "global newswire"
-                }
-              }
-            ],
-            "comparison": {
-              "title": "Which Brent price?",
-              "why_different": "All three are Brent February futures quoted at different times of the 8 December session; the price moved between a small loss and a gain of almost 1% during the day. None is a settlement price.",
-              "resolution": "explained",
-              "rows": [
-                {
-                  "source": "Reuters",
-                  "url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/",
-                  "figure": "US$90.65 (+0.85%)",
-                  "measure": "Brent futures, intraday",
-                  "timestamp": "8 Dec, 11:25 GMT",
-                  "method": "Newswire market quote",
-                  "status": "independently reported"
-                },
-                {
-                  "source": "AP (via SMH)",
-                  "url": "https://www.smh.com.au/business/markets/asx-set-to-decline-wall-street-wobbles-ahead-of-fed-decision-20261209-p61kvz.html",
-                  "figure": "US$89.82 (−0.1%)",
-                  "measure": "Brent futures, intraday",
-                  "timestamp": "8 Dec, around midday New York",
-                  "method": "Newswire market quote",
-                  "status": "independently reported"
-                },
-                {
-                  "source": "Our dashboard (Yahoo Finance BZ=F)",
-                  "url": "https://finance.yahoo.com/quote/BZ%3DF/",
-                  "figure": "US$90.62 (+0.8%)",
-                  "measure": "Brent front-month futures, latest",
-                  "timestamp": "9 Dec, 7:23am AEDT",
-                  "method": "Delayed, unofficial feed",
-                  "status": "primary measured"
-                }
-              ]
-            },
-            "sources": [
-              {
-                "label": "EIA: Short-Term Energy Outlook, December 2026",
-                "url": "https://www.eia.gov/outlooks/steo/",
-                "claim_type": "forecast",
-                "date": "8 Dec 2026",
-                "perspective": "US government agency (primary)"
-              },
-              {
-                "label": "Reuters: Oil prices rise as Hormuz shipping risk outweighs surplus concern",
-                "url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/",
-                "claim_type": "reporting",
-                "date": "8 Dec 2026",
-                "perspective": "global newswire"
-              },
-              {
-                "label": "Bloomberg (via Energy Connects): Oil extends decline as ample supply outweighs tanker attacks",
-                "url": "https://www.energyconnects.com/news/oil/2026/december/oil-extends-decline-as-ample-supply-outweighs-tanker-attacks/",
-                "claim_type": "reporting",
-                "date": "8 Dec 2026",
-                "perspective": "global business newswire"
-              },
-              {
-                "label": "Bloomberg (via Transport Topics): Oil prices tick up on new concerns about supply disruptions",
-                "url": "https://www.ttnews.com/articles/oil-prices-concerns-supply",
-                "claim_type": "reporting",
-                "date": "8 Dec 2026",
-                "perspective": "global business newswire"
-              },
-              {
-                "label": "SMH (AP): ASX set to decline, Wall Street wobbles ahead of Fed decision",
-                "url": "https://www.smh.com.au/business/markets/asx-set-to-decline-wall-street-wobbles-ahead-of-fed-decision-20261209-p61kvz.html",
-                "claim_type": "reporting",
-                "date": "9 Dec 2026, 5:22am",
-                "perspective": "US newswire via Australian daily"
-              },
-              {
-                "label": "Yahoo Finance: Brent futures (BZ=F), dashboard",
-                "url": "https://finance.yahoo.com/quote/BZ%3DF/",
-                "claim_type": "measurement",
-                "date": "9 Dec 2026, 7:23am AEDT",
-                "perspective": "price feed (delayed, unofficial)"
-              },
-              {
-                "label": "IEA: Oil Market Report, December 2026 (event calendar)",
-                "url": "https://www.iea.org/events/oil-market-report-december-2026",
-                "claim_type": "official_statement",
-                "date": "11 Dec 2026 (scheduled)",
-                "perspective": "intergovernmental agency (primary)"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "australia-asx",
-        "cards": [
-          {
-            "id": "asx-open-0912",
-            "headline": "ASX 200 futures point to a fall of about 0.2% at the open",
-            "takeaway": "Futures pared losses as US stocks turned higher late in the session; the Australian dollar was weaker overnight.",
-            "tags": [
-              "ASX",
-              "Futures",
-              "AUD"
-            ],
-            "what_happened": "ASX 200 futures were down 17 points, or 0.2%, at 9,149 near 6:00am AEDT, paring earlier losses ([AFR](https://www.afr.com/markets/equity-markets/asx-to-slip-us-stocks-swing-20261209-p61kvr)). An earlier reading had them down 31 points, or 0.3% ([SMH (AP)](https://www.smh.com.au/business/markets/asx-set-to-decline-wall-street-wobbles-ahead-of-fed-decision-20261209-p61kvz.html)). The Australian dollar was at US65.75¢ ([SMH (AP)](https://www.smh.com.au/business/markets/asx-set-to-decline-wall-street-wobbles-ahead-of-fed-decision-20261209-p61kvz.html)).",
-            "why_it_matters": "The ASX enters a day with the RBNZ decision (12:00pm) and Chinese inflation data (12:30pm) before the Fed decision early Thursday.",
-            "market_reaction": "On our dashboard the ASX 200 closed Tuesday at 9,135.8 (−0.1%). The RBA's official 4pm AUD rate was 0.6561 (−0.26%). SPI 200 futures and iron ore are unavailable on our dashboard (no free, permitted feed).",
-            "what_to_watch": "Megaport remains in a trading halt until its security-incident announcement or Thursday's open, and AVID's deadline for a binding Ingenia offer is 5:00pm today ([ASX: Megaport](https://asx.api.markitdigital.com/asx-research/1.0/companies/MP1/announcements)) ([ASX: Ingenia](https://asx.api.markitdigital.com/asx-research/1.0/companies/INA/announcements)).",
-            "sources": [
-              {
-                "label": "AFR: ASX to slip, Nasdaq paces gains in New York (live blog)",
-                "url": "https://www.afr.com/markets/equity-markets/asx-to-slip-us-stocks-swing-20261209-p61kvr",
-                "claim_type": "reporting",
-                "date": "9 Dec 2026, about 7:15am",
-                "perspective": "Australian business daily"
-              },
-              {
-                "label": "SMH (AP): ASX set to decline, Wall Street wobbles ahead of Fed decision",
-                "url": "https://www.smh.com.au/business/markets/asx-set-to-decline-wall-street-wobbles-ahead-of-fed-decision-20261209-p61kvz.html",
-                "claim_type": "reporting",
-                "date": "9 Dec 2026, 5:22am",
-                "perspective": "US newswire via Australian daily"
-              },
-              {
-                "label": "ASX announcements: MP1",
-                "url": "https://asx.api.markitdigital.com/asx-research/1.0/companies/MP1/announcements",
-                "claim_type": "official_statement",
-                "date": "9 Dec 2026, read 7:40am",
-                "perspective": "company filings (primary)"
-              },
-              {
-                "label": "ASX announcements: INA",
-                "url": "https://asx.api.markitdigital.com/asx-research/1.0/companies/INA/announcements",
-                "claim_type": "official_statement",
-                "date": "9 Dec 2026, read 7:40am",
-                "perspective": "company filings (primary)"
-              }
-            ]
-          },
-          {
-            "id": "woolworths-online-0912",
-            "headline": "Woolworths online shopping still offline after second cyber incident",
-            "takeaway": "Online orders and Everyday Rewards remained suspended overnight, with no restart time given.",
-            "tags": [
-              "ASX",
-              "WOW",
-              "Cyber"
-            ],
-            "new_since_last_issue": "New: services were still down on Tuesday evening, and customers reported unrefunded orders. No further ASX announcement by 7:40am.",
-            "what_happened": "Woolworths shut Woolworths, Big W and Milkrun online shopping and Everyday Rewards on Tuesday after detecting potential unauthorised activity, following a customer-database breach disclosed on 4 December ([ASX](https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf)) ([ABC News](https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270)). The app and website were still down on Tuesday evening and the company said it would restore services as soon as possible; customers told the ABC that orders had not arrived or been refunded ([ABC News](https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270)). Chief executive Amanda Bardwell said the shutdown was a \"very difficult but necessary\" precaution and that the company was working with the Australian Signals Directorate ([ABC News](https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270)).",
-            "why_it_matters": "Woolworths is one of the largest consumer staples stocks in the ASX 200. The shutdown followed a spate of cyber incidents last Friday, including a breach at Australia Post ([ABC News](https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270)).",
-            "market_reaction": "Woolworths shares ended Tuesday near a five-week closing low ([Reuters](https://www.reuters.com/world/asia-pacific/australias-woolworths-shuts-online-services-after-additional-unauthorised-access-2026-12-08/)).",
-            "what_to_watch": "Any ASX update on when online services resume and on the scope of the incident.",
-            "sources": [
-              {
-                "label": "ASX: Woolworths investigating further cyber security incident",
-                "url": "https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf",
-                "claim_type": "official_statement",
-                "date": "8 Dec 2026",
-                "perspective": "company filing (primary)"
-              },
-              {
-                "label": "ABC News: Customers out of pocket as Woolworths cybersecurity incident disrupts online shopping",
-                "url": "https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270",
-                "claim_type": "reporting",
-                "date": "9 Dec 2026, 6:45am",
-                "perspective": "Australian public broadcaster"
-              },
-              {
-                "label": "EFTM: Woolworths online still down, 15 hours and counting",
-                "url": "https://eftm.com/2026/12/woolworths-online-still-down-15-hours-and-counting-as-massive-cyber-attack-lingers-284683",
-                "claim_type": "reporting",
-                "date": "9 Dec 2026",
-                "perspective": "Australian technology site"
-              },
-              {
-                "label": "ASX announcements: Woolworths (WOW)",
-                "url": "https://asx.api.markitdigital.com/asx-research/1.0/companies/WOW/announcements",
-                "claim_type": "official_statement",
-                "date": "9 Dec 2026, read 7:40am",
-                "perspective": "company filings (primary)"
-              },
-              {
-                "label": "Reuters: Australia cyber wave hits Woolworths as retailer suspends online services",
-                "url": "https://www.reuters.com/world/asia-pacific/australias-woolworths-shuts-online-services-after-additional-unauthorised-access-2026-12-08/",
-                "claim_type": "reporting",
-                "date": "8 Dec 2026",
-                "perspective": "global newswire"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "rates-expectations",
-        "cards": [
-          {
-            "id": "fed-decision-0912",
-            "headline": "Fed meeting under way; a 25 bp hike is priced for Thursday morning",
-            "takeaway": "Markets and economists expect a quarter-point rise to 4.00–4.25%; the debate is over 2027.",
-            "tags": [
-              "Fed",
-              "US",
-              "Rates"
-            ],
-            "new_since_last_issue": "New: the two-day meeting began on Tuesday; Natixis's preview was published.",
-            "what_happened": "The Federal Open Market Committee began its final two-day meeting of 2026 on Tuesday, with the statement and projections due at 2:00pm ET Wednesday (6:00am Thursday Sydney) and a press conference by Chair Kevin Warsh to follow ([Latin Times (Reuters poll)](https://www.latintimes.com/reuters-poll-fed-rate-hike-december-2026-602361)) ([AFR](https://www.afr.com/markets/equity-markets/asx-to-slip-us-stocks-swing-20261209-p61kvr)). All 93 economists in a Reuters poll (conducted 30 November–2 December) expect a 25 bp hike to 4.00–4.25%, and 52 expect at least one more ([Latin Times (Reuters poll)](https://www.latintimes.com/reuters-poll-fed-rate-hike-december-2026-602361)). November payrolls fell by 6,000 ([Latin Times (Reuters poll)](https://www.latintimes.com/reuters-poll-fed-rate-hike-december-2026-602361)).",
-            "why_it_matters": "The decision and projections arrive before the ASX opens on Thursday. US policy rates feed into global bond yields and the AUD/USD exchange rate, which matter for Australian borrowing costs.",
-            "priced_in": "CME FedWatch showed about a 95% chance of a 25 bp hike, and fed funds futures an aggregate 78% probability of a further 50 bp by the April 2027 meeting (MarketPulse, 8 Dec) ([MarketPulse (OANDA)](https://www.marketpulse.com/markets/fomc-december-2026-trading-playbook-fed-rate-hike-and-2027-dot-plot-in-focus/)).",
-            "what_to_watch": "The median 2027 dot, any dissents in favour of 50 bp, and Warsh's guidance on January.",
-            "competing_views": [
-              {
-                "who": "Natixis (Christopher Hodge, Selin Aker)",
-                "view": "Expects 25 bp with Governor Waller likely dissenting for 50 bp; sees one more hike in March, and says December could be the last hike if disinflation comes sooner.",
-                "source": {
-                  "label": "Kitco News: Fed will deliver 25bps hike, December could be the end of the cycle - Natixis",
-                  "url": "https://www.kitco.com/news/article/2026-12-08/fed-will-deliver-25bps-hike-economic-weakness-could-make-december-end-cycle",
-                  "claim_type": "forecast",
-                  "date": "8 Dec 2026",
-                  "perspective": "commodities news site"
-                }
-              },
-              {
-                "who": "Reuters poll majority (52 of 93 economists)",
-                "view": "At least one further hike after December, most by the end of March.",
-                "source": {
-                  "label": "Latin Times (Reuters poll): Fed expected to raise rates by 25 basis points Wednesday",
-                  "url": "https://www.latintimes.com/reuters-poll-fed-rate-hike-december-2026-602361",
-                  "claim_type": "reporting",
-                  "date": "7 Dec 2026",
-                  "perspective": "US news site citing Reuters poll"
-                }
-              }
-            ],
-            "sources": [
-              {
-                "label": "Latin Times (Reuters poll): Fed expected to raise rates by 25 basis points Wednesday",
-                "url": "https://www.latintimes.com/reuters-poll-fed-rate-hike-december-2026-602361",
-                "claim_type": "reporting",
-                "date": "7 Dec 2026",
-                "perspective": "US news site citing Reuters poll"
-              },
-              {
-                "label": "MarketPulse (OANDA): FOMC December 2026 trading playbook",
-                "url": "https://www.marketpulse.com/markets/fomc-december-2026-trading-playbook-fed-rate-hike-and-2027-dot-plot-in-focus/",
-                "claim_type": "reporting",
-                "date": "8 Dec 2026",
-                "perspective": "broker research (CME FedWatch data)"
-              },
-              {
-                "label": "Kitco News: Fed will deliver 25bps hike, December could be the end of the cycle - Natixis",
-                "url": "https://www.kitco.com/news/article/2026-12-08/fed-will-deliver-25bps-hike-economic-weakness-could-make-december-end-cycle",
-                "claim_type": "forecast",
-                "date": "8 Dec 2026",
-                "perspective": "commodities news site"
-              },
-              {
-                "label": "AFR: ASX to slip, US stocks swing as Fed decision nears",
-                "url": "https://www.afr.com/markets/equity-markets/asx-to-slip-us-stocks-swing-20261209-p61kvr",
-                "claim_type": "reporting",
-                "date": "9 Dec 2026, 4:30am",
-                "perspective": "Australian business daily"
-              }
-            ]
-          },
-          {
-            "id": "rbnz-decision-0912",
-            "headline": "RBNZ expected to lift cash rate to 3.0% at noon",
-            "takeaway": "Economists expect a 25 bp hike after October's hold, citing a weak New Zealand dollar.",
-            "tags": [
-              "RBNZ",
-              "NZ",
-              "Rates"
-            ],
-            "what_happened": "The Reserve Bank of New Zealand announces its decision and Monetary Policy Statement at 2:00pm NZ time (12:00pm AEDT), with a news conference an hour later ([RNZ](https://www.rnz.co.nz/news/business/3103611/rbnz-rate-rise-looms-despite-october-surprise)). The official cash rate is 2.75%; economists and markets expect a rise to 3.0% ([RNZ](https://www.rnz.co.nz/news/business/3103611/rbnz-rate-rise-looms-despite-october-surprise)).",
-            "why_it_matters": "A hike would come a day after the RBA held at 4.85%, and the move and the RBNZ's rate track can shift the AUD/NZD cross and regional rate expectations.",
-            "what_to_watch": "Whether the published OCR track signals a further hike in February or March.",
-            "competing_views": [
-              {
-                "who": "Jarrod Kerr, Kiwibank",
-                "view": "A close call, but the fall in the NZ dollar is adding to inflation risks.",
-                "source": {
-                  "label": "RNZ: RBNZ rate rise looms despite October surprise",
-                  "url": "https://www.rnz.co.nz/news/business/3103611/rbnz-rate-rise-looms-despite-october-surprise",
-                  "claim_type": "reporting",
-                  "date": "9 Dec 2026, 8:06am NZDT",
-                  "perspective": "NZ public broadcaster"
-                }
-              },
-              {
-                "who": "Sharon Zollner, ANZ",
-                "view": "Expects the OCR to reach 3.50%, with the track implying the next hike in February or March.",
-                "source": {
-                  "label": "RNZ: RBNZ rate rise looms despite October surprise",
-                  "url": "https://www.rnz.co.nz/news/business/3103611/rbnz-rate-rise-looms-despite-october-surprise",
-                  "claim_type": "reporting",
-                  "date": "9 Dec 2026, 8:06am NZDT",
-                  "perspective": "NZ public broadcaster"
-                }
-              },
-              {
-                "who": "Kelly Eckhold, Westpac NZ",
-                "view": "Expects 3.0% today and 4.0% by the end of 2027.",
-                "source": {
-                  "label": "RNZ: RBNZ rate rise looms despite October surprise",
-                  "url": "https://www.rnz.co.nz/news/business/3103611/rbnz-rate-rise-looms-despite-october-surprise",
-                  "claim_type": "reporting",
-                  "date": "9 Dec 2026, 8:06am NZDT",
-                  "perspective": "NZ public broadcaster"
-                }
-              }
-            ],
-            "sources": [
-              {
-                "label": "RNZ: RBNZ rate rise looms despite October surprise",
-                "url": "https://www.rnz.co.nz/news/business/3103611/rbnz-rate-rise-looms-despite-october-surprise",
-                "claim_type": "reporting",
-                "date": "9 Dec 2026, 8:06am NZDT",
-                "perspective": "NZ public broadcaster"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "global-risk",
-        "cards": [
-          {
-            "id": "hormuz-qatar-0912",
-            "headline": "Qatar says Iran struck its LNG carrier; Iran reports tanker mine strikes",
-            "takeaway": "Attacks on shipping in and near the Strait of Hormuz continued, with Qatar publicly naming Iran.",
-            "tags": [
-              "Geopolitics",
-              "Iran",
-              "Shipping",
-              "LNG"
-            ],
-            "new_since_last_issue": "New: Qatar's statement naming Iran over the Umm Slal, and Iranian statements on mine strikes.",
-            "what_happened": "The Qatari LNG carrier Umm Slal was hit by an unidentified projectile northeast of Khasab, Oman, late on Monday; operator Nakilat said no one was injured. Qatar's Foreign Ministry called the strike a \"hostile act\" by Iran and said it reserved the right to take necessary measures ([HNGN](https://www.hngn.com/articles/274073/20261208/qatar-accuses-iran-after-lng-carrier-struck-hormuz.htm)). Iran's Revolutionary Guards navy said three tankers using an \"unauthorized\" southern route struck mines and caught fire, and Iran's regular navy separately reported a tanker hitting a mine ([Anadolu Agency](https://www.aa.com.tr/en/energy/oil/iran-s-revolutionary-guard-says-3-oil-tankers-struck-naval-mines-and-caught-fire-in-strait-of-hormuz/61439)) ([The Hindu (AFP)](https://www.thehindu.com/news/international/iran-says-four-tankers-on-fire-after-hitting-mines-in-hormuz/article71789827.ece)). The US military has said it cleared mines from the main routes ([The Hindu (AFP)](https://www.thehindu.com/news/international/iran-says-four-tankers-on-fire-after-hitting-mines-in-hormuz/article71789827.ece)). Iran has not acknowledged firing on either vessel struck on Monday, and no party had said it carried out the projectile strike on the Umm Slal ([HNGN](https://www.hngn.com/articles/274073/20261208/qatar-accuses-iran-after-lng-carrier-struck-hormuz.htm)).",
-            "why_it_matters": "Qatar is the world's second-largest LNG exporter and ships most cargoes through Hormuz; disruption can move Asian LNG prices, which matter for Australian exporters such as Woodside and Santos.",
-            "market_reaction": "Oil moved within a narrow range on Tuesday (see the oil card).",
-            "what_to_watch": "Any shift of attacks toward Fujairah, which ANZ flagged as a higher risk to oil flows.",
-            "comparison": {
-              "title": "How many tankers did Iran say hit mines?",
-              "why_different": "Iran's Revolutionary Guards navy said three; Iran's regular navy separately reported one. AFP counted four in total; Anadolu said it was unclear whether the regular navy's tanker was among the Guards' three. Neither statement named the vessels.",
-              "resolution": "unresolved",
-              "rows": [
-                {
-                  "source": "Anadolu Agency (IRGC Navy statement via Tasnim)",
-                  "url": "https://www.aa.com.tr/en/energy/oil/iran-s-revolutionary-guard-says-3-oil-tankers-struck-naval-mines-and-caught-fire-in-strait-of-hormuz/61439",
-                  "figure": "3 tankers (plus 1 separately reported by Iran's navy; overlap unclear)",
-                  "measure": "Tankers Iran says struck mines",
-                  "timestamp": "7 Dec",
-                  "method": "Iranian military statements",
-                  "status": "official claim"
-                },
-                {
-                  "source": "AFP (via The Hindu)",
-                  "url": "https://www.thehindu.com/news/international/iran-says-four-tankers-on-fire-after-hitting-mines-in-hormuz/article71789827.ece",
-                  "figure": "4 tankers",
-                  "measure": "Tankers Iran says struck mines, both statements combined",
-                  "timestamp": "7 Dec",
-                  "method": "Iranian military statements",
-                  "status": "official claim"
-                }
-              ]
-            },
-            "sources": [
-              {
-                "label": "HNGN: Qatar accuses Iran after LNG carrier struck in Hormuz",
-                "url": "https://www.hngn.com/articles/274073/20261208/qatar-accuses-iran-after-lng-carrier-struck-hormuz.htm",
-                "claim_type": "reporting",
-                "date": "8 Dec 2026",
-                "perspective": "US news site"
-              },
-              {
-                "label": "Anadolu Agency: Iran's Revolutionary Guard says 3 oil tankers struck naval mines",
-                "url": "https://www.aa.com.tr/en/energy/oil/iran-s-revolutionary-guard-says-3-oil-tankers-struck-naval-mines-and-caught-fire-in-strait-of-hormuz/61439",
-                "claim_type": "reporting",
-                "date": "8 Dec 2026",
-                "perspective": "Turkish state news agency"
-              },
-              {
-                "label": "The Hindu (AFP): Iran says four tankers on fire after hitting mines in Hormuz",
-                "url": "https://www.thehindu.com/news/international/iran-says-four-tankers-on-fire-after-hitting-mines-in-hormuz/article71789827.ece",
-                "claim_type": "reporting",
-                "date": "8 Dec 2026",
-                "perspective": "global newswire via Indian daily"
-              },
-              {
-                "label": "Reuters: Oil prices rise as Hormuz shipping risk outweighs surplus concern",
-                "url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/",
-                "claim_type": "reporting",
-                "date": "8 Dec 2026",
-                "perspective": "global newswire"
-              }
-            ]
-          },
-          {
-            "id": "us-funding-0912",
-            "headline": "House Republicans release stopgap to 19 March as Senate works on wider deal",
-            "takeaway": "Funding expires at 12:00am on 12 December US Eastern time (4:00pm Saturday Sydney); the chambers differ on scope and Iran war funding terms.",
-            "tags": [
-              "US",
-              "Fiscal",
-              "Congress"
-            ],
-            "new_since_last_issue": "New: House text released on Tuesday; Senate Democrats and the White House traded edits on Iran funding limits.",
-            "what_happened": "House leaders released a continuing resolution funding the government largely at current levels to 19 March, with full-year bills for the legislative branch and military construction/veterans affairs ([CBS News](https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/)). Speaker Mike Johnson said it would \"take the bullet out of the gun\" while the Senate deliberates ([CBS News](https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/)). Senate Majority Leader John Thune is pursuing a broader package including defence funding, the NDAA, FISA and the farm bill, and said there is a \"good faith effort\" with the White House on Iran language ([Fox News](https://www.foxnews.com/politics/gop-civil-war-brewing-over-senate-house-clash-while-shutdown-deadline-looms)) ([CBS News](https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/)). Senator Tim Kaine said Democrats and the White House were \"in shouting distance\" on limiting Iran war funding to defensive operations; House Majority Leader Steve Scalise said he is \"not supportive of tying the president's hands\" ([CBS News](https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/)) ([Axios](https://www.axios.com/2026/12/08/government-shutdown-congress-iran-republicans-democrats)).",
-            "why_it_matters": "A lapse would interrupt some US data releases and government operations, and the Iran funding terms bear on the conflict affecting oil and shipping.",
-            "what_to_watch": "A Senate procedural vote and House action before funding expires at 4:00pm Saturday Sydney time.",
-            "competing_views": [
-              {
-                "who": "Tom Cole, House Appropriations Chair (R)",
-                "view": "\"The biggest danger I see is trying to overload this thing.\"",
-                "source": {
-                  "label": "Fox News: GOP leaders want CR through March as Senate, House clash",
-                  "url": "https://www.foxnews.com/politics/gop-civil-war-brewing-over-senate-house-clash-while-shutdown-deadline-looms",
-                  "claim_type": "reporting",
-                  "date": "8 Dec 2026, 1:25pm ET",
-                  "perspective": "US network"
-                }
-              },
-              {
-                "who": "Dick Durbin, Senate Democratic whip",
-                "view": "Neither party in the Senate wants a shutdown; the House needs to move quickly.",
-                "source": {
-                  "label": "CBS News: House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal",
-                  "url": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/",
-                  "claim_type": "reporting",
-                  "date": "8 Dec 2026, 3:17pm ET",
-                  "perspective": "US network"
-                }
-              }
-            ],
-            "sources": [
-              {
-                "label": "CBS News: House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal",
-                "url": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/",
-                "claim_type": "reporting",
-                "date": "8 Dec 2026, 3:17pm ET",
-                "perspective": "US network"
-              },
-              {
-                "label": "Fox News: GOP leaders want CR through March as Senate, House clash",
-                "url": "https://www.foxnews.com/politics/gop-civil-war-brewing-over-senate-house-clash-while-shutdown-deadline-looms",
-                "claim_type": "reporting",
-                "date": "8 Dec 2026, 1:25pm ET",
-                "perspective": "US network"
-              },
-              {
-                "label": "Axios: Why the shutdown no one wants could still happen",
-                "url": "https://www.axios.com/2026/12/08/government-shutdown-congress-iran-republicans-democrats",
-                "claim_type": "reporting",
-                "date": "8 Dec 2026",
-                "perspective": "US political news site"
-              }
-            ]
-          },
-          {
-            "id": "china-cpi-0912",
-            "headline": "China CPI and PPI due at 12:30pm; both expected to ease",
-            "takeaway": "Economists expect November consumer and producer inflation to slow as food and oil prices fall.",
-            "tags": [
-              "China",
-              "Inflation",
-              "Data"
-            ],
-            "new_since_last_issue": "New: Reuters poll medians published Tuesday. Monday's trade data were covered in yesterday's close edition.",
-            "what_happened": "China's statistics bureau releases November prices at 9:30am Beijing (12:30pm AEDT) ([Sina Finance (The Paper)](https://cj.sina.com.cn/articles/view/5044281310/12ca99fde02002m9va)). A Reuters poll median of 32 institutions expects CPI to slow to 0.6% y/y from 0.7%, and of 28 institutions PPI to slow to 5.2% from 5.7% ([etnet (Reuters poll)](https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=china&newsid=20261208848)); LSEG data show the same 0.6% and 5.2% ([CNBC](https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html)). October PPI rose 5.7% y/y and 0.7% m/m ([NBS](https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261109_1965794.html)).",
-            "why_it_matters": "Factory-gate prices and demand in China shape prices for Australian resource exports such as iron ore and coal.",
-            "what_to_watch": "November activity data next week and policy signals after the Central Economic Work Conference.",
-            "competing_views": [
-              {
-                "who": "Citi",
-                "view": "Expects CPI 0.6% and PPI 5.3%, with PPI turning down 0.4% m/m as commodity prices fall.",
-                "source": {
-                  "label": "etnet (Reuters poll): China November CPI, PPI expected to ease",
-                  "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=china&newsid=20261208848",
-                  "claim_type": "forecast",
-                  "date": "8 Dec 2026",
-                  "perspective": "Hong Kong financial site citing Reuters poll"
-                }
-              },
-              {
-                "who": "China Merchants Securities (Zhang Jingjing)",
-                "view": "Expects CPI near 0.5% and PPI about 5.3%.",
-                "source": {
-                  "label": "etnet (Reuters poll): China November CPI, PPI expected to ease",
-                  "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=china&newsid=20261208848",
-                  "claim_type": "forecast",
-                  "date": "8 Dec 2026",
-                  "perspective": "Hong Kong financial site citing Reuters poll"
-                }
-              }
-            ],
-            "sources": [
-              {
-                "label": "etnet (Reuters poll): China November CPI, PPI expected to ease",
-                "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=china&newsid=20261208848",
-                "claim_type": "forecast",
-                "date": "8 Dec 2026",
-                "perspective": "Hong Kong financial site citing Reuters poll"
-              },
-              {
-                "label": "CNBC: China's November import growth hit five-year high, outpacing exports",
-                "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
-                "claim_type": "reporting",
-                "date": "7 Dec 2026, 11:22pm ET",
-                "perspective": "US business network"
-              },
-              {
-                "label": "Sina Finance (The Paper): November CPI growth may ease slightly; release 9:30am Beijing, 9 Dec",
-                "url": "https://cj.sina.com.cn/articles/view/5044281310/12ca99fde02002m9va",
-                "claim_type": "reporting",
-                "date": "8 Dec 2026",
-                "perspective": "Chinese financial portal"
-              },
-              {
-                "label": "NBS: October 2026 PPI up 5.7% y/y",
-                "url": "https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261109_1965794.html",
-                "claim_type": "measurement",
-                "date": "9 Nov 2026",
-                "perspective": "statistics bureau (primary)"
-              }
-            ]
-          },
-          {
-            "id": "us-trade-productivity-0912",
-            "headline": "US trade deficit widens to US$120.3b; Q3 productivity revised to 4.9%",
-            "takeaway": "Imports rose faster than exports in October, and unit labour costs were revised to a 2.0% fall in Q3.",
-            "tags": [
-              "US",
-              "Data",
-              "Trade"
-            ],
-            "key_figure": "Q3 unit labour costs −2.0% (BLS, revised, 8 Dec)",
-            "what_happened": "The US goods and services deficit rose to US$120.3 billion in October from a revised US$104.5 billion in September, as imports grew more than exports ([BEA](https://www.bea.gov/)); Bloomberg reported imports up 5.8% against a 2.8% rise in exports ([Bloomberg (via Transport Topics)](https://www.ttnews.com/articles/trade-deficit-widens-october)). Nonfarm productivity was revised to +4.9% in Q3 (from 3.6%), hourly compensation +2.8% and unit labour costs −2.0%, all annualised ([BLS](https://www.bls.gov/productivity/)).",
-            "why_it_matters": "The data came a day before the Fed decision. Unit labour costs, which measure wage costs per unit of output, rose 1.8% over the year; economists and policymakers read the figures as a sign the labour market is not a source of inflation, according to Reuters ([Reuters](https://www.reuters.com/business/us-third-quarter-worker-productivity-revised-sharply-higher-2026-12-08/)).",
-            "what_to_watch": "US CPI for November at 12:30am Friday Sydney time.",
-            "sources": [
-              {
-                "label": "BEA: U.S. International Trade in Goods and Services, October 2026",
-                "url": "https://www.bea.gov/",
-                "claim_type": "measurement",
-                "date": "8 Dec 2026",
-                "perspective": "US statistics agency (primary)"
-              },
-              {
-                "label": "BLS: Productivity and Costs, Q3 2026 (revised)",
-                "url": "https://www.bls.gov/productivity/",
-                "claim_type": "measurement",
-                "date": "8 Dec 2026",
-                "perspective": "US statistics agency (primary)"
-              },
-              {
-                "label": "Bloomberg (via Transport Topics): Trade deficit widens as technology import surge continues",
-                "url": "https://www.ttnews.com/articles/trade-deficit-widens-october",
-                "claim_type": "reporting",
-                "date": "8 Dec 2026",
-                "perspective": "global business newswire"
-              },
-              {
-                "label": "Reuters: US third-quarter worker productivity revised sharply higher",
-                "url": "https://www.reuters.com/business/us-third-quarter-worker-productivity-revised-sharply-higher-2026-12-08/",
-                "claim_type": "reporting",
-                "date": "8 Dec 2026",
-                "perspective": "global newswire"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "rates": {
-      "rba": {
-        "status": "available",
-        "summary": "Cash rate 4.85% after Tuesday's hold. After the decision, markets priced a 65% chance of a first cut by May (from 50%) and a June cut almost fully (Reuters); Bloomberg swaps data cited by ABC News showed 65% by May and 98% by June.",
-        "as_of": "8 Dec 2026, after the 2:30pm decision (Reuters)",
-        "source": {
-          "label": "Reuters (via Investing.com): Australia's central bank keeps policy restrictive, markets eye earlier easing",
-          "url": "https://www.investing.com/news/economy-news/australias-central-bank-holds-rates-policy-to-stay-restrictive-5072413",
-          "claim_type": "reporting",
-          "date": "8 Dec 2026",
-          "perspective": "global newswire"
-        },
-        "forecasts": [
-          {
-            "who": "Luci Ellis, Westpac",
-            "view": "The RBA is likely done hiking; expects a first cut in August 2027 and no quick pivot to cuts.",
-            "source": {
-              "label": "Reuters (via Investing.com): Australia's central bank keeps policy restrictive, markets eye earlier easing",
-              "url": "https://www.investing.com/news/economy-news/australias-central-bank-holds-rates-policy-to-stay-restrictive-5072413",
-              "claim_type": "reporting",
-              "date": "8 Dec 2026",
-              "perspective": "global newswire"
-            }
-          },
-          {
-            "who": "Adam Boyton, ANZ",
-            "view": "Base case is a cut in June 2027, with risks skewed toward earlier and/or more easing as activity softens.",
-            "source": {
-              "label": "Reuters (via Investing.com): Australia's central bank keeps policy restrictive, markets eye earlier easing",
-              "url": "https://www.investing.com/news/economy-news/australias-central-bank-holds-rates-policy-to-stay-restrictive-5072413",
-              "claim_type": "reporting",
-              "date": "8 Dec 2026",
-              "perspective": "global newswire"
-            }
-          },
-          {
-            "who": "NAB",
-            "view": "The cash rate peak will be 4.85% and the next move will be down.",
-            "source": {
-              "label": "ABC News: RBA live updates, 8 December",
-              "url": "https://www.abc.net.au/news/2026-12-08/asx-markets-business-live-news-december-8-2026/107469304",
-              "claim_type": "reporting",
-              "date": "8 Dec 2026",
-              "perspective": "Australian public broadcaster"
-            }
-          }
-        ]
-      },
-      "fed": {
-        "status": "available",
-        "summary": "CME FedWatch showed about a 95% chance of a 25 bp hike to 4.00–4.25% on 9 December US time.",
-        "as_of": "8 Dec 2026 (MarketPulse/OANDA, CME FedWatch data)",
-        "source": {
-          "label": "MarketPulse (OANDA): FOMC December 2026 trading playbook",
-          "url": "https://www.marketpulse.com/markets/fomc-december-2026-trading-playbook-fed-rate-hike-and-2027-dot-plot-in-focus/",
-          "claim_type": "reporting",
-          "date": "8 Dec 2026",
-          "perspective": "broker research (CME FedWatch data)"
-        },
-        "forecasts": [
-          {
-            "who": "Reuters poll (93 economists)",
-            "view": "All expect 25 bp; 52 expect another hike after December, most by March.",
-            "source": {
-              "label": "Latin Times (Reuters poll): Fed expected to raise rates by 25 basis points Wednesday",
-              "url": "https://www.latintimes.com/reuters-poll-fed-rate-hike-december-2026-602361",
-              "claim_type": "reporting",
-              "date": "7 Dec 2026",
-              "perspective": "US news site citing Reuters poll"
-            }
-          },
-          {
-            "who": "Natixis",
-            "view": "One more hike in March, then an extended pause.",
-            "source": {
-              "label": "Kitco News: Fed will deliver 25bps hike, December could be the end of the cycle - Natixis",
-              "url": "https://www.kitco.com/news/article/2026-12-08/fed-will-deliver-25bps-hike-economic-weakness-could-make-december-end-cycle",
-              "claim_type": "forecast",
-              "date": "8 Dec 2026",
-              "perspective": "commodities news site"
-            }
-          }
-        ]
-      }
-    },
-    "calendar": [
-      {
-        "when": "Wed 9 Dec, 12:00pm",
-        "event": "RBNZ OCR decision and Monetary Policy Statement; news conference 1:00pm",
-        "country": "NZ",
-        "importance": "high",
-        "prior": "2.75%",
-        "consensus": "3.00%",
-        "consensus_source": "Economists cited by RNZ (Kiwibank, ASB, ANZ, Westpac)",
-        "source": {
-          "label": "RNZ: RBNZ rate rise looms despite October surprise",
-          "url": "https://www.rnz.co.nz/news/business/3103611/rbnz-rate-rise-looms-despite-october-surprise",
-          "claim_type": "reporting",
-          "date": "9 Dec 2026, 8:06am NZDT",
-          "perspective": "NZ public broadcaster"
-        }
-      },
-      {
-        "when": "Wed 9 Dec, 12:30pm",
-        "event": "China CPI and PPI, November",
-        "country": "CN",
-        "importance": "medium",
-        "prior": "CPI 0.7% y/y; PPI 5.7% y/y",
-        "consensus": "CPI 0.6% y/y; PPI 5.2% y/y",
-        "consensus_source": "Reuters poll (32 and 28 institutions), via etnet",
-        "source": {
-          "label": "etnet (Reuters poll): China November CPI, PPI expected to ease",
-          "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=china&newsid=20261208848",
-          "claim_type": "forecast",
-          "date": "8 Dec 2026",
-          "perspective": "Hong Kong financial site citing Reuters poll"
-        }
-      },
-      {
-        "when": "Wed 9 Dec, 5:00pm",
-        "event": "Deadline for AVID's binding offer for Ingenia",
-        "country": "AU",
-        "importance": "low",
-        "source": {
-          "label": "ASX announcements: INA",
-          "url": "https://asx.api.markitdigital.com/asx-research/1.0/companies/INA/announcements",
-          "claim_type": "official_statement",
-          "date": "8 Dec 2026",
-          "perspective": "company filings (primary)"
-        }
-      },
-      {
-        "when": "Thu 10 Dec, 6:00am",
-        "event": "Fed decision and projections; press conference follows",
-        "country": "US",
-        "importance": "high",
-        "prior": "3.75–4.00%",
-        "consensus": "4.00–4.25%",
-        "consensus_source": "Reuters poll of 93 economists",
-        "source": {
-          "label": "Latin Times (Reuters poll): Fed expected to raise rates by 25 basis points Wednesday",
-          "url": "https://www.latintimes.com/reuters-poll-fed-rate-hike-december-2026-602361",
-          "claim_type": "reporting",
-          "date": "7 Dec 2026",
-          "perspective": "US news site citing Reuters poll"
-        }
-      },
-      {
-        "when": "Thu 10 Dec (Wed US time, time TBC)",
-        "event": "Nvidia delayed 10-Q filing due",
-        "country": "US",
-        "importance": "medium",
-        "source": {
-          "label": "Reuters: S&P 500, Nasdaq tread water as tech rebound falters ahead of Fed meeting",
-          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/",
-          "claim_type": "reporting",
-          "date": "8 Dec 2026",
-          "perspective": "global newswire"
-        }
-      },
-      {
-        "when": "Fri 11 Dec (IEA calendar; time TBC)",
-        "event": "IEA monthly Oil Market Report",
-        "country": "Global",
-        "importance": "medium",
-        "source": {
-          "label": "IEA: Oil Market Report, December 2026 (event calendar)",
-          "url": "https://www.iea.org/events/oil-market-report-december-2026",
-          "claim_type": "official_statement",
-          "date": "11 Dec 2026 (scheduled)",
-          "perspective": "intergovernmental agency (primary)"
-        }
-      },
-      {
-        "when": "Fri 11 Dec, 12:30am",
-        "event": "US CPI, November (Thursday 8:30am US Eastern)",
-        "country": "US",
-        "importance": "high",
-        "consensus": "3.7% y/y",
-        "consensus_source": "Economists cited by AP",
-        "source": {
-          "label": "SMH (AP): ASX set to decline, Wall Street wobbles ahead of Fed decision",
-          "url": "https://www.smh.com.au/business/markets/asx-set-to-decline-wall-street-wobbles-ahead-of-fed-decision-20261209-p61kvz.html",
-          "claim_type": "reporting",
-          "date": "9 Dec 2026, 5:22am",
-          "perspective": "US newswire via Australian daily"
-        }
-      },
-      {
-        "when": "Fri 11 Dec (Thu US time, time TBC)",
-        "event": "Nvidia CEO Jensen Huang before the House Intelligence Committee",
-        "country": "US",
-        "importance": "medium",
-        "source": {
-          "label": "Reuters: S&P 500, Nasdaq tread water as tech rebound falters ahead of Fed meeting",
-          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/",
-          "claim_type": "reporting",
-          "date": "8 Dec 2026",
-          "perspective": "global newswire"
-        }
-      },
-      {
-        "when": "Sat 12 Dec, 4:00pm",
-        "event": "US government funding expires (midnight 12 Dec US Eastern)",
-        "country": "US",
-        "importance": "high",
-        "source": {
-          "label": "CBS News: House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal",
-          "url": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/",
-          "claim_type": "reporting",
-          "date": "8 Dec 2026, 3:17pm ET",
-          "perspective": "US network"
-        }
-      }
-    ]
-  },
-  "close": {
-    "cutoff_local": "2026-12-09T16:30:00+11:00",
-    "session_note": "Weekday ASX edition · after the close",
-    "summary": [
-      "The ASX 200 fell 0.56% to 9,084.4, a third straight decline, as materials (−1.4%), staples (−1.3%) and financials (−0.7%) fell and IT rose 3.7%. Northern Star (−9.2%) fell after Gold Fields withdrew its takeover proposal; Megaport (+12.7%) rose after saying its cyber incident should not have a material impact ([AAP](https://aapnews.aap.com.au/news/gold-miners-woolworths-weigh-on-local-share-market); [ASX data](https://asx.api.markitdigital.com/asx-research/1.0/companies/XJO/header); [Reuters](https://www.reuters.com/5f374b32b07b/world/asia-pacific/australias-northern-star-rejects-revised-259-billion-gold-fields-takeover-bid-2026-12-07/); [ASX: Megaport](https://announcements.asx.com.au/asxpdf/20261209/pdf/077n3ls9tdxg8n.pdf)).",
-      "New since this morning: the RBNZ raised its cash rate 25 bp to 3.0%, as expected, and said further increases are likely. China's November CPI rose 0.6% (in line) and PPI 5.3% (forecast 5.2%). Asia fell on our dashboard, led by the Nikkei and KOSPI (each −1.2%) ([RBNZ](https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent); [NBS](https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966050.html); [CNBC](https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html)).",
-      "Next, Sydney time: Bank of Canada at 1:45am, then the Fed at 6:00am Thursday, with CME FedWatch at about 95% for a 25 bp hike. Nvidia's delayed quarterly filing is due Wednesday US time; US CPI follows at 12:30am Friday ([FXNX calendar](https://fxnx.com/en/blog/economic-calendar-wednesday-9-december-2026-nzd-official); [Yahoo Finance](https://finance.yahoo.com/economy/policy/articles/dow-p-500-nasdaq-futures-035253819.html); [Investing.com](https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119))."
-    ],
-    "prices": {
-      "retrieved_at_utc": "2026-12-09 05:32Z",
-      "cutoff_utc": "2026-12-09T05:30:00Z",
+      "retrieved_at_utc": "2026-12-09 21:29Z",
+      "cutoff_utc": "2026-12-09T20:30:00Z",
       "quotes": [
         {
           "id": "asx200",
@@ -1438,12 +38,12 @@
           "value": 9084.400391,
           "display_value": "9,084.4",
           "market_session_date": "2026-12-09",
-          "observation_timestamp_utc": "2026-12-09T05:12:14Z",
-          "as_of_sydney": "9 Dec 2026, 16:12 AEDT",
+          "observation_timestamp_utc": "2026-12-09T06:14:14Z",
+          "as_of_sydney": "9 Dec 2026, 17:14 AEDT",
           "comparison_date": "2026-12-08",
           "comparison_value": 9135.799805,
           "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-09 05:32Z",
+          "source_vintage": "retrieved 2026-12-09 21:29Z",
           "change_abs": -51.4,
           "change_pct": -0.56,
           "display_change": "−0.6%"
@@ -1458,9 +58,8 @@
           "currency": "USD",
           "decimals": 1,
           "change_unit": "pct",
-          "expected_session_date": "2026-12-09",
+          "expected_session_date": "2026-12-08",
           "observation_timezone": "America/New_York",
-          "note": "No Yahoo session for 2026-12-09; showing last available close 2026-12-08.",
           "status": "ok",
           "provider": "Yahoo Finance (^GSPC)",
           "provider_url": "https://finance.yahoo.com/quote/%5EGSPC/",
@@ -1470,15 +69,22 @@
           "value": 7257.080078,
           "display_value": "7,257.1",
           "market_session_date": "2026-12-08",
-          "observation_timestamp_utc": "2026-12-08T21:27:48Z",
-          "as_of_sydney": "9 Dec 2026, 08:27 AEDT",
+          "observation_timestamp_utc": "2026-12-08T21:00:00Z",
+          "as_of_sydney": "9 Dec 2026, 08:00 AEDT",
           "comparison_date": "2026-12-07",
           "comparison_value": 7222.540039,
           "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-09 05:32Z",
+          "source_vintage": "retrieved 2026-12-09 21:29Z",
           "change_abs": 34.5,
           "change_pct": 0.48,
-          "display_change": "+0.5%"
+          "display_change": "+0.5%",
+          "cross_checks": [
+            {
+              "provider": "FRED SP500 (S&P Dow Jones Indices)",
+              "value": 7257.08,
+              "session_date": "2026-12-08"
+            }
+          ]
         },
         {
           "id": "audusd",
@@ -1492,25 +98,25 @@
           "change_unit": "pct",
           "expected_session_date": "2026-12-09",
           "observation_timezone": "Australia/Sydney",
-          "note": "Yahoo AUDUSD=X last (intraday). RBA F11.1 4pm is the lagged official fallback.",
+          "note": "RBA 4pm Sydney rate (WM/Reuters); not the overnight move.",
           "status": "ok",
-          "provider": "Yahoo Finance (AUDUSD=X)",
-          "provider_url": "https://finance.yahoo.com/quote/AUDUSD%3DX/",
-          "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
-          "official": false,
-          "source_label": "delayed, unofficial",
-          "value": 0.659196,
-          "display_value": "0.6592",
+          "provider": "RBA F11.1 (4pm AEST/AEDT)",
+          "provider_url": "https://www.rba.gov.au/statistics/tables/#exchange-rates",
+          "licence_note": "RBA statistical tables, CC BY 4.0 (attribution: Reserve Bank of Australia).",
+          "official": true,
+          "source_label": "official",
+          "value": 0.6593,
+          "display_value": "0.6593",
           "market_session_date": "2026-12-09",
-          "observation_timestamp_utc": "2026-12-09T05:32:09Z",
-          "as_of_sydney": "9 Dec 2026, 16:32 AEDT",
+          "observation_timestamp_utc": "2026-12-09T05:00:00Z",
+          "as_of_sydney": "9 Dec 2026, 16:00 AEDT",
           "comparison_date": "2026-12-08",
-          "comparison_value": 0.658,
-          "freshness_state": "live_or_delayed",
-          "source_vintage": "retrieved 2026-12-09 05:32Z",
-          "change_abs": 0.0012,
-          "change_pct": 0.18,
-          "display_change": "+0.18%"
+          "comparison_value": 0.6561,
+          "freshness_state": "latest_official_close",
+          "source_vintage": "retrieved 2026-12-09 21:29Z",
+          "change_abs": 0.0032,
+          "change_pct": 0.49,
+          "display_change": "+0.49%"
         },
         {
           "id": "au10y",
@@ -1524,7 +130,7 @@
           "change_unit": "bp",
           "expected_session_date": "2026-12-09",
           "observation_timezone": "Australia/Sydney",
-          "note": "RBA interpolated yield (F2); published with a lag of about two business days. No reliable free same-day ASX bond-futures yield (YT=F/XT=F unavailable).",
+          "note": "RBA interpolated 10-year yield; published with a lag of about two business days.",
           "status": "ok",
           "provider": "RBA F2 capital market yields",
           "provider_url": "https://www.rba.gov.au/statistics/tables/#interest-rates",
@@ -1539,7 +145,7 @@
           "comparison_date": "2026-12-01",
           "comparison_value": 4.861,
           "freshness_state": "stale",
-          "source_vintage": "retrieved 2026-12-09 05:32Z",
+          "source_vintage": "retrieved 2026-12-09 21:29Z",
           "change_bp": 5.6,
           "display_change": "+6 bp"
         },
@@ -1562,18 +168,18 @@
           "licence_note": "FRED DCOILBRENTEU; source US EIA (public data). Spot assessment, published with a lag of several days.",
           "official": true,
           "source_label": "official",
-          "value": 98.28,
-          "display_value": "98.28",
-          "market_session_date": "2026-12-01",
-          "observation_timestamp_utc": "2026-12-01T19:30:00Z",
-          "as_of_sydney": "2 Dec 2026, 06:30 AEDT",
-          "comparison_date": "2026-11-30",
-          "comparison_value": 99.13,
+          "value": 101.36,
+          "display_value": "101.36",
+          "market_session_date": "2026-12-08",
+          "observation_timestamp_utc": "2026-12-08T19:30:00Z",
+          "as_of_sydney": "9 Dec 2026, 06:30 AEDT",
+          "comparison_date": "2026-12-07",
+          "comparison_value": 95.19,
           "freshness_state": "scheduled_lag",
-          "source_vintage": "retrieved 2026-12-09 05:32Z",
-          "change_abs": -0.85,
-          "change_pct": -0.86,
-          "display_change": "−0.9%"
+          "source_vintage": "retrieved 2026-12-09 21:29Z",
+          "change_abs": 6.17,
+          "change_pct": 6.48,
+          "display_change": "+6.5%"
         },
         {
           "id": "vix",
@@ -1585,7 +191,7 @@
           "currency": "",
           "decimals": 2,
           "change_unit": "pts",
-          "expected_session_date": "2026-12-09",
+          "expected_session_date": "2026-12-08",
           "observation_timezone": "America/New_York",
           "status": "ok",
           "provider": "Cboe VIX History",
@@ -1600,8 +206,8 @@
           "as_of_sydney": "9 Dec 2026, 08:00 AEDT",
           "comparison_date": "2026-12-07",
           "comparison_value": 23.26,
-          "freshness_state": "stale",
-          "source_vintage": "retrieved 2026-12-09 05:32Z",
+          "freshness_state": "latest_official_close",
+          "source_vintage": "retrieved 2026-12-09 21:29Z",
           "change_abs": -1.43,
           "change_pct": -6.15,
           "display_change": "−1.43 pts"
@@ -1616,9 +222,8 @@
           "currency": "USD",
           "decimals": 1,
           "change_unit": "pct",
-          "expected_session_date": "2026-12-09",
+          "expected_session_date": "2026-12-08",
           "observation_timezone": "America/New_York",
-          "note": "No Yahoo session for 2026-12-09; showing last available close 2026-12-08.",
           "status": "ok",
           "provider": "Yahoo Finance (^IXIC)",
           "provider_url": "https://finance.yahoo.com/quote/%5EIXIC/",
@@ -1628,12 +233,12 @@
           "value": 24026.109375,
           "display_value": "24,026.1",
           "market_session_date": "2026-12-08",
-          "observation_timestamp_utc": "2026-12-08T22:15:59Z",
-          "as_of_sydney": "9 Dec 2026, 09:15 AEDT",
+          "observation_timestamp_utc": "2026-12-08T21:00:00Z",
+          "as_of_sydney": "9 Dec 2026, 08:00 AEDT",
           "comparison_date": "2026-12-07",
           "comparison_value": 23826.039062,
           "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-09 05:32Z",
+          "source_vintage": "retrieved 2026-12-09 21:29Z",
           "change_abs": 200.1,
           "change_pct": 0.84,
           "display_change": "+0.8%",
@@ -1657,7 +262,6 @@
           "change_unit": "bp",
           "expected_session_date": "2026-12-09",
           "observation_timezone": "Australia/Sydney",
-          "note": "RBA interpolated yield (F2); published with a lag of about two business days. No reliable free same-day ASX bond-futures yield (YT=F/XT=F unavailable).",
           "status": "ok",
           "provider": "RBA F2 capital market yields",
           "provider_url": "https://www.rba.gov.au/statistics/tables/#interest-rates",
@@ -1672,7 +276,7 @@
           "comparison_date": "2026-12-01",
           "comparison_value": 4.635,
           "freshness_state": "stale",
-          "source_vintage": "retrieved 2026-12-09 05:32Z",
+          "source_vintage": "retrieved 2026-12-09 21:29Z",
           "change_bp": 3.3,
           "display_change": "+3 bp"
         },
@@ -1704,7 +308,7 @@
           "change_bp": 2.3,
           "display_change": "+2 bp",
           "freshness_state": "stale",
-          "source_vintage": "retrieved 2026-12-09 05:32Z",
+          "source_vintage": "retrieved 2026-12-09 21:29Z",
           "note": "Derived from lagged RBA F2 legs; not a live curve mark."
         },
         {
@@ -1725,17 +329,17 @@
           "licence_note": "US Treasury daily par yield curve; US-government public data.",
           "official": true,
           "source_label": "official",
-          "value": 5.01,
-          "display_value": "5.01%",
-          "market_session_date": "2026-12-08",
-          "observation_timestamp_utc": "2026-12-08T20:30:00Z",
-          "as_of_sydney": "9 Dec 2026, 07:30 AEDT",
-          "comparison_date": "2026-12-07",
+          "value": 4.92,
+          "display_value": "4.92%",
+          "market_session_date": "2026-12-09",
+          "observation_timestamp_utc": "2026-12-09T20:30:00Z",
+          "as_of_sydney": "10 Dec 2026, 07:30 AEDT",
+          "comparison_date": "2026-12-08",
           "comparison_value": 5.01,
-          "freshness_state": "scheduled_lag",
-          "source_vintage": "retrieved 2026-12-09 05:32Z",
-          "change_bp": 0.0,
-          "display_change": "±0 bp"
+          "freshness_state": "latest_official_close",
+          "source_vintage": "retrieved 2026-12-09 21:29Z",
+          "change_bp": -9.0,
+          "display_change": "−9 bp"
         },
         {
           "id": "us2y",
@@ -1755,17 +359,17 @@
           "licence_note": "US Treasury daily par yield curve; US-government public data.",
           "official": true,
           "source_label": "official",
-          "value": 4.83,
-          "display_value": "4.83%",
-          "market_session_date": "2026-12-08",
-          "observation_timestamp_utc": "2026-12-08T20:30:00Z",
-          "as_of_sydney": "9 Dec 2026, 07:30 AEDT",
-          "comparison_date": "2026-12-07",
-          "comparison_value": 4.79,
-          "freshness_state": "scheduled_lag",
-          "source_vintage": "retrieved 2026-12-09 05:32Z",
-          "change_bp": 4.0,
-          "display_change": "+4 bp"
+          "value": 4.78,
+          "display_value": "4.78%",
+          "market_session_date": "2026-12-09",
+          "observation_timestamp_utc": "2026-12-09T20:30:00Z",
+          "as_of_sydney": "10 Dec 2026, 07:30 AEDT",
+          "comparison_date": "2026-12-08",
+          "comparison_value": 4.83,
+          "freshness_state": "latest_official_close",
+          "source_vintage": "retrieved 2026-12-09 21:29Z",
+          "change_bp": -5.0,
+          "display_change": "−5 bp"
         },
         {
           "id": "brent_fut",
@@ -1779,25 +383,25 @@
           "change_unit": "pct",
           "expected_session_date": "2026-12-09",
           "observation_timezone": "America/New_York",
-          "note": "Yahoo BZ=F: front-month Brent last-day financial futures (NYMEX), daily close. Differs from the spot assessment. Close-mode uses the Yahoo same-day last/daily bar with an as-of timestamp.",
+          "note": "Yahoo BZ=F: front-month Brent last-day financial futures (NYMEX), daily close. Differs from the spot assessment.",
           "status": "ok",
           "provider": "Yahoo Finance (BZ=F)",
           "provider_url": "https://finance.yahoo.com/quote/BZ%3DF/",
           "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
           "official": false,
           "source_label": "delayed, unofficial",
-          "value": 88.559998,
-          "display_value": "88.56",
+          "value": 88.190002,
+          "display_value": "88.19",
           "market_session_date": "2026-12-09",
-          "observation_timestamp_utc": "2026-12-09T05:07:43Z",
-          "as_of_sydney": "9 Dec 2026, 16:07 AEDT",
+          "observation_timestamp_utc": "2026-12-09T21:18:10Z",
+          "as_of_sydney": "10 Dec 2026, 08:18 AEDT",
           "comparison_date": "2026-12-08",
           "comparison_value": 90.75,
-          "freshness_state": "live_or_delayed",
-          "source_vintage": "retrieved 2026-12-09 05:32Z",
-          "change_abs": -2.19,
-          "change_pct": -2.41,
-          "display_change": "−2.4%"
+          "freshness_state": "latest_official_close",
+          "source_vintage": "retrieved 2026-12-09 21:29Z",
+          "change_abs": -2.56,
+          "change_pct": -2.82,
+          "display_change": "−2.8%"
         },
         {
           "id": "gold_fut",
@@ -1811,25 +415,25 @@
           "change_unit": "pct",
           "expected_session_date": "2026-12-09",
           "observation_timezone": "America/New_York",
-          "note": "Yahoo GC=F: active COMEX gold futures contract, not the spot or LBMA price. Close-mode uses the Yahoo same-day last/daily bar with an as-of timestamp.",
+          "note": "Yahoo GC=F: active COMEX gold futures contract, not the spot or LBMA price.",
           "status": "ok",
           "provider": "Yahoo Finance (GC=F)",
           "provider_url": "https://finance.yahoo.com/quote/GC%3DF/",
           "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
           "official": false,
           "source_label": "delayed, unofficial",
-          "value": 3787.300049,
-          "display_value": "3,787.3",
+          "value": 3860.600098,
+          "display_value": "3,860.6",
           "market_session_date": "2026-12-09",
-          "observation_timestamp_utc": "2026-12-09T05:22:57Z",
-          "as_of_sydney": "9 Dec 2026, 16:22 AEDT",
+          "observation_timestamp_utc": "2026-12-09T21:20:10Z",
+          "as_of_sydney": "10 Dec 2026, 08:20 AEDT",
           "comparison_date": "2026-12-08",
           "comparison_value": 3797.100098,
-          "freshness_state": "live_or_delayed",
-          "source_vintage": "retrieved 2026-12-09 05:32Z",
-          "change_abs": -9.8,
-          "change_pct": -0.26,
-          "display_change": "−0.3%"
+          "freshness_state": "latest_official_close",
+          "source_vintage": "retrieved 2026-12-09 21:29Z",
+          "change_abs": 63.5,
+          "change_pct": 1.67,
+          "display_change": "+1.7%"
         },
         {
           "id": "rba_cash",
@@ -1857,7 +461,7 @@
           "comparison_date": "2026-11-03",
           "comparison_value": 4.6,
           "freshness_state": "scheduled_lag",
-          "source_vintage": "retrieved 2026-12-09 05:32Z",
+          "source_vintage": "retrieved 2026-12-09 21:29Z",
           "change_bp": 25.0,
           "display_change": "last move +25 bp (4 Nov)"
         },
@@ -1893,676 +497,598 @@
           "change_unit": "pct",
           "expected_session_date": "2026-12-09",
           "observation_timezone": "America/New_York",
-          "note": "Yahoo TIO=F SGX/TSI 62% Fe CFR China proxy; dropped if the print looks broken. No Yahoo session for 2026-12-09; showing last available close 2026-12-08.",
-          "status": "ok",
-          "provider": "Yahoo Finance (TIO=F)",
-          "provider_url": "https://finance.yahoo.com/quote/TIO%3DF/",
-          "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
-          "official": false,
-          "source_label": "delayed, unofficial",
-          "value": 90.910004,
-          "display_value": "90.91",
-          "market_session_date": "2026-12-08",
-          "observation_timestamp_utc": "2026-12-08T18:30:00Z",
-          "as_of_sydney": "9 Dec 2026, 05:30 AEDT",
-          "comparison_date": "2026-12-07",
-          "comparison_value": 91.080002,
-          "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-09 05:32Z",
-          "change_abs": -0.17,
-          "change_pct": -0.19,
-          "display_change": "−0.2%"
-        },
-        {
-          "id": "nikkei",
-          "display_name": "Nikkei 225",
-          "tier": "primary",
-          "instrument_type": "equity_index",
-          "quote_kind": "index_close",
-          "unit": "pts",
-          "currency": "JPY",
-          "decimals": 1,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-09",
-          "observation_timezone": "Asia/Tokyo",
-          "status": "ok",
-          "provider": "Yahoo Finance (^N225)",
-          "provider_url": "https://finance.yahoo.com/quote/%5EN225/",
-          "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
-          "official": false,
-          "source_label": "delayed, unofficial",
-          "value": 59296.441406,
-          "display_value": "59,296.4",
-          "market_session_date": "2026-12-09",
-          "observation_timestamp_utc": "2026-12-09T05:18:05Z",
-          "as_of_sydney": "9 Dec 2026, 16:18 AEDT",
-          "comparison_date": "2026-12-08",
-          "comparison_value": 60012.328125,
-          "freshness_state": "live_or_delayed",
-          "source_vintage": "retrieved 2026-12-09 05:32Z",
-          "change_abs": -715.9,
-          "change_pct": -1.19,
-          "display_change": "−1.2%"
-        },
-        {
-          "id": "hang_seng",
-          "display_name": "Hang Seng",
-          "tier": "primary",
-          "instrument_type": "equity_index",
-          "quote_kind": "index_close",
-          "unit": "pts",
-          "currency": "HKD",
-          "decimals": 1,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-09",
-          "observation_timezone": "Asia/Hong_Kong",
-          "note": "Live: HK still trading at the Sydney 16:30 cutoff (closes 16:00 HKT / 19:00 AEDT).",
-          "status": "ok",
-          "provider": "Yahoo Finance (^HSI)",
-          "provider_url": "https://finance.yahoo.com/quote/%5EHSI/",
-          "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
-          "official": false,
-          "source_label": "delayed, unofficial",
-          "value": 22375.460938,
-          "display_value": "22,375.5",
-          "market_session_date": "2026-12-09",
-          "observation_timestamp_utc": "2026-12-09T05:18:10Z",
-          "as_of_sydney": "9 Dec 2026, 16:18 AEDT",
-          "comparison_date": "2026-12-08",
-          "comparison_value": 22552.779297,
-          "freshness_state": "live_or_delayed",
-          "source_vintage": "retrieved 2026-12-09 05:32Z",
-          "change_abs": -177.3,
-          "change_pct": -0.79,
-          "display_change": "−0.8%"
-        },
-        {
-          "id": "shanghai",
-          "display_name": "Shanghai Composite",
-          "tier": "expanded",
-          "instrument_type": "equity_index",
-          "quote_kind": "index_close",
-          "unit": "pts",
-          "currency": "CNY",
-          "decimals": 1,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-09",
-          "observation_timezone": "Asia/Shanghai",
-          "status": "ok",
-          "provider": "Yahoo Finance (000001.SS)",
-          "provider_url": "https://finance.yahoo.com/quote/000001.SS/",
-          "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
-          "official": false,
-          "source_label": "delayed, unofficial",
-          "value": 3625.468018,
-          "display_value": "3,625.5",
-          "market_session_date": "2026-12-09",
-          "observation_timestamp_utc": "2026-12-09T05:18:10Z",
-          "as_of_sydney": "9 Dec 2026, 16:18 AEDT",
-          "comparison_date": "2026-12-08",
-          "comparison_value": 3639.594971,
-          "freshness_state": "live_or_delayed",
-          "source_vintage": "retrieved 2026-12-09 05:32Z",
-          "change_abs": -14.1,
-          "change_pct": -0.39,
-          "display_change": "−0.4%"
-        },
-        {
-          "id": "kospi",
-          "display_name": "KOSPI",
-          "tier": "expanded",
-          "instrument_type": "equity_index",
-          "quote_kind": "index_close",
-          "unit": "pts",
-          "currency": "KRW",
-          "decimals": 1,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-09",
-          "observation_timezone": "Asia/Seoul",
-          "status": "ok",
-          "provider": "Yahoo Finance (^KS11)",
-          "provider_url": "https://finance.yahoo.com/quote/%5EKS11/",
-          "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
-          "official": false,
-          "source_label": "delayed, unofficial",
-          "value": 5265.5,
-          "display_value": "5,265.5",
-          "market_session_date": "2026-12-09",
-          "observation_timestamp_utc": "2026-12-09T05:13:10Z",
-          "as_of_sydney": "9 Dec 2026, 16:13 AEDT",
-          "comparison_date": "2026-12-08",
-          "comparison_value": 5328.410156,
-          "freshness_state": "live_or_delayed",
-          "source_vintage": "retrieved 2026-12-09 05:32Z",
-          "change_abs": -62.9,
-          "change_pct": -1.18,
-          "display_change": "−1.2%"
-        },
-        {
-          "id": "copper_fut",
-          "display_name": "Copper (COMEX futures)",
-          "tier": "expanded",
-          "instrument_type": "commodity",
-          "quote_kind": "futures_last",
-          "unit": "USD/lb",
-          "currency": "USD",
-          "decimals": 3,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-09",
-          "observation_timezone": "America/New_York",
-          "note": "Yahoo HG=F: active COMEX copper futures contract. Close-mode uses the Yahoo same-day last/daily bar with an as-of timestamp.",
-          "status": "ok",
-          "provider": "Yahoo Finance (HG=F)",
-          "provider_url": "https://finance.yahoo.com/quote/HG%3DF/",
-          "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
-          "official": false,
-          "source_label": "delayed, unofficial",
-          "value": 5.596,
-          "display_value": "5.596",
-          "market_session_date": "2026-12-09",
-          "observation_timestamp_utc": "2026-12-09T05:23:17Z",
-          "as_of_sydney": "9 Dec 2026, 16:23 AEDT",
-          "comparison_date": "2026-12-08",
-          "comparison_value": 5.5025,
-          "freshness_state": "live_or_delayed",
-          "source_vintage": "retrieved 2026-12-09 05:32Z",
-          "change_abs": 0.094,
-          "change_pct": 1.7,
-          "display_change": "+1.7%"
+          "status": "unavailable",
+          "freshness_state": "unavailable",
+          "unavailable_reason": "No free, permitted daily benchmark (SGX/Platts are licensed); the only free series (IMF via FRED) is monthly.",
+          "provider": null,
+          "provider_url": null,
+          "licence_note": null,
+          "official": null
         }
       ]
     },
     "sections": [
       {
-        "id": "asx-close",
+        "id": "market-drivers",
         "cards": [
           {
-            "id": "asx200-close-1209",
-            "headline": "ASX 200 falls 0.6% as miners, staples and banks decline; tech rises",
-            "takeaway": "A third straight fall; seven of 11 sectors ended lower while IT and telecoms rose.",
+            "id": "wall-st-fed-reaction-1012",
+            "headline": "US stocks turn lower after the Fed signals more hikes",
+            "takeaway": "Major US indexes fell to session lows after the decision; the session was still trading at our 7:30am cutoff.",
             "tags": [
-              "ASX",
-              "sectors"
+              "US",
+              "Equities"
             ],
-            "key_figure": "9,084.4 · −51.4 pts (−0.56%), close snapshot 4:12pm AEDT",
-            "new_since_last_issue": "This morning's briefing noted futures down 0.2%. The index was down 0.3% at 2:12pm and extended losses into the close ([Market Index](https://www.marketindex.com.au/news/asx-200-live-today-wednesday-9th-december); [AAP](https://aapnews.aap.com.au/news/gold-miners-woolworths-weigh-on-local-share-market)).",
-            "what_happened": "The S&P/ASX 200 closed at 9,084.4, down 51.4 points (0.56%), and the All Ordinaries fell 0.51% to 9,193.8. On ASX sector data, materials fell 1.4%, staples 1.3%, financials 0.7% and energy 0.6%; IT rose 3.7% and telecoms 1.9%. The All Ordinaries Gold index fell 3.0% ([AAP](https://aapnews.aap.com.au/news/gold-miners-woolworths-weigh-on-local-share-market); [ASX data](https://asx.api.markitdigital.com/asx-research/1.0/companies/XJO/header)).",
-            "why_it_matters": "Large caps lagged: the ASX 20 was down 0.5% at 2:12pm while the Small Ordinaries rose 0.6%. The ASX 200 tech index recovered Tuesday's 3.7% fall and traded at its highest since 26 August, ahead of the Fed decision ([Market Index](https://www.marketindex.com.au/news/asx-200-live-today-wednesday-9th-december)).",
-            "chart": {
-              "type": "bar",
-              "label": "ASX 200 sectors, 9 December (% change)",
-              "labels": [
-                "IT",
-                "Telecoms",
-                "Utilities",
-                "Industrials",
-                "Property trusts",
-                "Health care",
-                "Discretionary",
-                "Energy",
-                "Financials",
-                "Staples",
-                "Materials"
-              ],
-              "values": [
-                3.68,
-                1.93,
-                0.28,
-                0.22,
-                0.07,
-                -0.14,
-                -0.25,
-                -0.63,
-                -0.74,
-                -1.28,
-                -1.41
-              ],
-              "unit": "%",
-              "caption": "ASX website sector indices, read about 4:45pm AEDT.",
-              "source": "ASX website data",
-              "source_url": "https://asx.api.markitdigital.com/asx-research/1.0/companies/XJO/header"
-            },
+            "new_since_last_issue": "New: Wednesday's US session and the reaction to the Fed decision (yesterday's issue covered the run-up).",
+            "what_happened": "The S&P 500, Nasdaq and Dow dropped to session lows just after the 6:00am AEDT decision, reversing modest earlier gains ([WSJ](https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/stocks-slide-to-session-lows-after-fed-statement-uTPVfoqIQTAgjR1m7ejs)). Later readings differ by outlet and time: the S&P 500 and Nasdaq were about 1% lower near 3:25pm New York time ([AFR](https://www.afr.com/markets/equity-markets/asx-futures-modestly-higher-as-fed-rate-decision-awaited-20261210-p61l92)), while AP had the S&P 500 down 0.5%, the Dow down 218 points and the Nasdaq down 0.3% ([SMH (AP)](https://www.smh.com.au/business/markets/asx-eyes-gains-wall-street-drifts-ahead-of-fed-decision-20261210-p61l96.html)). Petco fell 24.1% after a holiday-quarter profit forecast below analysts' expectations, and Nvidia rose 2.1% while its delayed quarterly filing remains outstanding ([SMH (AP)](https://www.smh.com.au/business/markets/asx-eyes-gains-wall-street-drifts-ahead-of-fed-decision-20261210-p61l96.html)). The 10-year Treasury yield eased to 4.96% from 5.01% before the decision ([SMH (AP)](https://www.smh.com.au/business/markets/asx-eyes-gains-wall-street-drifts-ahead-of-fed-decision-20261210-p61l96.html)).",
+            "why_it_matters": "The overnight US lead sets the tone for the ASX open. Our dashboard's last completed US closes are Monday's: S&P 500 7,257.1 (+0.5%) and Nasdaq 24,026.1 (+0.8%); Wednesday's close came after our cutoff.",
+            "market_reaction": "On our dashboard, COMEX gold futures were −0.5% at US$3,779.3 and the VIX last closed at 21.83 on Monday (−1.43 pts).",
+            "what_to_watch": "US November CPI at 12:30am Friday Sydney time, and whether Nvidia files its 10-Q.",
             "sources": [
               {
-                "label": "Close snapshot (fetch_markets.py, Yahoo data, 4:32pm run)",
-                "url": "https://finance.yahoo.com/quote/%5EAXJO/",
-                "claim_type": "measurement",
-                "date": "9 Dec 2026",
-                "perspective": "dashboard feed"
-              },
-              {
-                "label": "ASX website data (index, sector and stock headers, read about 4:45pm)",
-                "url": "https://asx.api.markitdigital.com/asx-research/1.0/companies/XJO/header",
-                "claim_type": "measurement",
-                "date": "9 Dec 2026",
-                "perspective": "exchange data (primary)"
-              },
-              {
-                "label": "AAP: Aussie shares dip as miners, banks and Woolies sell off",
-                "url": "https://aapnews.aap.com.au/news/gold-miners-woolworths-weigh-on-local-share-market",
+                "label": "WSJ: Stocks slide to session lows after Fed statement",
+                "url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/stocks-slide-to-session-lows-after-fed-statement-uTPVfoqIQTAgjR1m7ejs",
                 "claim_type": "reporting",
                 "date": "9 Dec 2026",
-                "perspective": "Australian newswire"
+                "perspective": "US business daily"
               },
               {
-                "label": "Market Index: ASX 200 live, 9 December (to 2:12pm)",
-                "url": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-9th-december",
+                "label": "AFR: ASX to slip after Fed lifts interest rate, signals two more increases (live)",
+                "url": "https://www.afr.com/markets/equity-markets/asx-futures-modestly-higher-as-fed-rate-decision-awaited-20261210-p61l92",
                 "claim_type": "reporting",
-                "date": "9 Dec 2026",
-                "perspective": "Australian market news"
+                "date": "10 Dec 2026, 7:23am AEDT",
+                "perspective": "Australian business daily"
+              },
+              {
+                "label": "SMH (AP): ASX eyes gains, Wall Street drifts ahead of Fed decision",
+                "url": "https://www.smh.com.au/business/markets/asx-eyes-gains-wall-street-drifts-ahead-of-fed-decision-20261210-p61l96.html",
+                "claim_type": "reporting",
+                "date": "10 Dec 2026 (updated after 6:00am AEDT)",
+                "perspective": "US newswire via Australian daily"
+              },
+              {
+                "label": "Yahoo Finance: S&P 500 (^GSPC), dashboard",
+                "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+                "claim_type": "measurement",
+                "date": "8 Dec 2026 close",
+                "perspective": "price feed (delayed, unofficial)"
+              },
+              {
+                "label": "Yahoo Finance: COMEX gold futures (GC=F), dashboard",
+                "url": "https://finance.yahoo.com/quote/GC%3DF/",
+                "claim_type": "measurement",
+                "date": "read 10 Dec 2026, 7:19am AEDT",
+                "perspective": "price feed (delayed, unofficial)"
               }
             ]
           },
           {
-            "id": "asx-movers-1209",
-            "headline": "Northern Star falls 9% after Gold Fields walks away; Megaport and NextDC rise",
-            "takeaway": "Company news drove the largest moves; gold miners, Woolworths and Collins Foods fell.",
+            "id": "oil-hormuz-1012",
+            "headline": "Oil little changed as Gulf tanker attacks meet rising US stocks",
+            "takeaway": "Brent moved within a narrow range as shipping attacks continued and industry data showed a fifth weekly US crude build.",
             "tags": [
-              "ASX",
-              "movers",
-              "NST",
-              "MP1"
+              "Oil",
+              "Middle East"
             ],
-            "what_happened": "- **Northern Star** (−9.2% to A$23.80): Gold Fields withdrew its proposal after Northern Star's board rejected a revised offer valued at A$39.3 billion and declined to engage. Northern Star said KCGM is tracking to the lower end of its FY27 guidance of 550,000–650,000 ounces; group guidance is unchanged ([Reuters](https://www.reuters.com/5f374b32b07b/world/asia-pacific/australias-northern-star-rejects-revised-259-billion-gold-fields-takeover-bid-2026-12-07/); [Motley Fool](https://www.fool.com.au/2026/12/09/northern-star-shares-plunge-after-takeover-suitor-walks-away/); [Market Index](https://www.marketindex.com.au/news/asx-200-live-today-wednesday-9th-december)).\n\n- **Megaport** (+12.7% to A$13.63) resumed trading and said it does not expect a material impact on operations or finances from the Latitude.sh incident; 20 of about 13,000 servers analysed had been accessed and five compromised ([ASX: Megaport](https://announcements.asx.com.au/asxpdf/20261209/pdf/077n3ls9tdxg8n.pdf); [ASX data](https://asx.api.markitdigital.com/asx-research/1.0/companies/XJO/header)).\n\n- **NextDC** (+8.7% to A$10.37): Jemena said it will remove about 57 concrete poles from residential streets and reroute the power connection to NextDC's M3 site in West Footscray ([Jemena](https://www.jemena.com.au/media/jemena-revises-inner-west-electricity-works-program/); [Market Index](https://www.marketindex.com.au/news/asx-200-live-today-wednesday-9th-december)).\n\n- **Woolworths** (−3.6% to A$39.22): online shopping stayed offline after a second cyber incident; stores remained open and customers were being refunded for online orders ([Guardian](https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month); [Market Index](https://www.marketindex.com.au/news/asx-200-live-today-wednesday-9th-december)).\n\n- **Collins Foods** (−5.5% to A$8.02) extended Tuesday's fall as Morgans, Bell Potter, Barrenjoey and Macquarie cut price targets after its half-year result ([Market Index](https://www.marketindex.com.au/news/asx-200-live-today-wednesday-9th-december)).\n\n- **Xero** (+6.0%) and **Zip** (+4.6%) rose with the tech sector; Market Index reported no Xero news. Pro Medicus (+1.0%) signed a five-year, A$83 million archive contract with Sutter Health ([Market Index](https://www.marketindex.com.au/news/asx-200-live-today-wednesday-9th-december); [ASX data](https://asx.api.markitdigital.com/asx-research/1.0/companies/XJO/header)).",
-            "why_it_matters": "Northern Star had traded with takeover support since the first proposal; its fall led the gold index lower as gold futures eased. Megaport's update and Jemena's revised works removed two specific uncertainties for the data-centre and network names ([Motley Fool](https://www.fool.com.au/2026/12/09/northern-star-shares-plunge-after-takeover-suitor-walks-away/); [Market Index](https://www.marketindex.com.au/news/asx-200-live-today-wednesday-9th-december)).",
-            "sources": [
-              {
-                "label": "ASX website data (index, sector and stock headers, read about 4:45pm)",
-                "url": "https://asx.api.markitdigital.com/asx-research/1.0/companies/XJO/header",
-                "claim_type": "measurement",
-                "date": "9 Dec 2026",
-                "perspective": "exchange data (primary)"
-              },
-              {
-                "label": "Reuters: Gold Fields withdraws bid to buy Australia's Northern Star",
-                "url": "https://www.reuters.com/5f374b32b07b/world/asia-pacific/australias-northern-star-rejects-revised-259-billion-gold-fields-takeover-bid-2026-12-07/",
-                "claim_type": "reporting",
-                "date": "8 Dec 2026",
-                "perspective": "global newswire"
-              },
-              {
-                "label": "Motley Fool Australia: Northern Star shares plunge after takeover suitor walks away",
-                "url": "https://www.fool.com.au/2026/12/09/northern-star-shares-plunge-after-takeover-suitor-walks-away/",
-                "claim_type": "reporting",
-                "date": "9 Dec 2026",
-                "perspective": "Australian investing site"
-              },
-              {
-                "label": "ASX: Megaport, Cyber Security Incident (9 Dec)",
-                "url": "https://announcements.asx.com.au/asxpdf/20261209/pdf/077n3ls9tdxg8n.pdf",
-                "claim_type": "official_statement",
-                "date": "9 Dec 2026",
-                "perspective": "company filing (primary)"
-              },
-              {
-                "label": "Jemena: revises inner-west electricity works program (9 Dec)",
-                "url": "https://www.jemena.com.au/media/jemena-revises-inner-west-electricity-works-program/",
-                "claim_type": "official_statement",
-                "date": "9 Dec 2026",
-                "perspective": "company release (primary)"
-              },
-              {
-                "label": "The Guardian: Woolworths remains offline amid second cyber-attack",
-                "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
-                "claim_type": "reporting",
-                "date": "9 Dec 2026",
-                "perspective": "UK/Australian daily"
-              },
-              {
-                "label": "Market Index: ASX 200 live, 9 December (to 2:12pm)",
-                "url": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-9th-december",
-                "claim_type": "reporting",
-                "date": "9 Dec 2026",
-                "perspective": "Australian market news"
-              },
-              {
-                "label": "Close snapshot (fetch_markets.py, Yahoo data, 4:32pm run)",
-                "url": "https://finance.yahoo.com/quote/%5EAXJO/",
-                "claim_type": "measurement",
-                "date": "9 Dec 2026",
-                "perspective": "dashboard feed"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "asia-close",
-        "cards": [
-          {
-            "id": "asia-close-1209",
-            "headline": "Asian shares fall as chip stocks decline; China's inflation eases",
-            "takeaway": "Tech-led losses across the region; RBNZ hiked as expected.",
-            "tags": [
-              "Asia",
-              "China",
-              "RBNZ"
-            ],
-            "what_happened": "On our close snapshot (live/delayed, about 4:15pm AEDT), the Nikkei fell 1.2% to 59,296.4, the KOSPI 1.2% to 5,265.5, the Hang Seng 0.8% and the Shanghai Composite 0.4%. Tokyo Electron fell 8.3%, Kioxia 6.3% and SK Hynix 3%. China's November CPI rose 0.6% from a year earlier (October 0.7%), core CPI 0.8%, and PPI 5.3% (October 5.7%) ([AP](https://apnews.com/article/stock-markets-ai-earnings-oil-4edcac40c482ff96b1e1e8588b523aed); [Investing.com](https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-slip-tech-losses-032545401.html); [NBS](https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966050.html); [CNBC](https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html)).",
-            "why_it_matters": "China's producer prices fell 0.3% from October, the first monthly fall since July, as crude oil and non-ferrous metal prices eased, according to the statistics bureau; that is relevant to Australian resources demand. The RBNZ lifted its cash rate to 3.0% and said further increases are likely to be required ([CNBC](https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html); [RBNZ](https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent)).",
-            "sources": [
-              {
-                "label": "Close snapshot (fetch_markets.py, Yahoo data, 4:32pm run)",
-                "url": "https://finance.yahoo.com/quote/%5EAXJO/",
-                "claim_type": "measurement",
-                "date": "9 Dec 2026",
-                "perspective": "dashboard feed"
-              },
-              {
-                "label": "AP: Asian stocks fall despite a rebound in technology shares on Wall Street",
-                "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4edcac40c482ff96b1e1e8588b523aed",
-                "claim_type": "reporting",
-                "date": "9 Dec 2026",
-                "perspective": "US newswire"
-              },
-              {
-                "label": "Investing.com (via Yahoo Finance): Asia stocks slip on tech losses ahead of Fed; RBNZ raises rates",
-                "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-slip-tech-losses-032545401.html",
-                "claim_type": "reporting",
-                "date": "9 Dec 2026",
-                "perspective": "markets news site"
-              },
-              {
-                "label": "National Bureau of Statistics of China: November 2026 CPI",
-                "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966050.html",
-                "claim_type": "official_statement",
-                "date": "9 Dec 2026",
-                "perspective": "statistics agency (primary)"
-              },
-              {
-                "label": "CNBC: China's inflation boost is losing steam",
-                "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
-                "claim_type": "reporting",
-                "date": "9 Dec 2026",
-                "perspective": "US business network"
-              },
-              {
-                "label": "RBNZ: OCR increased by 25 basis points to 3%",
-                "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent",
-                "claim_type": "official_statement",
-                "date": "9 Dec 2026",
-                "perspective": "central bank (primary)"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "rates-fx",
-        "cards": [
-          {
-            "id": "rates-fx-1209",
-            "headline": "Australian dollar edges up; RBA pricing unchanged from Tuesday's shift",
-            "takeaway": "The dollar recovered slightly from Tuesday's one-year low; no new RBA pricing was found for today.",
-            "tags": [
-              "AUD",
-              "bonds",
-              "RBA",
-              "RBNZ"
-            ],
-            "key_figure": "AUD/USD 0.6592 (+0.18%, live 4:32pm AEDT)",
-            "what_happened": "The Australian dollar bought 65.92 US cents, up from 65.73 cents at 5pm Tuesday. The 10-year yield was about 4.78% after Tuesday's decision, its lowest since July, and the three-year yield 4.467% (Trading Economics and Reuters data cited by Fixed Income News). Our dashboard's official RBA F2 series is lagged to 2 December ([AAP](https://aapnews.aap.com.au/news/gold-miners-woolworths-weigh-on-local-share-market); [Fixed Income News](https://www.fixedincomenews.com.au/australian-bond-yields-slide-after-rba-hold-as-traders-bring-forward-2027-rate-cuts/)).",
-            "priced_in": "After Tuesday's RBA hold, meeting-dated swaps priced a 64% chance of a first cut in May and 94% by June (Reuters); Bloomberg data cited by ABC showed about 98% by June. No newer dated pricing was found for Wednesday ([Fixed Income News](https://www.fixedincomenews.com.au/australian-bond-yields-slide-after-rba-hold-as-traders-bring-forward-2027-rate-cuts/)).",
-            "why_it_matters": "Across the Tasman the RBNZ tightened while the RBA held, and the Fed is expected to hike tomorrow morning; the gap in expected rate paths is relevant to the currency ([RBNZ](https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent); [Yahoo Finance](https://finance.yahoo.com/economy/policy/articles/dow-p-500-nasdaq-futures-035253819.html)).",
+            "new_since_last_issue": "New: US talks in London with traders and Gulf producers (9–10 Dec) and Treasury Secretary Bessent's sanctions comments. Earlier tanker strikes were covered yesterday.",
+            "what_happened": "Brent for February settlement rose 0.4% to US$91.08 in New York morning trade, as several vessels have been targeted near Hormuz and Fujairah since 4 December ([Bloomberg via Transport Topics](https://www.ttnews.com/articles/oil-prices-shipments-attacks)). The American Petroleum Institute reported a 2.2 million-barrel rise in US crude inventories, which would be a fifth weekly increase if confirmed by the EIA ([Bloomberg via Transport Topics](https://www.ttnews.com/articles/oil-prices-shipments-attacks)) ([Reuters](https://www.reuters.com/business/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/)). The US invited oil traders, Gulf producers and shipping firms to London on 9–10 December to discuss supporting Middle East exports, and Treasury Secretary Scott Bessent said sanctions on Iran would intensify ([Bloomberg via Transport Topics](https://www.ttnews.com/articles/oil-prices-shipments-attacks)). Later in the day AP had Brent down 1% at US$89.86 ([SMH (AP)](https://www.smh.com.au/business/markets/asx-eyes-gains-wall-street-drifts-ahead-of-fed-decision-20261210-p61l96.html)).",
+            "why_it_matters": "Oil feeds Australian fuel prices and inflation, and drives ASX energy stocks.",
+            "market_reaction": "Our dashboard's Brent futures read US$87.55 (−3.5%) at 7:18am AEDT; the official EIA spot assessment is lagged to Monday, at US$101.36 (+6.5%).",
             "competing_views": [
               {
-                "who": "Goldman Sachs (Andrew Boak)",
-                "view": "Brought forward the expected start of RBA easing to August 2027, from November.",
+                "who": "Hamad Hussain, Capital Economics",
+                "view": "\"The risks to prices lie firmly to the upside,\" citing tanker attacks and thin year-end liquidity; analysts more broadly forecast oversupply into next year.",
                 "source": {
-                  "label": "Fixed Income News Australia: bond yields slide after RBA hold (citing Reuters, Bloomberg, ABC)",
-                  "url": "https://www.fixedincomenews.com.au/australian-bond-yields-slide-after-rba-hold-as-traders-bring-forward-2027-rate-cuts/",
+                  "label": "Bloomberg (via Transport Topics): Oil prices steady even as Persian Gulf shipments face attacks",
+                  "url": "https://www.ttnews.com/articles/oil-prices-shipments-attacks",
                   "claim_type": "reporting",
-                  "date": "9 Dec 2026",
-                  "perspective": "Australian fixed-income news"
-                }
-              },
-              {
-                "who": "Capital Economics",
-                "view": "Expects the RBA to ease only towards the end of 2027.",
-                "source": {
-                  "label": "Fixed Income News Australia: bond yields slide after RBA hold (citing Reuters, Bloomberg, ABC)",
-                  "url": "https://www.fixedincomenews.com.au/australian-bond-yields-slide-after-rba-hold-as-traders-bring-forward-2027-rate-cuts/",
-                  "claim_type": "reporting",
-                  "date": "9 Dec 2026",
-                  "perspective": "Australian fixed-income news"
+                  "date": "9 Dec 2026, 9:48am ET",
+                  "perspective": "global business newswire"
                 }
               }
             ],
+            "what_to_watch": "The IEA's December Oil Market Report, expected Friday, and EIA weekly inventory data.",
             "comparison": {
-              "title": "Which 10-year yield?",
-              "why_different": "The dashboard uses the RBA's official F2 series, published with a lag (latest 2 December); the other figure is a market quote after Tuesday's decision.",
-              "resolution": "explained",
-              "rows": [
-                {
-                  "source": "RBA F2 (close snapshot)",
-                  "url": "https://www.rba.gov.au/statistics/tables/#interest-rates",
-                  "figure": "4.92% (+6 bp)",
-                  "measure": "10-year yield, official",
-                  "timestamp": "2 Dec 2026",
-                  "method": "Official daily series, scheduled lag",
-                  "status": "primary measured"
-                },
-                {
-                  "source": "Trading Economics via Fixed Income News",
-                  "url": "https://www.fixedincomenews.com.au/australian-bond-yields-slide-after-rba-hold-as-traders-bring-forward-2027-rate-cuts/",
-                  "figure": "About 4.78%",
-                  "measure": "10-year yield, market quote",
-                  "timestamp": "8 Dec 2026, after the RBA decision",
-                  "method": "Market data, reported",
-                  "status": "independently reported"
-                }
-              ]
-            },
-            "sources": [
-              {
-                "label": "Close snapshot (fetch_markets.py, Yahoo data, 4:32pm run)",
-                "url": "https://finance.yahoo.com/quote/%5EAXJO/",
-                "claim_type": "measurement",
-                "date": "9 Dec 2026",
-                "perspective": "dashboard feed"
-              },
-              {
-                "label": "AAP: Aussie shares dip as miners, banks and Woolies sell off",
-                "url": "https://aapnews.aap.com.au/news/gold-miners-woolworths-weigh-on-local-share-market",
-                "claim_type": "reporting",
-                "date": "9 Dec 2026",
-                "perspective": "Australian newswire"
-              },
-              {
-                "label": "Fixed Income News Australia: bond yields slide after RBA hold (citing Reuters, Bloomberg, ABC)",
-                "url": "https://www.fixedincomenews.com.au/australian-bond-yields-slide-after-rba-hold-as-traders-bring-forward-2027-rate-cuts/",
-                "claim_type": "reporting",
-                "date": "9 Dec 2026",
-                "perspective": "Australian fixed-income news"
-              },
-              {
-                "label": "RBNZ: OCR increased by 25 basis points to 3%",
-                "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent",
-                "claim_type": "official_statement",
-                "date": "9 Dec 2026",
-                "perspective": "central bank (primary)"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "commodities",
-        "cards": [
-          {
-            "id": "commodities-close-1209",
-            "headline": "Gold and gold miners ease; copper rises; Brent figures differ",
-            "takeaway": "Feeds disagree on today's Brent move; tanker attacks in the Gulf of Oman continue.",
-            "tags": [
-              "oil",
-              "gold",
-              "copper",
-              "Iran"
-            ],
-            "what_happened": "On our snapshot (live/delayed, about 4:20pm AEDT), COMEX gold futures were down 0.3% at US$3,787.3, copper futures up 1.7% at US$5.596/lb and iron ore last settled at US$90.91 (−0.2%). Brent futures showed US$88.56 (−2.4%) at 4:07pm, while Zee Business reported US$90.80 (+0.06%) earlier in the Asian session ([Zee Business](https://www.zeebiz.com/markets/commodities/news-crude-oil-price-brent-crude-holds-above-90-wti-above-82-as-us-tightens-sanctions-on-iran-whats-next-406696); [Market Index](https://www.marketindex.com.au/news/asx-200-live-today-wednesday-9th-december)).",
-            "why_it_matters": "Iran has attacked six vessels in the Gulf of Oman over two weeks, including near ship-to-ship transfer hubs at Fujairah, and the US Treasury said sanctions on Iran's oil trade will intensify. Brent is down from more than US$125 at its peak ([Market Index](https://www.marketindex.com.au/news/asx-200-live-today-wednesday-9th-december); [Zee Business](https://www.zeebiz.com/markets/commodities/news-crude-oil-price-brent-crude-holds-above-90-wti-above-82-as-us-tightens-sanctions-on-iran-whats-next-406696)).",
-            "comparison": {
-              "title": "Where was Brent?",
-              "why_different": "The two figures differ by about 2.5% at broadly similar times; we could not confirm which reflects the same contract and time.",
+              "title": "Which Brent price?",
+              "why_different": "The rows cover different instruments and times: the EIA figure is a lagged physical spot assessment, the others are futures read at different points in the US session. The gap between our Yahoo BZ=F reading and the outlets' later futures prices is not explained by the sources.",
               "resolution": "unresolved",
               "rows": [
                 {
-                  "source": "Close snapshot (Yahoo BZ=F)",
-                  "url": "https://finance.yahoo.com/quote/BZ%3DF/",
-                  "figure": "US$88.56 (−2.4%)",
-                  "measure": "Brent front-month futures, last",
-                  "timestamp": "4:07pm AEDT",
-                  "method": "Delayed unofficial feed",
+                  "source": "FRED (EIA) spot",
+                  "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+                  "figure": "US$101.36/bbl",
+                  "measure": "Brent Europe spot assessment",
+                  "timestamp": "8 Dec 2026",
+                  "method": "Official daily spot series, published with a lag",
                   "status": "primary measured"
                 },
                 {
-                  "source": "Zee Business",
-                  "url": "https://www.zeebiz.com/markets/commodities/news-crude-oil-price-brent-crude-holds-above-90-wti-above-82-as-us-tightens-sanctions-on-iran-whats-next-406696",
-                  "figure": "US$90.80 (+0.06%)",
-                  "measure": "Brent crude futures",
-                  "timestamp": "9 Dec, Asian session",
-                  "method": "Reported",
+                  "source": "Yahoo Finance BZ=F",
+                  "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+                  "figure": "US$87.55/bbl (−3.5%)",
+                  "measure": "Front-month Brent last-day financial futures",
+                  "timestamp": "read 10 Dec 2026, 7:18am AEDT",
+                  "method": "Delayed exchange futures quote",
+                  "status": "primary measured"
+                },
+                {
+                  "source": "Bloomberg via Transport Topics",
+                  "url": "https://www.ttnews.com/articles/oil-prices-shipments-attacks",
+                  "figure": "US$91.08/bbl (+0.4%)",
+                  "measure": "Brent February futures",
+                  "timestamp": "9 Dec 2026, New York morning",
+                  "method": "Intraday futures price",
+                  "status": "independently reported"
+                },
+                {
+                  "source": "AP via SMH",
+                  "url": "https://www.smh.com.au/business/markets/asx-eyes-gains-wall-street-drifts-ahead-of-fed-decision-20261210-p61l96.html",
+                  "figure": "US$89.86/bbl (−1%)",
+                  "measure": "Brent crude (contract not stated)",
+                  "timestamp": "9 Dec 2026, US afternoon",
+                  "method": "Intraday price",
+                  "status": "independently reported"
+                },
+                {
+                  "source": "ABC News",
+                  "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
+                  "figure": "US$89.59/bbl (−1.3%)",
+                  "measure": "Brent crude (contract not stated)",
+                  "timestamp": "about 7:00am AEDT 10 Dec",
+                  "method": "Market update table",
                   "status": "independently reported"
                 }
               ]
             },
             "sources": [
               {
-                "label": "Close snapshot (fetch_markets.py, Yahoo data, 4:32pm run)",
-                "url": "https://finance.yahoo.com/quote/%5EAXJO/",
+                "label": "Bloomberg (via Transport Topics): Oil prices steady even as Persian Gulf shipments face attacks",
+                "url": "https://www.ttnews.com/articles/oil-prices-shipments-attacks",
+                "claim_type": "reporting",
+                "date": "9 Dec 2026, 9:48am ET",
+                "perspective": "global business newswire"
+              },
+              {
+                "label": "Reuters: Oil prices little changed amid US crude stocks rise, shipping risks",
+                "url": "https://www.reuters.com/business/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/",
+                "claim_type": "reporting",
+                "date": "9 Dec 2026",
+                "perspective": "global newswire"
+              },
+              {
+                "label": "SMH (AP): ASX eyes gains, Wall Street drifts ahead of Fed decision",
+                "url": "https://www.smh.com.au/business/markets/asx-eyes-gains-wall-street-drifts-ahead-of-fed-decision-20261210-p61l96.html",
+                "claim_type": "reporting",
+                "date": "10 Dec 2026 (updated after 6:00am AEDT)",
+                "perspective": "US newswire via Australian daily"
+              },
+              {
+                "label": "ABC News: Markets live, 10 December",
+                "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
+                "claim_type": "reporting",
+                "date": "10 Dec 2026, 7:19am AEDT",
+                "perspective": "Australian public broadcaster"
+              },
+              {
+                "label": "FRED: Brent Europe spot price (EIA), dashboard",
+                "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
                 "claim_type": "measurement",
-                "date": "9 Dec 2026",
-                "perspective": "dashboard feed"
+                "date": "8 Dec 2026 assessment",
+                "perspective": "US government data (primary)"
               },
               {
-                "label": "Zee Business: Brent holds above $90 as US tightens sanctions on Iran",
-                "url": "https://www.zeebiz.com/markets/commodities/news-crude-oil-price-brent-crude-holds-above-90-wti-above-82-as-us-tightens-sanctions-on-iran-whats-next-406696",
-                "claim_type": "reporting",
-                "date": "9 Dec 2026",
-                "perspective": "Indian business news"
-              },
-              {
-                "label": "Market Index: ASX 200 live, 9 December (to 2:12pm)",
-                "url": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-9th-december",
-                "claim_type": "reporting",
-                "date": "9 Dec 2026",
-                "perspective": "Australian market news"
+                "label": "Yahoo Finance: Brent futures (BZ=F), dashboard",
+                "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+                "claim_type": "measurement",
+                "date": "read 10 Dec 2026, 7:18am AEDT",
+                "perspective": "price feed (delayed, unofficial)"
               }
             ]
           }
         ]
       },
       {
-        "id": "tonight",
+        "id": "australia-asx",
         "cards": [
           {
-            "id": "tonight-1209",
-            "headline": "Fed and Bank of Canada decide overnight; Nvidia filing deadline",
-            "takeaway": "Both central banks are expected to raise rates by 25 bp; US futures were lower in Asian trade.",
+            "id": "asx-open-1012",
+            "headline": "ASX set for a near-flat start after Wednesday's 0.6% fall",
+            "takeaway": "Outlets reported ASX 200 futures close to unchanged after the Fed; the reported changes differ in sign.",
             "tags": [
-              "US",
-              "Fed",
-              "Canada",
-              "Nvidia"
+              "ASX"
             ],
-            "what_happened": "S&P 500 futures were down 0.57% and Nasdaq 100 futures 1.07% at 2:30pm AEDT, after the S&P 500 rose 0.48% and the Nasdaq 0.84% on Tuesday. Nvidia must file its delayed quarterly report for the period to 25 October by Wednesday US time, after identifying material weaknesses in reporting controls ([Yahoo Finance](https://finance.yahoo.com/economy/policy/articles/dow-p-500-nasdaq-futures-035253819.html); [Investing.com](https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119)).",
-            "why_it_matters": "CME FedWatch priced a 95% chance of a 25 bp Fed hike to 4.00–4.25% and 5% for 50 bp; markets are also watching projections for 2027. The Bank of Canada is expected to raise its rate to 2.75% from 2.50% ([Yahoo Finance](https://finance.yahoo.com/economy/policy/articles/dow-p-500-nasdaq-futures-035253819.html); [Investing.com](https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-slip-tech-losses-032545401.html); [FXNX calendar](https://fxnx.com/en/blog/economic-calendar-wednesday-9-december-2026-nzd-official)).",
-            "what_to_watch": "Tonight (Sydney time): Bank of Canada decision 1:45am Thursday; Fed decision and projections 6:00am, press conference 6:30am; Nvidia 10-Q due during Wednesday US time; US CPI 12:30am Friday ([FXNX calendar](https://fxnx.com/en/blog/economic-calendar-wednesday-9-december-2026-nzd-official); [Federal Reserve](https://www.federalreserve.gov/newsevents/2026-december.htm)).",
+            "new_since_last_issue": "New: Wednesday's close and the post-Fed futures readings.",
+            "what_happened": "The S&P/ASX 200 closed Wednesday at 9,084.4 (−0.6%) on our dashboard ([Yahoo Finance](https://finance.yahoo.com/quote/%5EAXJO/)). After the Fed decision, ASX 200 futures were up 8 points (0.1%) at 9,108 near 7:15am AEDT ([AFR](https://www.afr.com/markets/equity-markets/asx-futures-modestly-higher-as-fed-rate-decision-awaited-20261210-p61l92)); AP put the futures gain at 1 point ([SMH (AP)](https://www.smh.com.au/business/markets/asx-eyes-gains-wall-street-drifts-ahead-of-fed-decision-20261210-p61l96.html)). ABC's 7:19am market update also put futures at 9,108 but showed the move as −0.1% ([ABC News](https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258)).",
+            "why_it_matters": "Futures point to the likely direction at the 10:00am open. ASX 200 futures are not on our dashboard (no permitted free feed).",
+            "market_reaction": "The Australian dollar was at US$0.6593 at the RBA's 4pm Wednesday fix (+0.49%) on our dashboard.",
+            "what_to_watch": "How banks and technology stocks open after the Fed and NAB's outage.",
+            "comparison": {
+              "title": "Where were ASX 200 futures?",
+              "why_different": "AFR and ABC both put futures at 9,108 around 7:15–7:19am but report opposite changes (+0.1% and −0.1%), which suggests different reference prices; AP's +1 point carries no time. The sources do not say which reference each used, so we have not averaged or chosen between them.",
+              "resolution": "unresolved",
+              "rows": [
+                {
+                  "source": "AFR",
+                  "url": "https://www.afr.com/markets/equity-markets/asx-futures-modestly-higher-as-fed-rate-decision-awaited-20261210-p61l92",
+                  "figure": "9,108 (+8 pts, +0.1%)",
+                  "measure": "ASX 200 futures",
+                  "timestamp": "near 7:15am AEDT",
+                  "method": "Live blog reading",
+                  "status": "independently reported"
+                },
+                {
+                  "source": "AP via SMH",
+                  "url": "https://www.smh.com.au/business/markets/asx-eyes-gains-wall-street-drifts-ahead-of-fed-decision-20261210-p61l96.html",
+                  "figure": "+1 pt",
+                  "measure": "ASX 200 futures",
+                  "timestamp": "after the Fed decision (time not stated)",
+                  "method": "Wire report",
+                  "status": "independently reported"
+                },
+                {
+                  "source": "ABC News",
+                  "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
+                  "figure": "9,108 (−0.1%)",
+                  "measure": "ASX 200 futures",
+                  "timestamp": "7:19am AEDT",
+                  "method": "Market update table",
+                  "status": "independently reported"
+                }
+              ]
+            },
             "sources": [
               {
-                "label": "Stocktwits (via Yahoo Finance): Dow, S&P 500, Nasdaq futures slip ahead of Fed decision",
-                "url": "https://finance.yahoo.com/economy/policy/articles/dow-p-500-nasdaq-futures-035253819.html",
-                "claim_type": "reporting",
-                "date": "8 Dec 2026 (US)",
-                "perspective": "US markets news"
+                "label": "Yahoo Finance: S&P/ASX 200 (^AXJO), dashboard",
+                "url": "https://finance.yahoo.com/quote/%5EAXJO/",
+                "claim_type": "measurement",
+                "date": "9 Dec 2026 close",
+                "perspective": "price feed (delayed, unofficial)"
               },
               {
-                "label": "Investing.com: US stock futures dip with Fed rate hike, Nvidia filing in focus",
-                "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119",
+                "label": "AFR: ASX to slip after Fed lifts interest rate, signals two more increases (live)",
+                "url": "https://www.afr.com/markets/equity-markets/asx-futures-modestly-higher-as-fed-rate-decision-awaited-20261210-p61l92",
                 "claim_type": "reporting",
-                "date": "8 Dec 2026 (US)",
-                "perspective": "markets news site"
+                "date": "10 Dec 2026, 7:23am AEDT",
+                "perspective": "Australian business daily"
               },
               {
-                "label": "Investing.com (via Yahoo Finance): Asia stocks slip on tech losses ahead of Fed; RBNZ raises rates",
-                "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-slip-tech-losses-032545401.html",
+                "label": "SMH (AP): ASX eyes gains, Wall Street drifts ahead of Fed decision",
+                "url": "https://www.smh.com.au/business/markets/asx-eyes-gains-wall-street-drifts-ahead-of-fed-decision-20261210-p61l96.html",
+                "claim_type": "reporting",
+                "date": "10 Dec 2026 (updated after 6:00am AEDT)",
+                "perspective": "US newswire via Australian daily"
+              },
+              {
+                "label": "ABC News: Markets live, 10 December",
+                "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
+                "claim_type": "reporting",
+                "date": "10 Dec 2026, 7:19am AEDT",
+                "perspective": "Australian public broadcaster"
+              }
+            ]
+          },
+          {
+            "id": "cyber-nab-woolworths-1012",
+            "headline": "NAB online banking hit by denial-of-service attack; Woolworths still offline",
+            "takeaway": "A bank outage was added to the run of cyber incidents; Woolworths has not given a restoration date.",
+            "tags": [
+              "Cyber",
+              "Banks",
+              "Retail"
+            ],
+            "new_since_last_issue": "New: NAB's outage, the government's emergency meeting with supermarkets and Woolworths' comments on a criminal investigation. Woolworths' shutdown itself was covered yesterday.",
+            "what_happened": "National Australia Bank said a distributed denial-of-service attack took internet banking down for hours on Wednesday and that it was restoring services ([Straits Times (AFP)](https://www.straitstimes.com/asia/australianz/australian-bank-confirms-cyberattack-as-supermarkets-also-fight-hack)); it said there was \"no evidence that customer accounts or data were compromised\" ([SBS News](https://www.sbs.com.au/news/article/nab-customers-experiencing-outage/35hhtyot2)). Woolworths' website and app, offline since Tuesday, remained unavailable on Thursday morning with no restoration date given ([ABC News](https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258)) ([SBS News](https://www.sbs.com.au/news/article/nab-customers-experiencing-outage/35hhtyot2)). Chief executive Amanda Bardwell said the matter is \"subject to a criminal investigation\" and that distribution centres were using manual processes ([ABC News](https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258)) ([Straits Times (AFP)](https://www.straitstimes.com/asia/australianz/australian-bank-confirms-cyberattack-as-supermarkets-also-fight-hack)). Home Affairs Minister Tony Burke held an emergency meeting with supermarkets and said the attacks were part of a global rise in AI-enabled hacking ([Al Jazeera](https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount)). Australia Post said data on 5 million customers was affected in a separate incident ([BBC News](https://www.bbc.co.uk/news/articles/c8lydp7pgr76o)).",
+            "why_it_matters": "Woolworths is the largest grocer, with nearly 40% of grocery sales ([Al Jazeera](https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount)); prolonged outages could affect online sales and costs. The outage adds a major bank to the list of large Australian companies reporting cyber incidents this month.",
+            "what_to_watch": "A Woolworths update on restoring online services; any ASX statement from NAB. Woolworths' last ASX announcement was on 8 December ([ASX](https://asx.api.markitdigital.com/asx-research/1.0/companies/WOW/announcements)).",
+            "sources": [
+              {
+                "label": "Straits Times (AFP): National Australia Bank confirms cyberattack",
+                "url": "https://www.straitstimes.com/asia/australianz/australian-bank-confirms-cyberattack-as-supermarkets-also-fight-hack",
                 "claim_type": "reporting",
                 "date": "9 Dec 2026",
-                "perspective": "markets news site"
+                "perspective": "Asian daily citing AFP"
               },
               {
-                "label": "FXNX: Economic calendar, Wednesday 9 December 2026 (UTC times)",
-                "url": "https://fxnx.com/en/blog/economic-calendar-wednesday-9-december-2026-nzd-official",
+                "label": "SBS News: NAB internet and web services restored after cyber attack, bank says",
+                "url": "https://www.sbs.com.au/news/article/nab-customers-experiencing-outage/35hhtyot2",
+                "claim_type": "reporting",
+                "date": "9 Dec 2026",
+                "perspective": "Australian public broadcaster"
+              },
+              {
+                "label": "ABC News: Markets live, 10 December",
+                "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
+                "claim_type": "reporting",
+                "date": "10 Dec 2026, 7:19am AEDT",
+                "perspective": "Australian public broadcaster"
+              },
+              {
+                "label": "Al Jazeera (AFP/Reuters): Cyberattacks hit Australia's top grocer as AI-enabled hacks mount",
+                "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount",
+                "claim_type": "reporting",
+                "date": "9 Dec 2026",
+                "perspective": "international broadcaster"
+              },
+              {
+                "label": "BBC News: Cyber-attack shuts online operations of Australia's largest supermarket",
+                "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o",
+                "claim_type": "reporting",
+                "date": "9 Dec 2026",
+                "perspective": "UK public broadcaster"
+              },
+              {
+                "label": "ASX announcements: Woolworths (WOW)",
+                "url": "https://asx.api.markitdigital.com/asx-research/1.0/companies/WOW/announcements",
+                "claim_type": "official_statement",
+                "date": "read 10 Dec 2026, 7:45am AEDT",
+                "perspective": "company filings (primary)"
+              }
+            ]
+          },
+          {
+            "id": "myefo-preview-1012",
+            "headline": "MYEFO due Friday; Treasurer flags more than 100 savings measures",
+            "takeaway": "The mid-year budget update is expected to be a modest net saving, with unemployment forecast to rise.",
+            "tags": [
+              "Fiscal",
+              "Australia"
+            ],
+            "what_happened": "Treasurer Jim Chalmers will release the Mid-Year Economic and Fiscal Outlook on Friday 11 December, saying it would include well over 100 savings measures and describing it as a \"modest net save\" ([The New Daily](https://www.thenewdaily.com.au/themoneyedition/policy-impacts/2026/12/09/a-relief-for-the-rba-what-to-expect-in-the-mid-year-budget-update)). He has said he expects growth to stay well under 2% over the next two years, with unemployment peaking above 5% ([The New Daily](https://www.thenewdaily.com.au/themoneyedition/policy-impacts/2026/12/09/a-relief-for-the-rba-what-to-expect-in-the-mid-year-budget-update)) ([Guardian Australia](https://www.theguardian.com/business/2026/dec/07/jim-chalmers-mid-year-budget-australia-unemployment-rate-myefo-economy)).",
+            "why_it_matters": "The update shows whether fiscal policy adds to or eases demand while the RBA holds the cash rate at 4.85%, and it updates the deficit outlook that bond investors watch.",
+            "competing_views": [
+              {
+                "who": "Commonwealth Bank (Luke Yeaman)",
+                "view": "Expects about $18.5 billion in savings against about $11 billion in new spending over four years, and the underlying cash deficit to narrow to about $25 billion in 2026-27 from $31.5 billion; \"we do not expect the MYEFO to shift the RBA's view one way or another.\"",
+                "source": {
+                  "label": "The New Daily: What to expect in the mid-year budget update",
+                  "url": "https://www.thenewdaily.com.au/themoneyedition/policy-impacts/2026/12/09/a-relief-for-the-rba-what-to-expect-in-the-mid-year-budget-update",
+                  "claim_type": "reporting",
+                  "date": "9 Dec 2026",
+                  "perspective": "Australian news site"
+                }
+              }
+            ],
+            "what_to_watch": "Friday's deficit and unemployment forecasts.",
+            "sources": [
+              {
+                "label": "The New Daily: What to expect in the mid-year budget update",
+                "url": "https://www.thenewdaily.com.au/themoneyedition/policy-impacts/2026/12/09/a-relief-for-the-rba-what-to-expect-in-the-mid-year-budget-update",
+                "claim_type": "reporting",
+                "date": "9 Dec 2026",
+                "perspective": "Australian news site"
+              },
+              {
+                "label": "CommBank: 'Do no harm', MYEFO to avoid adding to the RBA's challenge",
+                "url": "https://www.commbank.com.au/articles/newsroom/2026/12/myefo-2026-preview-do-no-harm.html",
+                "claim_type": "forecast",
+                "date": "7 Dec 2026",
+                "perspective": "bank economists"
+              },
+              {
+                "label": "Guardian Australia: Unemployment rate to creep only slightly higher, Myefo predicts",
+                "url": "https://www.theguardian.com/business/2026/dec/07/jim-chalmers-mid-year-budget-australia-unemployment-rate-myefo-economy",
                 "claim_type": "reporting",
                 "date": "7 Dec 2026",
-                "perspective": "data calendar"
+                "perspective": "Australian edition of UK daily"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rates-expectations",
+        "cards": [
+          {
+            "id": "fed-hike-1012",
+            "headline": "Fed lifts rates to 4–4.25%; officials project at least two more hikes in 2027",
+            "takeaway": "The unanimous decision matched expectations; the projections were the bigger change.",
+            "tags": [
+              "Fed",
+              "US",
+              "Rates"
+            ],
+            "key_figure": "Fed funds target 4.00–4.25% (9 Dec 2026)",
+            "new_since_last_issue": "New: the decision, projections and press conference (yesterday covered expectations).",
+            "what_happened": "The FOMC voted 12-0 to raise the target range by a quarter point to 4–4.25%, saying \"inflation remains elevated\" and that the move \"will help support a timely return of inflation to the Committee's 2 percent goal\" ([Federal Reserve](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)). Nine of 18 officials projected two more quarter-point hikes in 2027 and eight projected three; one projected cuts. Chair Kevin Warsh said he did not submit a projection ([Fox Business](https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026)) ([NYT](https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates)). Warsh said \"further action was needed\" and that policy is conducted independently ([Fox Business](https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026)). Officials raised their 2026 growth estimate to 2.9% from 2.3% ([Reuters](https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/)). Warsh said he did not receive an email to Fed governors sent on the President's behalf before the meeting ([NBC News](https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-rcna613372)).",
+            "why_it_matters": "Higher US rates can weigh on the Australian dollar against the US dollar and affect global bond yields that feed into Australian borrowing costs.",
+            "market_reaction": "CME futures showed the chance of a further quarter-point hike in January rising to 75.9% from 67% before the announcement ([Reuters](https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/)). Bond yields completed a round trip during the press conference ([NYT](https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates)).",
+            "priced_in": "The hike was expected; futures had left about a 5% chance of a half-point move ([Investing.com](https://www.investing.com/analysis/asia-first-look-the-fed-hike-is-old-news-the-flight-path-isnt-200693175)).",
+            "competing_views": [
+              {
+                "who": "President Donald Trump",
+                "view": "Before the meeting: \"There is no Inflation and, even if there is, we shouldn't stifle our Growth.\"",
+                "source": {
+                  "label": "Bloomberg (via Yahoo Finance): Trump scolds US Federal Reserve on eve of expected rate hike",
+                  "url": "https://finance.yahoo.com/economy/policy/articles/trump-scolds-us-federal-eve-010950979.html",
+                  "claim_type": "reporting",
+                  "date": "8 Dec 2026, 7:09pm CST",
+                  "perspective": "global business newswire"
+                }
               },
               {
-                "label": "Federal Reserve Board: December 2026 calendar",
-                "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+                "who": "Kay Haigh, Goldman Sachs Asset Management",
+                "view": "\"The dot-plot showing two hikes next year signals the Fed will not tolerate elevated inflation, even with lingering concerns over tighter financial conditions.\"",
+                "source": {
+                  "label": "Reuters: Fed raises rates by quarter percentage point, sees multiple hikes next year",
+                  "url": "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/",
+                  "claim_type": "reporting",
+                  "date": "9 Dec 2026",
+                  "perspective": "global newswire"
+                }
+              },
+              {
+                "who": "New York Times market reporting",
+                "view": "Investors are split on whether the next hike comes in January or February.",
+                "source": {
+                  "label": "New York Times: Live updates, Fed raises rates again and plans for more",
+                  "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates",
+                  "claim_type": "reporting",
+                  "date": "9 Dec 2026",
+                  "perspective": "US daily"
+                }
+              }
+            ],
+            "what_to_watch": "US November CPI at 12:30am Friday Sydney time.",
+            "sources": [
+              {
+                "label": "Federal Reserve: FOMC statement, 9 December 2026",
+                "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
                 "claim_type": "official_statement",
-                "date": "4 Dec 2026",
+                "date": "9 Dec 2026, 2:00pm ET",
                 "perspective": "central bank (primary)"
               },
               {
-                "label": "Finviz economic calendar, week from 10 December (US Eastern times)",
-                "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-10",
+                "label": "Fox Business: December FOMC: Fed hikes interest rates amid stubborn inflation",
+                "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026",
+                "claim_type": "reporting",
+                "date": "9 Dec 2026, 3:04pm ET",
+                "perspective": "US business network"
+              },
+              {
+                "label": "New York Times: Live updates, Fed raises rates again and plans for more",
+                "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates",
                 "claim_type": "reporting",
                 "date": "9 Dec 2026",
-                "perspective": "data calendar"
+                "perspective": "US daily"
+              },
+              {
+                "label": "Reuters: Fed raises rates by quarter percentage point, sees multiple hikes next year",
+                "url": "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/",
+                "claim_type": "reporting",
+                "date": "9 Dec 2026",
+                "perspective": "global newswire"
+              },
+              {
+                "label": "CBS News: Federal Reserve raises interest rates by a quarter point",
+                "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+                "claim_type": "reporting",
+                "date": "9 Dec 2026, 2:59pm ET",
+                "perspective": "US network"
+              },
+              {
+                "label": "NBC News: Federal Reserve votes unanimously to raise interest rates",
+                "url": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-rcna613372",
+                "claim_type": "reporting",
+                "date": "9 Dec 2026",
+                "perspective": "US network"
+              },
+              {
+                "label": "Bloomberg (via Yahoo Finance): Trump scolds US Federal Reserve on eve of expected rate hike",
+                "url": "https://finance.yahoo.com/economy/policy/articles/trump-scolds-us-federal-eve-010950979.html",
+                "claim_type": "reporting",
+                "date": "8 Dec 2026, 7:09pm CST",
+                "perspective": "global business newswire"
+              },
+              {
+                "label": "Investing.com: Asia First Look, the Fed hike is old news, the flight path isn't",
+                "url": "https://www.investing.com/analysis/asia-first-look-the-fed-hike-is-old-news-the-flight-path-isnt-200693175",
+                "claim_type": "opinion",
+                "date": "9 Dec 2026",
+                "perspective": "market analysis"
+              }
+            ]
+          },
+          {
+            "id": "boc-hike-1012",
+            "headline": "Bank of Canada raises its policy rate to 2.75%",
+            "takeaway": "A second straight increase that the bank said takes policy to the middle of its neutral zone.",
+            "tags": [
+              "Canada",
+              "Rates"
+            ],
+            "what_happened": "The Bank of Canada raised its overnight rate target by 25 basis points to 2.75% ([Bank of Canada](https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/)). Governor Tiff Macklem said inflation is too high and the economy stronger, and that the two increases bring the rate \"to the middle of our neutral zone\" ([Bank of Canada](https://www.bankofcanada.ca/2026/12/opening-statement-2026-12-09/)). The move was expected by markets and economists in a Bloomberg survey ([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-09/bank-of-canada-hikes-to-2-75-sees-neutral-stance-appropriate)).",
+            "why_it_matters": "Canada joins the Fed in raising rates this week, which keeps attention on whether the RBA moves again in 2027.",
+            "what_to_watch": "Swiss National Bank decision at 7:30pm Sydney time tonight.",
+            "sources": [
+              {
+                "label": "Bank of Canada: Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+                "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+                "claim_type": "official_statement",
+                "date": "9 Dec 2026",
+                "perspective": "central bank (primary)"
+              },
+              {
+                "label": "Bank of Canada: Press conference opening statement",
+                "url": "https://www.bankofcanada.ca/2026/12/opening-statement-2026-12-09/",
+                "claim_type": "official_statement",
+                "date": "9 Dec 2026",
+                "perspective": "central bank (primary)"
+              },
+              {
+                "label": "Bloomberg: Bank of Canada hikes to 2.75%, says it is positioned to handle risks ahead",
+                "url": "https://www.bloomberg.com/news/articles/2026-12-09/bank-of-canada-hikes-to-2-75-sees-neutral-stance-appropriate",
+                "claim_type": "reporting",
+                "date": "9 Dec 2026",
+                "perspective": "global business newswire"
               }
             ]
           }
         ]
       },
       {
-        "id": "still-open",
+        "id": "global-risk",
         "cards": [
           {
-            "id": "still-open-1209",
-            "headline": "Open for tomorrow: Fed outcome, Woolworths, Megaport, Nvidia",
-            "takeaway": "Several company and macro items remain unresolved going into Thursday.",
+            "id": "us-funding-1012",
+            "headline": "House passes stopgap to 19 March; Senate delays vote on wider bill",
+            "takeaway": "Government funding still lapses at 4:00pm Saturday Sydney time unless the Senate acts.",
             "tags": [
-              "ASX",
-              "watch"
+              "US",
+              "Fiscal"
             ],
-            "what_happened": "- The Fed decision and 2027 projections arrive at 6:00am, before the ASX open ([FXNX calendar](https://fxnx.com/en/blog/economic-calendar-wednesday-9-december-2026-nzd-official)).\n\n- Woolworths has not said when online shopping will resume ([Guardian](https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month)).\n\n- Megaport is still analysing about 3,000 remaining customer servers and said forensic work is ongoing ([ASX: Megaport](https://announcements.asx.com.au/asxpdf/20261209/pdf/077n3ls9tdxg8n.pdf)).\n\n- Nvidia's 10-Q filing; a further delay could draw a Nasdaq notice ([Investing.com](https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119)).\n\n- Ingenia: correction to Tuesday's Close tab, which listed a 5pm Wednesday deadline for AVID's binding offer. AVID told Ingenia on Tuesday morning it could not proceed at A$5.60, so that deadline no longer applies; the Peet scheme's second court date is 15 December ([Bellwire](https://bellwire.news/markets/ina-ingenia-communities-group-says-avid-cannot-proceed/)).",
-            "why_it_matters": "Each could move individual stocks, the tech sector or rate-sensitive names at Thursday's open.",
+            "new_since_last_issue": "New: the House vote and the postponed Senate procedural vote (the bill's release was covered yesterday).",
+            "what_happened": "The House voted 344-74 for a bill funding most agencies to 19 March, with full-year funding for military construction, veterans affairs and the legislative branch ([Washington Examiner](https://www.washingtonexaminer.com/news/house/4828345/house-passes-funding-plan-senate-megabill-stalls-friday-shutdown/)) ([LA Times (AP)](https://www.latimes.com/world-nation/story/2026-12-09/house-passes-short-term-government-funding-bill-to-avoid-looming-shutdown)). The Senate postponed a procedural vote on a broader package after several Democrats said they would vote no until they knew its full contents ([Yahoo News](https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html)). Speaker Mike Johnson has described the House bill as a backup; Senate Majority Leader John Thune said he was \"still hopeful the Democrats want to make a deal\" and that the House vote \"probably makes getting a bigger deal over here more challenging\" ([Yahoo News](https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html)).",
+            "why_it_matters": "A shutdown could delay US economic data and add to market uncertainty.",
+            "what_to_watch": "Senate action before the deadline at midnight Friday US Eastern (4:00pm Saturday Sydney time).",
             "sources": [
               {
-                "label": "FXNX: Economic calendar, Wednesday 9 December 2026 (UTC times)",
-                "url": "https://fxnx.com/en/blog/economic-calendar-wednesday-9-december-2026-nzd-official",
+                "label": "Washington Examiner: House passes bipartisan funding plan as Senate megabill stalls",
+                "url": "https://www.washingtonexaminer.com/news/house/4828345/house-passes-funding-plan-senate-megabill-stalls-friday-shutdown/",
                 "claim_type": "reporting",
-                "date": "7 Dec 2026",
-                "perspective": "data calendar"
+                "date": "9 Dec 2026, 1:52pm ET",
+                "perspective": "US conservative-leaning outlet"
               },
               {
-                "label": "The Guardian: Woolworths remains offline amid second cyber-attack",
-                "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
+                "label": "Los Angeles Times (AP): The House passes a short-term government funding bill",
+                "url": "https://www.latimes.com/world-nation/story/2026-12-09/house-passes-short-term-government-funding-bill-to-avoid-looming-shutdown",
                 "claim_type": "reporting",
                 "date": "9 Dec 2026",
-                "perspective": "UK/Australian daily"
+                "perspective": "US daily citing AP"
               },
               {
-                "label": "ASX: Megaport, Cyber Security Incident (9 Dec)",
-                "url": "https://announcements.asx.com.au/asxpdf/20261209/pdf/077n3ls9tdxg8n.pdf",
-                "claim_type": "official_statement",
+                "label": "Yahoo News: Government shutdown live updates",
+                "url": "https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html",
+                "claim_type": "reporting",
+                "date": "9 Dec 2026, 2:41pm ET",
+                "perspective": "US news site"
+              }
+            ]
+          },
+          {
+            "id": "us-cpi-preview-1012",
+            "headline": "US November CPI due at 12:30am Friday; median forecast 3.7%",
+            "takeaway": "The first inflation print after the Fed hike.",
+            "tags": [
+              "US",
+              "Inflation"
+            ],
+            "what_happened": "The median of 11 estimates collected by FactSet is 3.7% year on year for headline CPI and 2.9% for core; estimates range from 3.4% to 3.8%. The latest reading FactSet cites is 3.7% for September ([FactSet](https://insight.factset.com/consumer-price-index-cpi-for-november-2026-is-projected-to-rise-3.7-year-over-year)). The ITC Research calendar lists a consensus of −0.1% month on month for headline and 0.2% for core ([ITC Research](https://itc-m.objects.xtenit.com/itc/ITC-Asia-Daily-Calendar.pdf)).",
+            "why_it_matters": "The result will test the Fed's projected path, which feeds into US yields and the Australian dollar.",
+            "what_to_watch": "BLS release at 8:30am US Eastern Thursday (12:30am Friday Sydney time), with weekly jobless claims.",
+            "sources": [
+              {
+                "label": "FactSet Insight: November 2026 CPI projected to rise 3.7% year-over-year",
+                "url": "https://insight.factset.com/consumer-price-index-cpi-for-november-2026-is-projected-to-rise-3.7-year-over-year",
+                "claim_type": "forecast",
                 "date": "9 Dec 2026",
-                "perspective": "company filing (primary)"
+                "perspective": "data provider (survey of 11 estimates)"
               },
               {
-                "label": "Investing.com: US stock futures dip with Fed rate hike, Nvidia filing in focus",
-                "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119",
-                "claim_type": "reporting",
-                "date": "8 Dec 2026 (US)",
-                "perspective": "markets news site"
-              },
-              {
-                "label": "Bellwire: Ingenia says AVID cannot proceed at A$5.60; process deed terminated (8 Dec)",
-                "url": "https://bellwire.news/markets/ina-ingenia-communities-group-says-avid-cannot-proceed/",
-                "claim_type": "reporting",
-                "date": "8 Dec 2026",
-                "perspective": "Australian market news"
+                "label": "ITC Research: Asia Daily Macro & Supply Calendar, Thursday 10 December",
+                "url": "https://itc-m.objects.xtenit.com/itc/ITC-Asia-Daily-Calendar.pdf",
+                "claim_type": "forecast",
+                "date": "9 Dec 2026",
+                "perspective": "research calendar (ITC Research, Trading Economics)"
               }
             ]
           }
@@ -2571,127 +1097,154 @@
     ],
     "rates": {
       "rba": {
-        "status": "available",
-        "summary": "Cash rate 4.85%. After Tuesday's hold, swaps priced a 64% chance of a first cut in May and 94% by June (Reuters); no newer dated pricing found for Wednesday.",
-        "as_of": "8 Dec 2026, after the decision (Reuters via Fixed Income News)",
-        "source": {
-          "label": "Fixed Income News Australia: bond yields slide after RBA hold (citing Reuters, Bloomberg, ABC)",
-          "url": "https://www.fixedincomenews.com.au/australian-bond-yields-slide-after-rba-hold-as-traders-bring-forward-2027-rate-cuts/",
-          "claim_type": "reporting",
-          "date": "9 Dec 2026",
-          "perspective": "Australian fixed-income news"
-        },
+        "status": "unavailable",
+        "summary": "Market pricing unavailable. We did not find RBA market pricing from a named bank or outlet dated after the Fed decision.",
         "forecasts": [
           {
-            "who": "Goldman Sachs (Andrew Boak)",
-            "view": "First RBA cut expected in August 2027.",
+            "who": "Commonwealth Bank (Luke Yeaman)",
+            "view": "Does not expect Friday's MYEFO to shift the RBA's view one way or another.",
             "source": {
-              "label": "Fixed Income News Australia: bond yields slide after RBA hold (citing Reuters, Bloomberg, ABC)",
-              "url": "https://www.fixedincomenews.com.au/australian-bond-yields-slide-after-rba-hold-as-traders-bring-forward-2027-rate-cuts/",
+              "label": "The New Daily: What to expect in the mid-year budget update",
+              "url": "https://www.thenewdaily.com.au/themoneyedition/policy-impacts/2026/12/09/a-relief-for-the-rba-what-to-expect-in-the-mid-year-budget-update",
               "claim_type": "reporting",
               "date": "9 Dec 2026",
-              "perspective": "Australian fixed-income news"
-            }
-          },
-          {
-            "who": "Capital Economics",
-            "view": "Easing only towards the end of 2027.",
-            "source": {
-              "label": "Fixed Income News Australia: bond yields slide after RBA hold (citing Reuters, Bloomberg, ABC)",
-              "url": "https://www.fixedincomenews.com.au/australian-bond-yields-slide-after-rba-hold-as-traders-bring-forward-2027-rate-cuts/",
-              "claim_type": "reporting",
-              "date": "9 Dec 2026",
-              "perspective": "Australian fixed-income news"
+              "perspective": "Australian news site"
             }
           }
         ]
       },
       "fed": {
         "status": "available",
-        "summary": "CME FedWatch priced a 95% chance of a 25 bp hike and 5% for 50 bp at the 9 December US meeting.",
-        "as_of": "8 Dec 2026, 10:30pm ET (Stocktwits via Yahoo Finance)",
+        "summary": "CME futures showed a 75.9% chance of a further quarter-point hike in January, up from 67% before the decision.",
+        "as_of": "9 Dec 2026",
         "source": {
-          "label": "Stocktwits (via Yahoo Finance): Dow, S&P 500, Nasdaq futures slip ahead of Fed decision",
-          "url": "https://finance.yahoo.com/economy/policy/articles/dow-p-500-nasdaq-futures-035253819.html",
+          "label": "Reuters: Fed raises rates by quarter percentage point, sees multiple hikes next year",
+          "url": "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/",
           "claim_type": "reporting",
-          "date": "8 Dec 2026 (US)",
-          "perspective": "US markets news"
-        }
+          "date": "9 Dec 2026",
+          "perspective": "global newswire"
+        },
+        "forecasts": [
+          {
+            "who": "FOMC projections",
+            "view": "Nine of 18 officials see two more hikes in 2027 and eight see three; one sees cuts.",
+            "source": {
+              "label": "Fox Business: December FOMC: Fed hikes interest rates amid stubborn inflation",
+              "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026",
+              "claim_type": "reporting",
+              "date": "9 Dec 2026, 3:04pm ET",
+              "perspective": "US business network"
+            }
+          }
+        ]
       }
     },
     "calendar": [
       {
-        "when": "Thu 10 Dec, 1:45am",
-        "event": "Bank of Canada rate decision",
-        "country": "CA",
+        "when": "Thu 10 Dec, 10:50am",
+        "event": "Japan PPI, November",
+        "country": "Japan",
         "importance": "medium",
-        "prior": "2.50%",
-        "consensus": "2.75%",
-        "consensus_source": "FXNX calendar",
+        "prior": "7.1% y/y",
+        "consensus": "7.2% y/y",
+        "consensus_source": "ITC Research / Trading Economics",
         "source": {
-          "label": "FXNX: Economic calendar, Wednesday 9 December 2026 (UTC times)",
-          "url": "https://fxnx.com/en/blog/economic-calendar-wednesday-9-december-2026-nzd-official",
-          "claim_type": "reporting",
-          "date": "7 Dec 2026",
-          "perspective": "data calendar"
+          "label": "ITC Research: Asia Daily Macro & Supply Calendar, Thursday 10 December",
+          "url": "https://itc-m.objects.xtenit.com/itc/ITC-Asia-Daily-Calendar.pdf",
+          "claim_type": "forecast",
+          "date": "9 Dec 2026",
+          "perspective": "research calendar (ITC Research, Trading Economics)"
         }
       },
       {
-        "when": "Thu 10 Dec, 6:00am",
-        "event": "Fed decision and projections; press conference 6:30am",
-        "country": "US",
-        "importance": "high",
-        "prior": "3.75–4.00%",
-        "consensus": "4.00–4.25% (CME FedWatch 95%)",
-        "consensus_source": "CME FedWatch via Yahoo Finance",
-        "source": {
-          "label": "Federal Reserve Board: December 2026 calendar",
-          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-          "claim_type": "official_statement",
-          "date": "4 Dec 2026",
-          "perspective": "central bank (primary)"
-        }
-      },
-      {
-        "when": "Thu 10 Dec (during US Wednesday)",
-        "event": "Nvidia 10-Q filing deadline",
-        "country": "US",
+        "when": "Thu 10 Dec, 7:30pm",
+        "event": "Swiss National Bank policy decision",
+        "country": "Switzerland",
         "importance": "medium",
+        "prior": "0.00%",
+        "consensus": "0.00%",
+        "consensus_source": "ITC Research / Trading Economics",
         "source": {
-          "label": "Investing.com: US stock futures dip with Fed rate hike, Nvidia filing in focus",
-          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119",
-          "claim_type": "reporting",
-          "date": "8 Dec 2026 (US)",
-          "perspective": "markets news site"
+          "label": "ITC Research: Asia Daily Macro & Supply Calendar, Thursday 10 December",
+          "url": "https://itc-m.objects.xtenit.com/itc/ITC-Asia-Daily-Calendar.pdf",
+          "claim_type": "forecast",
+          "date": "9 Dec 2026",
+          "perspective": "research calendar (ITC Research, Trading Economics)"
         }
       },
       {
         "when": "Fri 11 Dec, 12:30am",
-        "event": "US CPI, November",
+        "event": "US CPI, November (8:30am Thu US Eastern)",
         "country": "US",
         "importance": "high",
+        "prior": "3.7% y/y (September, as cited by FactSet)",
+        "consensus": "3.7% y/y; core 2.9%",
+        "consensus_source": "FactSet median of 11 estimates",
         "source": {
-          "label": "Finviz economic calendar, week from 10 December (US Eastern times)",
-          "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-10",
-          "claim_type": "reporting",
+          "label": "FactSet Insight: November 2026 CPI projected to rise 3.7% year-over-year",
+          "url": "https://insight.factset.com/consumer-price-index-cpi-for-november-2026-is-projected-to-rise-3.7-year-over-year",
+          "claim_type": "forecast",
           "date": "9 Dec 2026",
-          "perspective": "data calendar"
+          "perspective": "data provider (survey of 11 estimates)"
         }
       },
       {
-        "when": "Tue 15 Dec",
-        "event": "Ingenia–Peet scheme second court date",
-        "country": "AU",
-        "importance": "low",
+        "when": "Fri 11 Dec, 12:30am",
+        "event": "US weekly jobless claims",
+        "country": "US",
+        "importance": "medium",
+        "prior": "181k",
+        "consensus": "191k",
+        "consensus_source": "ITC Research / Trading Economics",
         "source": {
-          "label": "Bellwire: Ingenia says AVID cannot proceed at A$5.60; process deed terminated (8 Dec)",
-          "url": "https://bellwire.news/markets/ina-ingenia-communities-group-says-avid-cannot-proceed/",
+          "label": "ITC Research: Asia Daily Macro & Supply Calendar, Thursday 10 December",
+          "url": "https://itc-m.objects.xtenit.com/itc/ITC-Asia-Daily-Calendar.pdf",
+          "claim_type": "forecast",
+          "date": "9 Dec 2026",
+          "perspective": "research calendar (ITC Research, Trading Economics)"
+        }
+      },
+      {
+        "when": "Fri 11 Dec (time TBC)",
+        "event": "MYEFO mid-year budget update",
+        "country": "Australia",
+        "importance": "high",
+        "source": {
+          "label": "The New Daily: What to expect in the mid-year budget update",
+          "url": "https://www.thenewdaily.com.au/themoneyedition/policy-impacts/2026/12/09/a-relief-for-the-rba-what-to-expect-in-the-mid-year-budget-update",
           "claim_type": "reporting",
-          "date": "8 Dec 2026",
-          "perspective": "Australian market news"
+          "date": "9 Dec 2026",
+          "perspective": "Australian news site"
+        }
+      },
+      {
+        "when": "Fri 11 Dec (date per IEA listing checked 9 Dec; time TBC)",
+        "event": "IEA monthly Oil Market Report, December",
+        "country": "Global",
+        "importance": "medium",
+        "source": {
+          "label": "IEA: Oil Market Report, December 2026 (event page)",
+          "url": "https://www.iea.org/events/oil-market-report-december-2026",
+          "claim_type": "official_statement",
+          "date": "read 10 Dec 2026",
+          "perspective": "international agency (primary)"
+        }
+      },
+      {
+        "when": "Sat 12 Dec, 4:00pm",
+        "event": "US government funding expires (midnight Fri US Eastern)",
+        "country": "US",
+        "importance": "high",
+        "source": {
+          "label": "Yahoo News: Government shutdown live updates",
+          "url": "https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html",
+          "claim_type": "reporting",
+          "date": "9 Dec 2026, 2:41pm ET",
+          "perspective": "US news site"
         }
       }
     ]
   },
+  "close": null,
   "disclaimer": "Information only, not financial advice. Prices are delayed and unofficial."
 }
