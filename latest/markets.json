@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "type": "markets",
-  "date": "2026-12-13",
-  "generated_at_utc": "2026-12-12T21:28:34Z",
-  "title": "Markets: Sunday 13 December",
-  "edition": "weekend",
+  "date": "2026-12-14",
+  "generated_at_utc": "2026-12-13T21:37:46Z",
+  "title": "Markets: Monday 14 December",
+  "edition": "weekday",
   "morning": {
-    "cutoff_local": "2026-12-13T07:30:00+11:00",
-    "session_note": "Weekend edition · what's new since Saturday and the week ahead · dashboard US closes are now Friday's final figures",
+    "cutoff_local": "2026-12-14T07:30:00+11:00",
+    "session_note": "Weekday ASX edition · before the 10:00 open · US dashboard closes are Friday's final figures; Australian yields and Dated Brent are lagged official series",
     "summary": [
-      "Final Friday figures put the S&P 500 down 3.2% for the week (7,066.2, +0.3% on the day) and the Nasdaq down 2.5%, a smaller weekly fall than Thursday's close implied; the ASX 200 fell 3.1%. Oracle (Tuesday morning AEDT) and Micron (Friday morning AEDT) report next ([AP](https://apnews.com/article/wall-street-stocks-dow-nasdaq-33be69a04075b597a0b49321d8698ea1); [Market Sunrise](https://marketsunrise.com/stock-market-week-ahead/)).",
-      "Brent futures fell 7.5% over the week to US$84.77, the lowest settlement since 7 August. Since Saturday, UKMTO reported a tanker struck by a projectile off Oman and Iran's IRGC said a supertanker hit a mine, a claim no maritime authority has confirmed. Analysts disagree on whether supply or weaker demand is driving the fall ([Benzinga](https://www.benzinga.com/markets/commodities/26/12/64103020/oil-prices-slide-on-ample-supply-gdp-growth-fears-despite-tanker-attacks); [Reuters via Devdiscourse](https://www.devdiscourse.com/article/international/4020313-tanker-struck-by-unknown-projectile-near-strait-of-hormuz-ukmto-says); [Dawn](https://www.dawn.com/news/2050774)).",
-      "Trump signed the stopgap on Saturday, so most US agencies are funded to 19 March. The White House expects no announcements from Tuesday's Trump–Xi dinner in Miami; the trade truce expires on 10 January. Australian jobs data on Thursday, then the BoE, ECB and BoJ ([PBS/AP](https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown); [SCMP](https://www.scmp.com/news/us/diplomacy/article/3377852/no-announcements-expected-trump-xi-miami-meeting-g20-white-house-says); [Newsquawk](https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation))."
+      "The ASX 200 fell 2.4% on Friday to 8,874.8, while Wall Street finished Friday mixed (S&P 500 +0.3%, Nasdaq +1.1%). Over the weekend Iran's Revolutionary Guards said five tankers struck mines in the Strait of Hormuz; this has not been independently verified, and US Central Command had not commented ([Reuters](https://www.reuters.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-strait-hormuz-2026-12-13/); [CNBC](https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html)). US futures reopen at 10am AEDT ([Market Sunrise](https://marketsunrise.com/editions/2026-12-13/)). ASX 200 futures are not on our dashboard; the ABC and the AFR reported them pointing to a 0.3% rise at the open ([ABC](https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624); [AFR](https://www.afr.com/markets/equity-markets/asx-poised-for-gains-on-oil-slump-tempered-by-ai-risks-and-jobs-data-20261213-p61ltk)).",
+      "For Australia: Woolworths said on Sunday that grocery supply gaps persist after the cyber-attack, with south-east Queensland and Adelaide worst affected ([Guardian](https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues); [The West Australian](https://thewest.com.au/business/retail/woolworths-warns-supply-shortages-persist-as-it-restarts-systems-after-cyber-attack-c-23292008)). The dollar was fixed at US$0.6494 on Friday (−1.47%). ASX rate futures priced a 7% chance of an RBA cut in February at Friday's close; RBA Watch's 8:04am Monday update shows 4% ([RBA Watch](https://rbawatch.com/interest-rate-forecast)).",
+      "Next: Oracle's results around 8am AEDT Tuesday, China's November activity data on Tuesday, and the G20 in Florida, where Trump hosts Xi for dinner on Tuesday night US time (Wednesday AEDT). Australia's November jobs report follows at 11:30am Thursday ([Market Sunrise](https://marketsunrise.com/editions/2026-12-13/); [CNN](https://www.cnn.com/2026/12/13/politics/trump-g20-leaders-host-doral); [Newsquawk](https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation))."
     ],
     "prices": {
-      "retrieved_at_utc": "2026-12-12 21:25Z",
-      "cutoff_utc": "2026-12-12T20:30:00Z",
+      "retrieved_at_utc": "2026-12-13 21:34Z",
+      "cutoff_utc": "2026-12-13T20:30:00Z",
       "quotes": [
         {
           "id": "asx200",
@@ -43,14 +43,10 @@
           "comparison_date": "2026-12-10",
           "comparison_value": 9096.5,
           "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-12 21:25Z",
+          "source_vintage": "retrieved 2026-12-13 21:34Z",
           "change_abs": -221.7,
           "change_pct": -2.44,
-          "display_change": "−2.4%",
-          "week_comparison_date": "2026-12-04",
-          "week_comparison_value": 9161.900391,
-          "week_change_pct": -3.13,
-          "display_week_change": "−3.1% wk"
+          "display_change": "−2.4%"
         },
         {
           "id": "sp500",
@@ -78,14 +74,10 @@
           "comparison_date": "2026-12-10",
           "comparison_value": 7046.569824,
           "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-12 21:25Z",
+          "source_vintage": "retrieved 2026-12-13 21:34Z",
           "change_abs": 19.6,
           "change_pct": 0.28,
           "display_change": "+0.3%",
-          "week_comparison_date": "2026-12-04",
-          "week_comparison_value": 7297.069824,
-          "week_change_pct": -3.16,
-          "display_week_change": "−3.2% wk",
           "cross_checks": [
             {
               "provider": "FRED SP500 (S&P Dow Jones Indices)",
@@ -121,14 +113,10 @@
           "comparison_date": "2026-12-10",
           "comparison_value": 0.6591,
           "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-12 21:25Z",
+          "source_vintage": "retrieved 2026-12-13 21:34Z",
           "change_abs": -0.0097,
           "change_pct": -1.47,
-          "display_change": "−1.47%",
-          "week_comparison_date": "2026-12-04",
-          "week_comparison_value": 0.6604,
-          "week_change_pct": -1.67,
-          "display_week_change": "−1.7% wk"
+          "display_change": "−1.47%"
         },
         {
           "id": "au10y",
@@ -157,13 +145,9 @@
           "comparison_date": "2026-12-08",
           "comparison_value": 4.788,
           "freshness_state": "scheduled_lag",
-          "source_vintage": "retrieved 2026-12-12 21:25Z",
+          "source_vintage": "retrieved 2026-12-13 21:34Z",
           "change_bp": -2.6,
-          "display_change": "−3 bp",
-          "week_comparison_date": "2026-12-02",
-          "week_comparison_value": 4.917,
-          "week_change_bp": -15.5,
-          "display_week_change": "−16 bp wk"
+          "display_change": "−3 bp"
         },
         {
           "id": "brent_spot",
@@ -192,14 +176,10 @@
           "comparison_date": "2026-12-07",
           "comparison_value": 95.19,
           "freshness_state": "scheduled_lag",
-          "source_vintage": "retrieved 2026-12-12 21:25Z",
+          "source_vintage": "retrieved 2026-12-13 21:34Z",
           "change_abs": 6.17,
           "change_pct": 6.48,
-          "display_change": "+6.5%",
-          "week_comparison_date": "2026-12-01",
-          "week_comparison_value": 98.28,
-          "week_change_pct": 3.13,
-          "display_week_change": "+3.1% wk"
+          "display_change": "+6.5%"
         },
         {
           "id": "vix",
@@ -227,14 +207,10 @@
           "comparison_date": "2026-12-10",
           "comparison_value": 26.23,
           "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-12 21:25Z",
+          "source_vintage": "retrieved 2026-12-13 21:34Z",
           "change_abs": -2.98,
           "change_pct": -11.36,
-          "display_change": "−2.98 pts",
-          "week_comparison_date": "2026-12-04",
-          "week_comparison_value": 21.67,
-          "week_change_abs": 1.58,
-          "display_week_change": "+1.58 pts wk"
+          "display_change": "−2.98 pts"
         },
         {
           "id": "nasdaq",
@@ -262,14 +238,10 @@
           "comparison_date": "2026-12-10",
           "comparison_value": 23334.339844,
           "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-12 21:25Z",
+          "source_vintage": "retrieved 2026-12-13 21:34Z",
           "change_abs": 253.6,
           "change_pct": 1.09,
           "display_change": "+1.1%",
-          "week_comparison_date": "2026-12-04",
-          "week_comparison_value": 24186.779297,
-          "week_change_pct": -2.48,
-          "display_week_change": "−2.5% wk",
           "cross_checks": [
             {
               "provider": "FRED NASDAQCOM (Nasdaq)",
@@ -304,13 +276,9 @@
           "comparison_date": "2026-12-08",
           "comparison_value": 4.553,
           "freshness_state": "scheduled_lag",
-          "source_vintage": "retrieved 2026-12-12 21:25Z",
+          "source_vintage": "retrieved 2026-12-13 21:34Z",
           "change_bp": -0.8,
-          "display_change": "−1 bp",
-          "week_comparison_date": "2026-12-02",
-          "week_comparison_value": 4.668,
-          "week_change_bp": -12.3,
-          "display_week_change": "−12 bp wk"
+          "display_change": "−1 bp"
         },
         {
           "id": "au_curve",
@@ -340,7 +308,7 @@
           "change_bp": -1.8,
           "display_change": "−2 bp",
           "freshness_state": "scheduled_lag",
-          "source_vintage": "retrieved 2026-12-12 21:25Z",
+          "source_vintage": "retrieved 2026-12-13 21:34Z",
           "note": "Derived from lagged RBA F2 legs; not a live curve mark."
         },
         {
@@ -369,13 +337,9 @@
           "comparison_date": "2026-12-10",
           "comparison_value": 4.93,
           "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-12 21:25Z",
+          "source_vintage": "retrieved 2026-12-13 21:34Z",
           "change_bp": -5.0,
-          "display_change": "−5 bp",
-          "week_comparison_date": "2026-12-04",
-          "week_comparison_value": 5.01,
-          "week_change_bp": -13.0,
-          "display_week_change": "−13 bp wk"
+          "display_change": "−5 bp"
         },
         {
           "id": "us2y",
@@ -403,13 +367,9 @@
           "comparison_date": "2026-12-10",
           "comparison_value": 4.78,
           "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-12 21:25Z",
+          "source_vintage": "retrieved 2026-12-13 21:34Z",
           "change_bp": -4.0,
-          "display_change": "−4 bp",
-          "week_comparison_date": "2026-12-04",
-          "week_comparison_value": 4.79,
-          "week_change_bp": -5.0,
-          "display_week_change": "−5 bp wk"
+          "display_change": "−4 bp"
         },
         {
           "id": "brent_fut",
@@ -430,22 +390,18 @@
           "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
           "official": false,
           "source_label": "delayed, unofficial",
-          "value": 84.769997,
-          "display_value": "84.77",
+          "value": 83.040001,
+          "display_value": "83.04",
           "market_session_date": "2026-12-11",
           "observation_timestamp_utc": "2026-12-11T21:59:33Z",
           "as_of_sydney": "12 Dec 2026, 08:59 AEDT",
           "comparison_date": "2026-12-10",
           "comparison_value": 90.18,
           "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-12 21:25Z",
-          "change_abs": -5.41,
-          "change_pct": -6.0,
-          "display_change": "−6.0%",
-          "week_comparison_date": "2026-12-04",
-          "week_comparison_value": 91.629997,
-          "week_change_pct": -7.49,
-          "display_week_change": "−7.5% wk"
+          "source_vintage": "retrieved 2026-12-13 21:34Z",
+          "change_abs": -7.14,
+          "change_pct": -7.92,
+          "display_change": "−7.9%"
         },
         {
           "id": "gold_fut",
@@ -474,14 +430,10 @@
           "comparison_date": "2026-12-10",
           "comparison_value": 3745.800049,
           "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-12 21:25Z",
+          "source_vintage": "retrieved 2026-12-13 21:34Z",
           "change_abs": -2.1,
           "change_pct": -0.06,
-          "display_change": "−0.1%",
-          "week_comparison_date": "2026-12-04",
-          "week_comparison_value": 3783.300049,
-          "week_change_pct": -1.05,
-          "display_week_change": "−1.0% wk"
+          "display_change": "−0.1%"
         },
         {
           "id": "rba_cash",
@@ -509,7 +461,7 @@
           "comparison_date": "2026-11-03",
           "comparison_value": 4.6,
           "freshness_state": "scheduled_lag",
-          "source_vintage": "retrieved 2026-12-12 21:25Z",
+          "source_vintage": "retrieved 2026-12-13 21:34Z",
           "change_bp": 25.0,
           "display_change": "last move +25 bp (4 Nov)"
         },
@@ -560,148 +512,153 @@
         "id": "market-drivers",
         "cards": [
           {
-            "id": "us-stocks-final-week-1213",
-            "headline": "Final Friday closes leave S&P 500 down 3.2% for the week",
-            "takeaway": "Friday's chip rebound trimmed the weekly loss; AI earnings from Oracle and Micron come next.",
+            "id": "hormuz-mine-claims-1214",
+            "headline": "Iran's Guards say five tankers hit mines in Hormuz",
+            "takeaway": "The claims came after Friday's oil settlement and are unverified; oil futures had not reopened at our cutoff.",
+            "tags": [
+              "Oil",
+              "Iran",
+              "Shipping"
+            ],
+            "new_since_last_issue": "New: Sunday's IRGC statements put the count at five tankers (Sunday's issue reported one IRGC claim of a supertanker hitting a mine).",
+            "what_happened": "Iran's Revolutionary Guards navy said in two statements on Sunday that five tankers struck naval mines and caught fire in the Strait of Hormuz, including two north of Ghannam Island off Oman's Musandam Peninsula, and that some were under US air escort. It also said it shot down a US MQ-9 drone. The reports have not been independently verified ([Reuters](https://www.reuters.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-strait-hormuz-2026-12-13/); [IRNA](https://en.irna.ir/news/86348938/Two-more-oil-tankers-on-fire-after-striking-mines-in-Strait-of)). US Central Command did not immediately respond to requests for comment. Its commander, Adm. Brad Cooper, said on Thursday, before the reported incidents, that the strait's main transit lanes \"remain clear of sea mines\" and that US forces had protected over 4,500 ships ([CNBC](https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html); [The Defense Post](https://thedefensepost.com/2026/12/13/irans-guards-say-us-escorted-tankers-struck-sea-mines-in-hormuz/)). The International Maritime Organization counts at least 66 vessels hit since the start of October ([CNBC](https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html)). International maritime authorities have not corroborated the mine claims; a Joint Maritime Information Center advisory on Thursday said three tankers had been struck in the strait since early December ([Türkiye Today](https://www.turkiyetoday.com/region/iran-says-two-more-tankers-hit-mines-in-hormuz-raising-sunday-tally-to-five-3234465)).",
+            "why_it_matters": "Reuters attributed Friday's fall in Brent futures to rising inventories, concerns about a slowing US economy, and political developments in Israel and Washington that raised the prospect of easing tensions with Iran. If the mine reports are confirmed, they would add to supply risk through the strait, which affects Australian fuel import costs and energy shares ([Business Standard/Reuters](https://www.business-standard.com/markets/commodities/oil-prices-slump-6-to-lowest-since-august-on-easing-iran-war-concerns-126121300144_1.html)).",
+            "market_reaction": "None observed yet. The incidents were reported after Friday's settlement. On our dashboard, Brent futures were last US$83.04 (−7.9%, 11 Dec, a post-settlement reading; see the table), and physical Dated Brent is US$101.36 for 8 December, the latest published figure.",
+            "competing_views": [
+              {
+                "who": "SEB (Bjarne Schieldrop)",
+                "view": "Said the risk of a unilateral Israeli attack on Iran \"has been hanging over the markets\", a risk the change of Israeli government may reduce.",
+                "source": {
+                  "label": "Business Standard (Reuters)",
+                  "url": "https://www.business-standard.com/markets/commodities/oil-prices-slump-6-to-lowest-since-august-on-easing-iran-war-concerns-126121300144_1.html",
+                  "claim_type": "opinion",
+                  "date": "13 Dec 2026"
+                }
+              },
+              {
+                "who": "Phillip Nova (Priyanka Sachdeva)",
+                "view": "Said markets are \"pricing in the possibility of peace, not peace itself\", and flows through Hormuz have not normalised.",
+                "source": {
+                  "label": "Business Standard (Reuters)",
+                  "url": "https://www.business-standard.com/markets/commodities/oil-prices-slump-6-to-lowest-since-august-on-easing-iran-war-concerns-126121300144_1.html",
+                  "claim_type": "opinion",
+                  "date": "13 Dec 2026"
+                }
+              }
+            ],
+            "what_to_watch": "Whether CENTCOM or shipping authorities confirm the reported incidents, and the first oil trade of the week. OPEC's monthly report is due on Monday, European/US time ([Newsquawk](https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation)).",
+            "sources": [
+              {
+                "label": "Reuters: Iran says five tankers hit naval mines",
+                "url": "https://www.reuters.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-strait-hormuz-2026-12-13/",
+                "claim_type": "reporting",
+                "date": "13 Dec 2026",
+                "perspective": "international wire"
+              },
+              {
+                "label": "The Hindu (Reuters): five tankers, two IRGC statements",
+                "url": "https://www.thehindu.com/news/international/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/article71811522.ece",
+                "claim_type": "reporting",
+                "date": "13 Dec 2026",
+                "perspective": "Indian daily carrying Reuters"
+              },
+              {
+                "label": "Türkiye Today: IRGC tally of five; JMIC advisory",
+                "url": "https://www.turkiyetoday.com/region/iran-says-two-more-tankers-hit-mines-in-hormuz-raising-sunday-tally-to-five-3234465",
+                "claim_type": "reporting",
+                "date": "13 Dec 2026",
+                "perspective": "Turkish English-language news site"
+              },
+              {
+                "label": "IRNA: IRGC says two more tankers on fire",
+                "url": "https://en.irna.ir/news/86348938/Two-more-oil-tankers-on-fire-after-striking-mines-in-Strait-of",
+                "claim_type": "official_statement",
+                "date": "13 Dec 2026",
+                "perspective": "Iranian state news agency"
+              },
+              {
+                "label": "CNBC: Iran claims tankers hit mines; CENTCOM statement",
+                "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+                "claim_type": "reporting",
+                "date": "13 Dec 2026",
+                "perspective": "US business network"
+              },
+              {
+                "label": "The Defense Post: IRGC claims and drone claim",
+                "url": "https://thedefensepost.com/2026/12/13/irans-guards-say-us-escorted-tankers-struck-sea-mines-in-hormuz/",
+                "claim_type": "reporting",
+                "date": "13 Dec 2026",
+                "perspective": "defence news site"
+              },
+              {
+                "label": "Business Standard (Reuters): Brent settles at US$84.77",
+                "url": "https://www.business-standard.com/markets/commodities/oil-prices-slump-6-to-lowest-since-august-on-easing-iran-war-concerns-126121300144_1.html",
+                "claim_type": "reporting",
+                "date": "13 Dec 2026",
+                "perspective": "Indian business daily carrying Reuters"
+              },
+              {
+                "label": "ABC markets blog: overnight snapshot",
+                "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624",
+                "claim_type": "reporting",
+                "date": "14 Dec 2026",
+                "perspective": "Australian public broadcaster"
+              }
+            ],
+            "comparison": {
+              "title": "Which Brent futures price for Friday?",
+              "why_different": "Same instrument, different points in time. The settlement (US$84.77) is the exchange's official end-of-day price. Our dashboard's Yahoo Finance figure (US$83.04) is a later, unofficial last trade (21:59 UTC). Both changes are measured against Thursday's US$90.18 settlement, so the larger dashboard fall reflects post-settlement trading. Yahoo's value for this session has changed between our snapshots (Sunday's dashboard showed US$84.77). We show the dashboard figure on the tile and do not blend the two.",
+              "resolution": "explained",
+              "rows": [
+                {
+                  "source": "Dashboard (Yahoo Finance BZ=F)",
+                  "figure": "US$83.04 (−7.9%)",
+                  "measure": "Brent front-month futures, last trade",
+                  "timestamp": "11 Dec, 21:59 UTC (12 Dec, 8:59am AEDT)",
+                  "method": "Delayed, unofficial last trade vs Thursday's US$90.18 settlement",
+                  "status": "primary measured"
+                },
+                {
+                  "source": "Reuters via Business Standard",
+                  "url": "https://www.business-standard.com/markets/commodities/oil-prices-slump-6-to-lowest-since-august-on-easing-iran-war-concerns-126121300144_1.html",
+                  "figure": "US$84.77 (−US$5.41, −6%)",
+                  "measure": "Brent futures settlement",
+                  "timestamp": "11 Dec session",
+                  "method": "Exchange settlement",
+                  "status": "independently reported"
+                },
+                {
+                  "source": "ABC markets blog",
+                  "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624",
+                  "figure": "US$84.77 (−6.0%)",
+                  "measure": "Brent futures",
+                  "timestamp": "Published 14 Dec, 6:53am AEDT",
+                  "method": "Reported snapshot",
+                  "status": "independently reported"
+                }
+              ]
+            }
+          },
+          {
+            "id": "oracle-ai-test-1214",
+            "headline": "Oracle reports Tuesday morning AEDT; Micron follows Friday",
+            "takeaway": "Oracle reports around 8am AEDT Tuesday; previews focus on its AI data-centre spending and how it is funded.",
             "tags": [
               "US",
               "Equities",
               "AI"
             ],
-            "key_figure": "S&P 500 7,066.2 on 11 Dec, −3.16% on the week",
-            "new_since_last_issue": "New: final Friday closes (Saturday's dashboard had Thursday's), the full weekly tally and next week's AI earnings dates.",
-            "what_happened": "On our dashboard, the S&P 500 closed Friday at 7,066.2 (+0.3% on the day, −3.16% on the week) and the Nasdaq at 23,588.0 (+1.1%, −2.48% on the week); the VIX closed at 23.25, −2.98 pts on the day. The Dow fell 0.31% on Friday and 3.5% for the week ([AP](https://apnews.com/article/wall-street-stocks-dow-nasdaq-33be69a04075b597a0b49321d8698ea1)). The PHLX semiconductor index rose 4.2% on Friday after a 4.7% fall on Thursday; Nvidia rose 1.4% but fell more than 8% for the week. Energy was the weakest S&P 500 sector (−4.9%), United Airlines rose 10.8%, and the S&P 500 bank index finished 20.6% below its mid-August record ([Reuters via Nikkei Asia](https://asia.nikkei.com/business/markets/us-stocks-seesaw-as-ai-recovery-is-met-with-oil-weakness-rate-hike-bets)).",
-            "why_it_matters": "Oracle builds AI data centres at scale and Micron's results are a direct read on AI memory demand, so both test whether AI spending, and the money behind it, holds up after a week of doubts about AI financing ([Market Sunrise](https://marketsunrise.com/stock-market-week-ahead/)). Materials, which include AI-linked miners, led Friday's ASX fall ([Sharetrader](https://sharetrader.com.au/news/2026-12-11-asx-200-finishes-week-down-3-1-per-cent-after-friday-sell-off)).",
-            "market_reaction": "Indexes lost some ground late on Friday as Fed governors Christopher Waller and Lisa Cook spoke about further hikes in 2027 ([Reuters via Nikkei Asia](https://asia.nikkei.com/business/markets/us-stocks-seesaw-as-ai-recovery-is-met-with-oil-weakness-rate-hike-bets)).",
-            "what_to_watch": "US stock futures reopen at 10am Monday AEDT. Oracle reports after Monday's US close (Tuesday morning AEDT) and Micron after Thursday's (Friday morning AEDT) ([Market Sunrise](https://marketsunrise.com/stock-market-week-ahead/)).",
-            "competing_views": [
-              {
-                "who": "Art Hogan, B. Riley Wealth",
-                "view": "Said the sell-off in chip stocks was overdone and that lower oil prices are \"a positive for the economy\".",
-                "source": {
-                  "label": "Reuters via Nikkei Asia: Nasdaq, S&P 500 end higher",
-                  "url": "https://asia.nikkei.com/business/markets/us-stocks-seesaw-as-ai-recovery-is-met-with-oil-weakness-rate-hike-bets",
-                  "claim_type": "opinion",
-                  "date": "12 Dec 2026"
-                }
-              },
-              {
-                "who": "Bjarne Schieldrop, SEB",
-                "view": "Said doubts about AI are denting growth expectations, writing that \"the AI capex boom has been propping up global growth\".",
-                "source": {
-                  "label": "Benzinga: Oil prices slide on ample supply, growth fears",
-                  "url": "https://www.benzinga.com/markets/commodities/26/12/64103020/oil-prices-slide-on-ample-supply-gdp-growth-fears-despite-tanker-attacks",
-                  "claim_type": "opinion",
-                  "date": "12 Dec 2026"
-                }
-              }
-            ],
+            "new_since_last_issue": "New: published analyst estimates for Oracle and Micron (Sunday's issue gave only the dates).",
+            "what_happened": "On our dashboard the Nasdaq closed Friday at 23,588.0 (+1.1%) and the S&P 500 at 7,066.2 (+0.3%), leaving weekly falls of 2.5% and 3.2%; the VIX closed at 23.25 (−2.98 pts). Oracle reports fiscal second-quarter results after Monday's US close. Analysts expect about US$21.3 billion in revenue and US$1.89 a share (Financial Modeling Prep), in line with company guidance for 30–34% revenue growth. Micron reports on Thursday, US time, with about US$61.8 billion in revenue expected (Benzinga) ([Market Sunrise](https://marketsunrise.com/editions/2026-12-13/)).",
+            "why_it_matters": "Oracle is one of the largest builders of AI data centres. Market Sunrise's preview says what it says about spending plans, and how it will pay for them, may matter more than the quarter itself; Morningstar's preview also centres on AI financing ([Market Sunrise](https://marketsunrise.com/editions/2026-12-13/)).",
+            "what_to_watch": "Oracle's capital spending guidance and funding plans (Tuesday about 8am AEDT); Micron on Friday morning AEDT.",
             "sources": [
               {
-                "label": "AP: How major US stock indexes fared Friday",
-                "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-33be69a04075b597a0b49321d8698ea1",
-                "claim_type": "measurement",
-                "date": "11 Dec 2026",
-                "perspective": "US wire"
-              },
-              {
-                "label": "Reuters via Nikkei Asia: Nasdaq, S&P 500 end higher",
-                "url": "https://asia.nikkei.com/business/markets/us-stocks-seesaw-as-ai-recovery-is-met-with-oil-weakness-rate-hike-bets",
+                "label": "Market Sunrise: week ahead, 13 Dec edition",
+                "url": "https://marketsunrise.com/editions/2026-12-13/",
                 "claim_type": "reporting",
-                "date": "12 Dec 2026",
-                "perspective": "global wire"
-              },
-              {
-                "label": "Market Sunrise: Stock market week ahead, 14–18 Dec",
-                "url": "https://marketsunrise.com/stock-market-week-ahead/",
-                "claim_type": "reporting",
-                "date": "12 Dec 2026",
-                "perspective": "US market newsletter"
-              },
-              {
-                "label": "Fox Business: Week in review",
-                "url": "https://www.foxbusiness.com/economy/week-review-fed-hikes-rates-tesla-spacex-talks-collapse-shutdown-averted",
-                "claim_type": "reporting",
-                "date": "12 Dec 2026",
-                "perspective": "US business network"
-              }
-            ]
-          },
-          {
-            "id": "oil-week-drivers-1213",
-            "headline": "Brent ends week 7.5% lower; analysts split on supply versus demand",
-            "takeaway": "Futures settled at their lowest since August while physical and shipping risks remain.",
-            "tags": [
-              "Oil",
-              "Commodities",
-              "Middle East"
-            ],
-            "key_figure": "Brent futures US$84.77 on 11 Dec, −7.49% on the week",
-            "new_since_last_issue": "New: Friday's final settlement and weekly change (Saturday had a late-trade quote), plus ING, SEB and Goldman Sachs views on what is driving prices.",
-            "what_happened": "On our dashboard, Brent futures settled at US$84.77 on Friday (−6.0% on the day, −7.49% on the week), the lowest settlement since 7 August ([FinanceFeeds](https://financefeeds.com/oil-price-today-brent-84-77-saturday-week-ahead-after-6-percent-drop-lowest-since-august-bull-90-bear-79/)). WTI settled at US$77.20 ([WSJ](https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026)). Physical Dated Brent (EIA via FRED) is still US$101.36 for 8 December on our dashboard, the latest published figure, so the gap with futures cannot be updated.",
-            "why_it_matters": "Lower oil prices reduce fuel costs for airlines and travel companies and ease headline inflation, but they cut energy producers' revenue. US energy shares fell 4.9% and airlines rose on Friday ([Reuters via Nikkei Asia](https://asia.nikkei.com/business/markets/us-stocks-seesaw-as-ai-recovery-is-met-with-oil-weakness-rate-hike-bets)); ASX energy and travel names trade on Monday.",
-            "priced_in": "Analysts differ on what is in the price: Phillip Nova says markets are \"pricing in the possibility of peace, not peace itself\" ([Benzinga](https://www.benzinga.com/markets/commodities/26/12/64103020/oil-prices-slide-on-ample-supply-gdp-growth-fears-despite-tanker-attacks)).",
-            "what_to_watch": "OPEC's monthly report on Monday (US time) and shipping incidents near Hormuz (see the Hormuz card) ([Newsquawk](https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation)).",
-            "competing_views": [
-              {
-                "who": "ING (Ewa Manthey, Warren Patterson)",
-                "view": "Said \"concerns over abundant supply and competitive Middle Eastern pricing outweighed geopolitical tensions\"; Patterson forecasts Brent will average US$77 in 2027 on a surplus above 3 million barrels a day.",
-                "source": {
-                  "label": "Benzinga: Oil prices slide on ample supply",
-                  "url": "https://www.benzinga.com/markets/commodities/26/12/64103020/oil-prices-slide-on-ample-supply-gdp-growth-fears-despite-tanker-attacks",
-                  "claim_type": "forecast",
-                  "date": "12 Dec 2026"
-                }
-              },
-              {
-                "who": "Bjarne Schieldrop, SEB",
-                "view": "Said doubts about the AI boom have dented expectations for economic growth and energy demand, and that Eisenkot's win lowers the risk of a unilateral Israeli attack on Iran.",
-                "source": {
-                  "label": "Benzinga: Oil prices slide on ample supply, growth fears",
-                  "url": "https://www.benzinga.com/markets/commodities/26/12/64103020/oil-prices-slide-on-ample-supply-gdp-growth-fears-despite-tanker-attacks",
-                  "claim_type": "opinion",
-                  "date": "12 Dec 2026"
-                }
-              },
-              {
-                "who": "IEA (Toril Bosoni)",
-                "view": "Said renewed attacks on tankers and land infrastructure have \"really scaled back our expectations for Middle Eastern Gulf supplies\"; the IEA cut its 2027 surplus estimate to 2.5 million barrels a day from 3.8 million.",
-                "source": {
-                  "label": "Benzinga (citing CNBC and Reuters)",
-                  "url": "https://www.benzinga.com/markets/commodities/26/12/64103020/oil-prices-slide-on-ample-supply-gdp-growth-fears-despite-tanker-attacks",
-                  "claim_type": "forecast",
-                  "date": "12 Dec 2026"
-                }
-              }
-            ],
-            "sources": [
-              {
-                "label": "FinanceFeeds: Brent US$84.77 after weekly drop",
-                "url": "https://financefeeds.com/oil-price-today-brent-84-77-saturday-week-ahead-after-6-percent-drop-lowest-since-august-bull-90-bear-79/",
-                "claim_type": "measurement",
-                "date": "12 Dec 2026",
-                "perspective": "financial news site"
-              },
-              {
-                "label": "MarketWatch: Brent historical settlements",
-                "url": "https://www.marketwatch.com/investing/future/brn00/download-data?countrycode=uk",
-                "claim_type": "measurement",
-                "date": "11 Dec 2026",
-                "perspective": "US financial data"
-              },
-              {
-                "label": "WSJ: Stock market news, 11 Dec",
-                "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026",
-                "claim_type": "reporting",
-                "date": "11 Dec 2026",
-                "perspective": "US business newspaper"
-              },
-              {
-                "label": "Benzinga: Oil prices slide on ample supply, growth fears",
-                "url": "https://www.benzinga.com/markets/commodities/26/12/64103020/oil-prices-slide-on-ample-supply-gdp-growth-fears-despite-tanker-attacks",
-                "claim_type": "reporting",
-                "date": "12 Dec 2026",
-                "perspective": "US market news"
+                "date": "13 Dec 2026",
+                "perspective": "US market newsletter (AI-assisted)"
               }
             ]
           }
@@ -711,122 +668,105 @@
         "id": "australia-asx",
         "cards": [
           {
-            "id": "asx-monday-setup-1213",
-            "headline": "ASX faces Monday after mixed US Friday and lower oil",
-            "takeaway": "Chips rebounded and energy fell in New York after the ASX had closed; ASX futures data are unavailable.",
+            "id": "asx-monday-open-1214",
+            "headline": "ASX opens the week after Friday's 2.4% fall",
+            "takeaway": "The ASX 200 closed at 8,874.8 on Friday; the dollar's official fix was US$0.6494, and later quotes were higher.",
             "tags": [
               "ASX",
-              "Equities",
               "AUD"
             ],
-            "key_figure": "ASX 200 8,874.8 on 11 Dec, −3.13% on the week",
-            "new_since_last_issue": "New: Friday's final US sector moves, which came after the ASX close, and contrasting 2027 ASX outlooks from UBS and Morgan Stanley.",
-            "what_happened": "On our dashboard, the ASX 200 closed Friday at 8,874.8 (−2.4% on the day, −3.13% on the week) and the Australian dollar at US$0.6494 (−1.67% on the week). After the ASX close, US technology shares rose 1.2% and energy shares fell 4.9% on Friday ([Reuters via Nikkei Asia](https://asia.nikkei.com/business/markets/us-stocks-seesaw-as-ai-recovery-is-met-with-oil-weakness-rate-hike-bets)). ASX 200 futures are unavailable on our dashboard (no free, permitted feed).",
-            "why_it_matters": "Materials and financials led Friday's ASX fall ([Sharetrader](https://sharetrader.com.au/news/2026-12-11-asx-200-finishes-week-down-3-1-per-cent-after-friday-sell-off)). The ASX closed before Friday's US chip rebound and Brent's 6% fall at settlement, so Monday is its first session to trade both.",
-            "what_to_watch": "China activity data (Tue) and the November jobs report (Thu).",
-            "competing_views": [
-              {
-                "who": "UBS (Richard Schellbach)",
-                "view": "Forecasts a weak first half of 2027 with earnings downgrades, then a recovery on RBA cuts to a year-end ASX 200 target of 9,500; overweight materials, industrials, insurance and health care.",
-                "source": {
-                  "label": "The Bull: What to expect from the ASX 200 next year",
-                  "url": "https://thebull.com.au/news/what-to-expect-from-the-asx-200-next-year/",
-                  "claim_type": "forecast",
-                  "date": "11 Dec 2026"
-                }
-              },
-              {
-                "who": "Morgan Stanley",
-                "view": "Cut its end-2027 ASX 200 target to 9,000 from 9,250, sees returns capped with downside risk over the next six months, and is underweight financials and housing-linked sectors.",
-                "source": {
-                  "label": "Investor Daily: Morgan Stanley 2027 outlook",
-                  "url": "https://www.investordaily.com.au/australia-faces-slower-growth-and-tougher-market-morgan-stanley/",
-                  "claim_type": "forecast",
-                  "date": "17 Nov 2026"
-                }
-              }
-            ],
+            "new_since_last_issue": "New: reported ASX 200 futures, later Australian dollar quotes and weekend company news (see Woolworths and watchlist).",
+            "what_happened": "On our dashboard the ASX 200 closed Friday at 8,874.8 (−2.4%). The RBA's 4pm fix for the Australian dollar was US$0.6494 (−1.47% on Thursday's fix). ASX 200 futures are not on our dashboard (no licensed feed); the ABC reported them up 0.3% to 8,911 at 6:53am, and the AFR also reported futures pointing to a 0.3% rise ([ABC](https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624); [AFR](https://www.afr.com/markets/equity-markets/asx-poised-for-gains-on-oil-slump-tempered-by-ai-risks-and-jobs-data-20261213-p61ltk)). Iron ore is unavailable on our dashboard.",
+            "why_it_matters": "A lower dollar raises import costs while inflation is still elevated, and lifts the Australian-dollar value of exporters' US-dollar earnings.",
+            "market_reaction": "Friday's US session ended mixed: S&P 500 +0.3% and Nasdaq +1.1% on our dashboard. Later currency quotes put the dollar above the RBA fix (see the table).",
+            "what_to_watch": "China's November activity data on Tuesday and the jobs report at 11:30am Thursday.",
             "sources": [
               {
-                "label": "Sharetrader: ASX 200 finishes week down 3.1%",
-                "url": "https://sharetrader.com.au/news/2026-12-11-asx-200-finishes-week-down-3-1-per-cent-after-friday-sell-off",
-                "claim_type": "measurement",
-                "date": "11 Dec 2026",
-                "perspective": "Australian market news"
-              },
-              {
-                "label": "Reuters via Nikkei Asia: US sector moves",
-                "url": "https://asia.nikkei.com/business/markets/us-stocks-seesaw-as-ai-recovery-is-met-with-oil-weakness-rate-hike-bets",
+                "label": "ABC markets blog: overnight snapshot",
+                "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624",
                 "claim_type": "reporting",
-                "date": "12 Dec 2026",
-                "perspective": "global wire"
+                "date": "14 Dec 2026",
+                "perspective": "Australian public broadcaster"
               },
               {
-                "label": "The Bull: UBS 2027 ASX outlook",
-                "url": "https://thebull.com.au/news/what-to-expect-from-the-asx-200-next-year/",
-                "claim_type": "forecast",
-                "date": "11 Dec 2026",
-                "perspective": "Australian investor site"
-              },
-              {
-                "label": "Investor Daily: Morgan Stanley 2027 outlook",
-                "url": "https://www.investordaily.com.au/australia-faces-slower-growth-and-tougher-market-morgan-stanley/",
-                "claim_type": "forecast",
-                "date": "17 Nov 2026",
-                "perspective": "Australian financial trade press"
+                "label": "AFR: futures point to 0.3% higher open",
+                "url": "https://www.afr.com/markets/equity-markets/asx-poised-for-gains-on-oil-slump-tempered-by-ai-risks-and-jobs-data-20261213-p61ltk",
+                "claim_type": "reporting",
+                "date": "13 Dec 2026",
+                "perspective": "Australian financial daily"
               }
-            ]
+            ],
+            "comparison": {
+              "title": "Which Australian dollar rate?",
+              "why_different": "Different times. The RBA figure is the official 4pm Sydney fix on Friday; the ABC figure is a market quote published at 6:53am Monday, after Friday's US session. Both are correct for their time.",
+              "resolution": "explained",
+              "rows": [
+                {
+                  "source": "Dashboard (RBA F11.1)",
+                  "figure": "US$0.6494 (−1.47%)",
+                  "measure": "AUD/USD official 4pm fix",
+                  "timestamp": "11 Dec, 4pm AEDT",
+                  "method": "RBA published fix vs 10 Dec fix",
+                  "status": "primary measured"
+                },
+                {
+                  "source": "ABC markets blog",
+                  "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624",
+                  "figure": "65.23 US cents (+0.3%)",
+                  "measure": "AUD/USD market quote",
+                  "timestamp": "Published 14 Dec, 6:53am AEDT",
+                  "method": "Reported snapshot",
+                  "status": "independently reported"
+                }
+              ]
+            }
           },
           {
-            "id": "au-jobs-preview-1213",
-            "headline": "November jobs report on Thursday after October's 43,500 fall",
-            "takeaway": "The survey median is for a modest rebound; Westpac forecasts more.",
+            "id": "woolworths-supply-gaps-1214",
+            "headline": "Woolworths says supply gaps persist after cyber-attack",
+            "takeaway": "Online shopping is still down; south-east Queensland and Adelaide have the largest shortages.",
             "tags": [
-              "Australia",
-              "Labour market",
-              "RBA"
+              "ASX",
+              "Retail",
+              "Cyber"
             ],
-            "key_figure": "Unemployment 4.9% in October; employment −43.5k",
-            "new_since_last_issue": "New: Westpac's above-consensus forecast and the range of economist estimates.",
-            "what_happened": "The Newsquawk survey median is for employment to rise by 20,000 in November (range 10,000 to 60,000), with unemployment holding at 4.9%. In October employment fell by 43,500, almost entirely part-time jobs, and unemployment rose to 4.9% from 4.7% ([Newsquawk](https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation)).",
-            "why_it_matters": "The RBA held the cash rate at 4.85% on 8 December and said financial conditions should stay restrictive for some time. A second weak jobs report would test that stance; a rebound would support it ([Newsquawk](https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation)).",
-            "what_to_watch": "Release at 11:30am AEDT Thursday ([Kabutan](https://en.kabutan.com/jp/news/n202612111036)).",
+            "new_since_last_issue": "New: Woolworths statements on Sunday on store supply; last covered on 10 December.",
+            "what_happened": "Woolworths said on Sunday its stores have \"gaps in supply of groceries with the largest impacts in south-east Queensland and Adelaide\", linked to its Adelaide and Brisbane distribution centres, plus fruit, vegetable and meat gaps in metropolitan Melbourne. It said all distribution centres are open, each of its more than 1,000 stores received a delivery in the past 24 hours, online shopping remains down and the Everyday Rewards app and website remain offline ([Guardian](https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues); [The West Australian](https://thewest.com.au/business/retail/woolworths-warns-supply-shortages-persist-as-it-restarts-systems-after-cyber-attack-c-23292008)). David Jones, Bunnings, Australia Post, NAB and Queensland's justice department are among other organisations hit in recent weeks ([The West Australian](https://thewest.com.au/business/retail/woolworths-warns-supply-shortages-persist-as-it-restarts-systems-after-cyber-attack-c-23292008)). Prime Minister Anthony Albanese said he will tell AI company heads at the G20 that they \"must be a solution, not an accelerant\" to hacking ([AAP](https://aapnews.aap.com.au/news/ai-bosses-to-cop-warning-as-pm-touches-down-in-us)).",
+            "why_it_matters": "Woolworths is Australia's largest grocer, and the disruption falls in the pre-Christmas trading peak. Its Sunday statements did not quantify sales or cost effects.",
             "competing_views": [
               {
-                "who": "Westpac",
-                "view": "Forecasts a 35,000 rise, allowing for some reversal of recent volatility, but says broader evidence points to a labour market \"that is weakening more decisively\".",
+                "who": "AMP (Shane Oliver)",
+                "view": "Expects the attacks to cost billions of dollars that will be passed on to households; good news for cybersecurity businesses, bad for smaller firms facing higher protection costs.",
                 "source": {
-                  "label": "Newsquawk: Week in Focus, 14–18 Dec",
-                  "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
+                  "label": "The West Australian",
+                  "url": "https://thewest.com.au/business/retail/woolworths-warns-supply-shortages-persist-as-it-restarts-systems-after-cyber-attack-c-23292008",
                   "claim_type": "forecast",
-                  "date": "11 Dec 2026"
-                }
-              },
-              {
-                "who": "UBS (George Tharenou)",
-                "view": "Forecasts unemployment rising towards 5.25% and GDP growth slowing to 1.4% in 2027.",
-                "source": {
-                  "label": "The Bull: UBS 2027 outlook",
-                  "url": "https://thebull.com.au/news/what-to-expect-from-the-asx-200-next-year/",
-                  "claim_type": "forecast",
-                  "date": "11 Dec 2026"
+                  "date": "13 Dec 2026"
                 }
               }
             ],
+            "what_to_watch": "Any ASX statement from Woolworths on financial impact, and a date for online shopping to restart.",
             "sources": [
               {
-                "label": "Newsquawk: Week in Focus, 14–18 Dec",
-                "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
+                "label": "Guardian: Woolworths warns of pre-Christmas produce gaps",
+                "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
                 "claim_type": "reporting",
-                "date": "11 Dec 2026",
-                "perspective": "market news service"
+                "date": "13 Dec 2026",
+                "perspective": "UK/Australian daily"
               },
               {
-                "label": "Kabutan: Key market events next week",
-                "url": "https://en.kabutan.com/jp/news/n202612111036",
+                "label": "The West Australian: supply shortages persist",
+                "url": "https://thewest.com.au/business/retail/woolworths-warns-supply-shortages-persist-as-it-restarts-systems-after-cyber-attack-c-23292008",
                 "claim_type": "reporting",
-                "date": "11 Dec 2026",
-                "perspective": "Japanese market news site"
+                "date": "13 Dec 2026",
+                "perspective": "Australian daily (Seven West Media)"
+              },
+              {
+                "label": "AAP: PM arrives in US for G20",
+                "url": "https://aapnews.aap.com.au/news/ai-bosses-to-cop-warning-as-pm-touches-down-in-us",
+                "claim_type": "reporting",
+                "date": "13 Dec 2026",
+                "perspective": "Australian newswire"
               }
             ]
           }
@@ -836,140 +776,145 @@
         "id": "rates-expectations",
         "cards": [
           {
-            "id": "us-yields-week-1213",
-            "headline": "US 10-year yield ends week 13 bp lower at 4.88%",
-            "takeaway": "Yields fell on the week even as Fed officials spoke in favour of more hikes.",
+            "id": "rba-pricing-jobs-1214",
+            "headline": "Rate futures see little chance of an RBA move in February",
+            "takeaway": "Thursday's November jobs report is the next test after October's 43,500 fall.",
             "tags": [
-              "US",
+              "RBA",
               "Rates",
-              "Fed"
+              "Jobs"
             ],
-            "key_figure": "US 10-year 4.88% on 11 Dec, −13 bp on the week",
-            "new_since_last_issue": "New: Friday's final yields (Saturday had Thursday's) and Waller's and Goolsbee's remarks (Saturday had Cook's).",
-            "what_happened": "On our dashboard, the US 10-year yield closed Friday at 4.88% (−5 bp on the day, −13 bp on the week) and the 2-year at 4.74% (−4 bp, −5 bp on the week). On Friday, Governor Christopher Waller said the Fed's projection of two or three more hikes in 2027 was \"a very hawkish signal\", Governor Lisa Cook said \"two or three more hikes are in order\", and Chicago Fed President Austan Goolsbee described a \"borderline disturbing\" rise in services prices ([Reuters via Nikkei Asia](https://asia.nikkei.com/business/markets/us-stocks-seesaw-as-ai-recovery-is-met-with-oil-weakness-rate-hike-bets)).",
-            "why_it_matters": "The Fed's hike and its signal of further increases in 2027 have added to concerns about slower growth and fuel demand ([Benzinga](https://www.benzinga.com/markets/commodities/26/12/64103020/oil-prices-slide-on-ample-supply-gdp-growth-fears-despite-tanker-attacks)); higher US rates also raise borrowing costs for debt-funded projects such as data centres.",
-            "priced_in": "Money markets priced 65 bp of Fed tightening through September 2027 after Thursday's CPI, up from 60 bp before it, according to Newsquawk on 11 December. See the Fed pricing block below.",
-            "what_to_watch": "US PPI (Wed 12:30am AEDT), retail sales (Thu 12:30am AEDT) and a speech by New York Fed President John Williams (Wed 5:15am AEDT) ([Kabutan](https://en.kabutan.com/jp/news/n202612111036)).",
+            "key_figure": "RBA cash rate 4.85% (last move +25 bp on 4 Nov)",
+            "new_since_last_issue": "New: RBA Watch's Monday update (4% chance of a February cut, from 7% at Friday's close) and CBA's labour data due this morning. The jobs forecasts repeat Sunday's issue for context.",
+            "what_happened": "ASX 30-day interbank futures priced a 7% chance of a cut at the 9 February meeting at Friday's 11 December close; RBA Watch's update at 8:04am AEDT today, after our 7:30am cutoff, shows 4%. Both put the cash rate at about 4.30% by December 2027, with a cut more likely than not by May and fully priced by August 2027 ([RBA Watch](https://rbawatch.com/interest-rate-forecast)). On our dashboard the Australian 10-year yield was 4.76% (−3 bp) and the 2-year 4.54% (−1 bp) on 9 December, the latest RBA-published figures.",
+            "why_it_matters": "October's report showed employment down 43,500 and unemployment at 4.9%, its highest since the pandemic. Another weak result would raise questions about how long the RBA holds at 4.85% ([Newsquawk](https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation)).",
             "competing_views": [
               {
-                "who": "Pantheon Macroeconomics",
-                "view": "Says November CPI is consistent with a 0.20–0.25% monthly rise in core PCE, the smallest since July, leaving annual core PCE at 3.3%.",
+                "who": "Newsquawk survey median",
+                "view": "Expects employment +20,000 in November (range 10,000–60,000), with unemployment at 4.9%.",
                 "source": {
-                  "label": "Newsquawk: Week in Focus",
+                  "label": "Newsquawk Week in Focus",
                   "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
                   "claim_type": "forecast",
                   "date": "11 Dec 2026"
                 }
               },
-              {
-                "who": "Morgan Stanley",
-                "view": "Forecasts the US 10-year yield at 5% by the end of 2027.",
-                "source": {
-                  "label": "Investor Daily: Morgan Stanley 2027 outlook",
-                  "url": "https://www.investordaily.com.au/australia-faces-slower-growth-and-tougher-market-morgan-stanley/",
-                  "claim_type": "forecast",
-                  "date": "17 Nov 2026"
-                }
-              }
-            ],
-            "sources": [
-              {
-                "label": "Reuters via Nikkei Asia: Fed remarks",
-                "url": "https://asia.nikkei.com/business/markets/us-stocks-seesaw-as-ai-recovery-is-met-with-oil-weakness-rate-hike-bets",
-                "claim_type": "reporting",
-                "date": "12 Dec 2026",
-                "perspective": "global wire"
-              },
-              {
-                "label": "Newsquawk: Week in Focus",
-                "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
-                "claim_type": "reporting",
-                "date": "11 Dec 2026",
-                "perspective": "market news service"
-              },
-              {
-                "label": "Kabutan: Key market events next week",
-                "url": "https://en.kabutan.com/jp/news/n202612111036",
-                "claim_type": "reporting",
-                "date": "11 Dec 2026",
-                "perspective": "Japanese market news site"
-              }
-            ]
-          },
-          {
-            "id": "au-yields-rba-1213",
-            "headline": "Australian yields fell over the week to 9 December; later data pending",
-            "takeaway": "The RBA's published yields stop at Wednesday; futures price a first cut by mid-2027, earlier than most bank forecasts.",
-            "tags": [
-              "Australia",
-              "Rates",
-              "RBA"
-            ],
-            "key_figure": "Australian 10-year 4.76% on 9 Dec, −15.5 bp from 2 Dec",
-            "new_since_last_issue": "New: ASX futures pricing to the end of 2027 and UBS and Morgan Stanley rate paths alongside Westpac's. No newer RBA yield data has been published since Saturday.",
-            "what_happened": "On our dashboard, the Australian 10-year yield was 4.76% on 9 December (−15.5 bp from 2 December) and the 2-year 4.54% (−12.3 bp); the 10-year minus 2-year spread was +22 bp. These are the RBA's latest published figures; yields for 10 and 11 December are unavailable on our dashboard. The cash rate is 4.85%.",
-            "why_it_matters": "Lower yields reduce funding costs and support rate-sensitive stocks, but the RBA said on 8 December that conditions should stay restrictive for some time ([Newsquawk](https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation)).",
-            "priced_in": "At the 11 December close, ASX 30-day interbank futures priced a 7% chance of a cut on 9 February and a cash rate of about 4.30% by December 2027 (−55 bp); a cut becomes more likely than not by May and is fully priced by August, according to RBA Watch ([RBA Watch](https://rbawatch.com/interest-rate-forecast)). That is earlier than Westpac and UBS, who expect the first cut in August.",
-            "what_to_watch": "Thursday's jobs report.",
-            "competing_views": [
               {
                 "who": "Westpac",
-                "view": "Expects no change until August 2027, but says a faster deterioration in employment would strengthen the case for earlier easing.",
+                "view": "Forecasts +35,000, but says broader evidence points to a labour market \"weakening more decisively\"; expects the cash rate unchanged until August 2027.",
                 "source": {
-                  "label": "Newsquawk: Week in Focus",
+                  "label": "Newsquawk Week in Focus",
                   "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
                   "claim_type": "forecast",
                   "date": "11 Dec 2026"
                 }
-              },
-              {
-                "who": "UBS",
-                "view": "Forecasts three 25 bp cuts starting in August 2027, taking the cash rate to 4.10% by early 2028.",
-                "source": {
-                  "label": "The Bull: UBS 2027 outlook",
-                  "url": "https://thebull.com.au/news/what-to-expect-from-the-asx-200-next-year/",
-                  "claim_type": "forecast",
-                  "date": "11 Dec 2026"
-                }
-              },
-              {
-                "who": "Morgan Stanley",
-                "view": "Expects the cash rate to stay at 4.85% through the first half of 2027, then two cuts in the second half.",
-                "source": {
-                  "label": "Investor Daily: Morgan Stanley 2027 outlook",
-                  "url": "https://www.investordaily.com.au/australia-faces-slower-growth-and-tougher-market-morgan-stanley/",
-                  "claim_type": "forecast",
-                  "date": "17 Nov 2026"
-                }
               }
             ],
+            "what_to_watch": "CBA's monthly wage and labour data this morning; flash PMI on Tuesday; jobs report Thursday 11:30am.",
             "sources": [
               {
-                "label": "RBA: Statistical tables (F2 yields)",
-                "url": "https://www.rba.gov.au/statistics/tables/",
-                "claim_type": "measurement",
-                "perspective": "central bank (primary)"
-              },
-              {
-                "label": "RBA Watch: Interest rate forecast (ASX 30-day interbank futures)",
+                "label": "RBA Watch: ASX 30-day interbank futures path",
                 "url": "https://rbawatch.com/interest-rate-forecast",
                 "claim_type": "measurement",
-                "date": "11 Dec 2026 close, read 13 Dec",
+                "date": "14 Dec 2026, 8:04am AEDT",
                 "perspective": "market pricing tracker"
               },
               {
-                "label": "Newsquawk: Week in Focus",
+                "label": "Newsquawk: Week in Focus 14–18 Dec",
                 "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
                 "claim_type": "reporting",
                 "date": "11 Dec 2026",
                 "perspective": "market news service"
               },
               {
-                "label": "The Bull: UBS 2027 outlook",
-                "url": "https://thebull.com.au/news/what-to-expect-from-the-asx-200-next-year/",
-                "claim_type": "forecast",
+                "label": "ABC markets blog: bond yields",
+                "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624",
+                "claim_type": "reporting",
+                "date": "14 Dec 2026",
+                "perspective": "Australian public broadcaster"
+              }
+            ],
+            "comparison": {
+              "title": "Which Australian 10-year yield?",
+              "why_different": "Different dates. Our dashboard uses the RBA's published series, which lags (latest 9 December). The ABC figure is a market quote published Monday morning, so it includes moves through Friday.",
+              "resolution": "explained",
+              "rows": [
+                {
+                  "source": "Dashboard (RBA F2)",
+                  "figure": "4.76% (−3 bp)",
+                  "measure": "Australian 10-year government bond yield",
+                  "timestamp": "9 Dec",
+                  "method": "RBA published daily series",
+                  "status": "primary measured"
+                },
+                {
+                  "source": "ABC markets blog",
+                  "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624",
+                  "figure": "4.70%",
+                  "measure": "Australian 10-year bond yield",
+                  "timestamp": "Published 14 Dec, 6:53am AEDT",
+                  "method": "Reported snapshot",
+                  "status": "independently reported"
+                }
+              ]
+            }
+          },
+          {
+            "id": "fed-pricing-ppi-1214",
+            "headline": "US producer prices and retail sales test Fed hike bets",
+            "takeaway": "Money markets priced about a 70% chance of a January Fed hike on 11 December, down from 80% on CME FedWatch on 10 December.",
+            "tags": [
+              "Fed",
+              "US",
+              "Rates"
+            ],
+            "new_since_last_issue": "New: Barclays' core PCE tracking, the retail sales forecast and Newsquawk's 11 Dec hike odds (Sunday's issue had CME FedWatch on 10 Dec).",
+            "what_happened": "On our dashboard the US 10-year Treasury yield closed Friday at 4.88% (−5 bp) and the 2-year at 4.74% (−4 bp). Money markets priced around a 70% chance of a January hike and two full 25 bp hikes in 2027, according to Newsquawk on 11 December. CME FedWatch showed 80% on 10 December after the CPI report ([WSJ](https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/despite-cooling-inflation-traders-see-a-quarter-point-rate-increase-next-month-Dzn3J4ByeA43CcbvmRWb)); the readings come from different days and services, so we do not combine them. The Fed's median projection for end-2027 rose to 4.625%, with 17 of 18 officials expecting more tightening ([Newsquawk](https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation)).",
+            "why_it_matters": "Higher US rates tend to support the US dollar against the Australian dollar and weigh on equity valuations. November PPI feeds into the Fed's preferred inflation measure.",
+            "competing_views": [
+              {
+                "who": "Barclays",
+                "view": "Tracks November core PCE at 0.16% m/m, with the annual rate likely holding at 3.3%.",
+                "source": {
+                  "label": "Newsquawk Week in Focus",
+                  "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
+                  "claim_type": "forecast",
+                  "date": "11 Dec 2026"
+                }
+              },
+              {
+                "who": "Trading Economics (via Market Sunrise)",
+                "view": "Expects November retail sales unchanged after October's 0.2% rise.",
+                "source": {
+                  "label": "Market Sunrise",
+                  "url": "https://marketsunrise.com/editions/2026-12-13/",
+                  "claim_type": "forecast",
+                  "date": "13 Dec 2026"
+                }
+              }
+            ],
+            "what_to_watch": "US PPI Wednesday 12:30am AEDT; retail sales Thursday 12:30am AEDT.",
+            "sources": [
+              {
+                "label": "Newsquawk: Week in Focus 14–18 Dec",
+                "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
+                "claim_type": "reporting",
                 "date": "11 Dec 2026",
-                "perspective": "Australian investor site"
+                "perspective": "market news service"
+              },
+              {
+                "label": "Market Sunrise: week ahead",
+                "url": "https://marketsunrise.com/editions/2026-12-13/",
+                "claim_type": "reporting",
+                "date": "13 Dec 2026",
+                "perspective": "US market newsletter (AI-assisted)"
+              },
+              {
+                "label": "WSJ: CME FedWatch 80% for January hike",
+                "url": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/despite-cooling-inflation-traders-see-a-quarter-point-rate-increase-next-month-Dzn3J4ByeA43CcbvmRWb",
+                "claim_type": "reporting",
+                "date": "10 Dec 2026",
+                "perspective": "US financial daily"
               }
             ]
           }
@@ -979,251 +924,66 @@
         "id": "global-risk",
         "cards": [
           {
-            "id": "hormuz-incidents-1213",
-            "headline": "New tanker incidents reported near Hormuz as oil falls",
-            "takeaway": "Attacks continue while crude flows and ship counts tell different stories about how open the strait is.",
+            "id": "g20-doral-1214",
+            "headline": "G20 opens in Florida; Trump–Xi dinner set for Tuesday night",
+            "takeaway": "US officials played down prospects of major breakthroughs on Iran or Ukraine; the US–China truce expires on 10 January.",
             "tags": [
-              "Iran",
-              "Hormuz",
-              "Oil",
-              "Shipping"
-            ],
-            "new_since_last_issue": "New since Saturday: the UKMTO projectile report and the IRGC mine claim. Also not in Saturday's issue: Trump's comment that he plans no major Iran decision before January.",
-            "what_happened": "UKMTO said early on Saturday that an outbound tanker was struck by an unknown projectile 15 nautical miles northeast of Khasab, Oman; the crew was reported safe ([Reuters via Devdiscourse](https://www.devdiscourse.com/article/international/4020313-tanker-struck-by-unknown-projectile-near-strait-of-hormuz-ukmto-says)). Iran's IRGC Navy said a supertanker carrying 2 million barrels hit a sea mine while using what it called the \"fake southern route\" ([Dawn, citing Press TV](https://www.dawn.com/news/2050774)); no maritime authority has confirmed that claim ([Straits Live](https://straits.live/briefs/2026-12-12)). Parliament Speaker Mohammad Bagher Ghalibaf said Iran would not reopen the strait unless the US lifts its naval blockade: \"If we are not going to export oil from the Persian Gulf, then no one else will be able to export oil either\" ([The Financial District, citing Tasnim](https://www.thefinancialdistrict.com.ph/post/ghalibaf-warns-iran-could-disrupt-gulf-oil-exports-if-blockade-continues)). Trump told Axios he does not plan a major decision on Iran before January, citing the G20 and the holidays ([PWStudies, citing Axios](https://pwstudies.org/en/18135/)).",
-            "why_it_matters": "Strikes have hit transfer hubs off Fujairah and Sohar, leaving some tankers delaying arrivals or waiting offshore, while Gulf producers have widened discounts to Asia, according to ING ([Benzinga](https://www.benzinga.com/markets/commodities/26/12/64103020/oil-prices-slide-on-ample-supply-gdp-growth-fears-despite-tanker-attacks)).",
-            "market_reaction": "Both incidents were reported after Friday's oil settlement; Brent futures reopen on Sunday evening US time (Monday morning AEDT) ([FinanceFeeds](https://financefeeds.com/oil-price-today-brent-84-77-saturday-week-ahead-after-6-percent-drop-lowest-since-august-bull-90-bear-79/)).",
-            "what_to_watch": "Whether the US and Iran respond to each other's statements, and an Eisenkot White House visit, which Axios reports has no date set ([Axios](https://www.axios.com/2026/12/10/eisenkot-trump-call-white-house-visit)).",
-            "competing_views": [
-              {
-                "who": "ING commodity strategists",
-                "view": "Said \"regional crude exports have so far remained largely unaffected\" by maritime attacks.",
-                "source": {
-                  "label": "Benzinga",
-                  "url": "https://www.benzinga.com/markets/commodities/26/12/64103020/oil-prices-slide-on-ample-supply-gdp-growth-fears-despite-tanker-attacks",
-                  "claim_type": "opinion",
-                  "date": "12 Dec 2026"
-                }
-              },
-              {
-                "who": "Priyanka Sachdeva, Phillip Nova",
-                "view": "Warned that recent political changes do not guarantee normal oil flows through Hormuz.",
-                "source": {
-                  "label": "Benzinga",
-                  "url": "https://www.benzinga.com/markets/commodities/26/12/64103020/oil-prices-slide-on-ample-supply-gdp-growth-fears-despite-tanker-attacks",
-                  "claim_type": "opinion",
-                  "date": "12 Dec 2026"
-                }
-              }
-            ],
-            "comparison": {
-              "title": "How open is Hormuz?",
-              "why_different": "Ship counts measure vessels crossing, and crude-volume figures measure barrels exported, so a few very large tankers can carry high volumes. The IEA figure is November against pre-war levels; Goldman's is a December estimate against 2025. AIS counts miss ships with transponders off. We do not reconcile them.",
-              "resolution": "explained",
-              "rows": [
-                {
-                  "source": "hormuz.now (AIS)",
-                  "url": "https://hormuz.now/",
-                  "figure": "14.3 crossings a day vs 84.8 pre-crisis (about 17%)",
-                  "measure": "AIS-visible commercial crossings, 7-day average",
-                  "timestamp": "12 Dec 2026, 20:12 UTC",
-                  "method": "AIS vessel tracking",
-                  "status": "independently reported"
-                },
-                {
-                  "source": "Straits Live (citing IMF PortWatch)",
-                  "url": "https://straits.live/briefs/2026-12-12",
-                  "figure": "2 transits on 6 Dec vs baseline of 85 a day",
-                  "measure": "Daily transits",
-                  "timestamp": "6 Dec 2026",
-                  "method": "IMF PortWatch satellite/AIS data",
-                  "status": "independently reported"
-                },
-                {
-                  "source": "IEA Oil Market Report",
-                  "url": "https://www.iea.org/reports/oil-market-report-december-2026",
-                  "figure": "17.8 mb/d, 28% below pre-war",
-                  "measure": "Gulf crude and product exports, November",
-                  "timestamp": "11 Dec 2026 report",
-                  "method": "Agency estimate",
-                  "status": "official claim"
-                },
-                {
-                  "source": "Goldman Sachs (via Benzinga)",
-                  "url": "https://www.benzinga.com/markets/commodities/26/12/64103020/oil-prices-slide-on-ample-supply-gdp-growth-fears-despite-tanker-attacks",
-                  "figure": "98% of 2025 levels",
-                  "measure": "Gulf crude exports, December",
-                  "timestamp": "12 Dec 2026",
-                  "method": "Bank estimate",
-                  "status": "estimate"
-                }
-              ]
-            },
-            "sources": [
-              {
-                "label": "Reuters via Devdiscourse: UKMTO tanker report",
-                "url": "https://www.devdiscourse.com/article/international/4020313-tanker-struck-by-unknown-projectile-near-strait-of-hormuz-ukmto-says",
-                "claim_type": "reporting",
-                "date": "12 Dec 2026",
-                "perspective": "global wire"
-              },
-              {
-                "label": "Dawn: IRGC mine claim (citing Press TV)",
-                "url": "https://www.dawn.com/news/2050774",
-                "claim_type": "official_statement",
-                "date": "12 Dec 2026",
-                "perspective": "Pakistani newspaper relaying Iranian state media"
-              },
-              {
-                "label": "The Financial District: Ghalibaf warning (citing Tasnim)",
-                "url": "https://www.thefinancialdistrict.com.ph/post/ghalibaf-warns-iran-could-disrupt-gulf-oil-exports-if-blockade-continues",
-                "claim_type": "official_statement",
-                "date": "11 Dec 2026",
-                "perspective": "Philippine business site relaying Iranian media"
-              },
-              {
-                "label": "PWStudies: Trump tells Axios no Iran decision before January",
-                "url": "https://pwstudies.org/en/18135/",
-                "claim_type": "reporting",
-                "date": "11 Dec 2026",
-                "perspective": "Iran-focused think tank"
-              },
-              {
-                "label": "Axios: Trump invites Eisenkot to White House",
-                "url": "https://www.axios.com/2026/12/10/eisenkot-trump-call-white-house-visit",
-                "claim_type": "reporting",
-                "date": "10 Dec 2026",
-                "perspective": "US news site"
-              },
-              {
-                "label": "Straits Live: Daily brief, 12 Dec",
-                "url": "https://straits.live/briefs/2026-12-12",
-                "claim_type": "reporting",
-                "date": "12 Dec 2026",
-                "perspective": "shipping monitor"
-              }
-            ]
-          },
-          {
-            "id": "us-funding-signed-1213",
-            "headline": "Trump signs stopgap funding most agencies to 19 March",
-            "takeaway": "The shutdown risk has passed until March, when Democrats will control both chambers.",
-            "tags": [
-              "US",
-              "Fiscal",
-              "Politics"
-            ],
-            "new_since_last_issue": "New: final Senate passage (82–14) on Friday night and Trump's signature on Saturday; Saturday's issue had only the procedural vote.",
-            "what_happened": "The Senate passed the House stopgap 82–14 on Friday night and Trump signed it on Saturday. It funds most agencies through 19 March and gives full-year funding to Veterans Affairs, military construction and the legislative branch ([PBS/AP](https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown); [CBS News](https://www.cbsnews.com/news/government-shutdown-senate-house/)). It contains no restrictions on Iran war funding and no extra Pentagon money ([Roll Call](https://www.rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown)). Trump said: \"There'll be no shutdown. We'll be talking about it next year.\" Senate Minority Leader Chuck Schumer called the bill \"the only way to prevent a devastating, avoidable government shutdown\" ([MS NOW](https://www.ms.now/news/senate-passes-deal-government-shutdown-punts-everything-else)).",
-            "why_it_matters": "US data releases this week, including PPI and retail sales, go ahead on schedule ([Market Sunrise](https://marketsunrise.com/stock-market-week-ahead/)). The bill sets up another spending debate before the 19 March deadline, when Democrats will control both chambers ([PBS/AP](https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown)). Senate Minority Leader Schumer said Democrats would move after 3 January to restrict Iran war funding ([Roll Call](https://www.rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown)).",
-            "what_to_watch": "Senator Tim Kaine has floated pairing the annual defence bill with new Iran limits ([Politico](https://www.politico.com/news/2026/12/11/congress-averts-shutdown-cr-01208039)).",
-            "sources": [
-              {
-                "label": "PBS/AP: Trump signs bill that keeps the government open",
-                "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown",
-                "claim_type": "reporting",
-                "date": "12 Dec 2026",
-                "perspective": "US wire"
-              },
-              {
-                "label": "CBS News: Shutdown averted as Trump signs bill",
-                "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
-                "claim_type": "reporting",
-                "date": "12 Dec 2026",
-                "perspective": "US broadcaster"
-              },
-              {
-                "label": "Roll Call: Trump signs funding extension",
-                "url": "https://www.rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown",
-                "claim_type": "reporting",
-                "date": "12 Dec 2026",
-                "perspective": "Capitol Hill trade press"
-              },
-              {
-                "label": "Fox Business: Week in review",
-                "url": "https://www.foxbusiness.com/economy/week-review-fed-hikes-rates-tesla-spacex-talks-collapse-shutdown-averted",
-                "claim_type": "reporting",
-                "date": "12 Dec 2026",
-                "perspective": "US business network"
-              },
-              {
-                "label": "MS NOW: Senate passes deal",
-                "url": "https://www.ms.now/news/senate-passes-deal-government-shutdown-punts-everything-else",
-                "claim_type": "reporting",
-                "date": "11 Dec 2026",
-                "perspective": "US cable news"
-              },
-              {
-                "label": "Politico: Congress approves 3-month funding patch",
-                "url": "https://www.politico.com/news/2026/12/11/congress-averts-shutdown-cr-01208039",
-                "claim_type": "reporting",
-                "date": "12 Dec 2026",
-                "perspective": "US political news"
-              }
-            ]
-          },
-          {
-            "id": "g20-trump-xi-1213",
-            "headline": "Trump to host Xi for dinner at Miami G20; no announcements expected",
-            "takeaway": "A senior US official expects the trade truce to be extended; no details have been released on how long.",
-            "tags": [
+              "G20",
               "US",
               "China",
-              "Trade",
-              "G20"
+              "Trade"
             ],
-            "new_since_last_issue": "New: the White House confirmed a Tuesday dinner and said no announcements are expected; a senior US official said the truce is likely to be extended.",
-            "what_happened": "Trump will host Xi Jinping for a small bilateral dinner on Tuesday evening (US time), and White House spokesperson Anna Kelly said \"we are not expecting any announcements\" ([SCMP](https://www.scmp.com/news/us/diplomacy/article/3377852/no-announcements-expected-trump-xi-miami-meeting-g20-white-house-says)). No details have been released on how long the truce would be extended. Senior US officials said a comprehensive trade agreement with Beijing was not feasible and that Washington is seeking a stable relationship. Trump is also expected to sign a trade deal with Vietnam and said talks with India are \"going fine\" ([AP](https://www.tricityrecordnm.com/articles/associated-press-new-mexico/at-g20-trump-is-expected-to-dine-with-xi-meet-with-erdogan-and-sign-a-trade-deal-with-vietnam/)).",
-            "why_it_matters": "The US–China tariff truce, which expires on 10 January, bears on China-exposed ASX miners and the Australian dollar. USTR Jamieson Greer has said an extension depends on rare earths ([Newsquawk](https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation)).",
-            "what_to_watch": "China's November activity data (Tue 1pm AEDT) and Trump's news conference on Tuesday (US time).",
-            "competing_views": [
-              {
-                "who": "Donald Trump",
-                "view": "Said on 10 December \"we will extend it and China will buy a lot more soybeans\".",
-                "source": {
-                  "label": "Newsquawk: Week in Focus",
-                  "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
-                  "claim_type": "official_statement",
-                  "date": "11 Dec 2026"
-                }
-              },
-              {
-                "who": "China's Commerce Ministry (MOFCOM)",
-                "view": "Has said it will retaliate against US legislation restricting chips and AI, and opposes the Section 301 investigation.",
-                "source": {
-                  "label": "Newsquawk: Week in Focus",
-                  "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
-                  "claim_type": "official_statement",
-                  "date": "11 Dec 2026"
-                }
-              },
-              {
-                "who": "Financial Times (reported US assessment)",
-                "view": "Reported that the US believes China is meeting only about two-thirds of its rare-earth commitments.",
-                "source": {
-                  "label": "Newsquawk: Week in Focus (citing FT)",
-                  "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
-                  "claim_type": "reporting",
-                  "date": "11 Dec 2026"
-                }
-              }
-            ],
+            "new_since_last_issue": "New: the summit opens Monday US time; CNN reports the Xi dinner is at Mar-a-Lago; Albanese has arrived.",
+            "what_happened": "G20 leaders meet at Trump National Doral on 14–15 December, US time. A senior US official said Trump's meeting with Xi Jinping will take place over dinner at Mar-a-Lago on Tuesday night, and US officials played down prospects of major breakthroughs on Iran or Ukraine ([CNN](https://www.cnn.com/2026/12/13/politics/trump-g20-leaders-host-doral)). South Africa was not invited; a White House official told Fox News Digital Trump's position is unchanged, and South Africa says it remains a full member ([Fox News](https://www.foxnews.com/politics/trumps-g20-guest-list-leaves-last-years-host-cold-ahead-trade-deadline)). Anthony Albanese arrived in Miami on Sunday morning AEDT; a formal bilateral with Trump is not expected ([AAP](https://aapnews.aap.com.au/news/ai-bosses-to-cop-warning-as-pm-touches-down-in-us)).",
+            "why_it_matters": "China is Australia's largest export market. The Busan trade truce expires on 10 January; Trump said \"we will extend it\", while US Trade Representative Greer has said an extension depends on rare earths ([Newsquawk](https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation)).",
+            "what_to_watch": "Any statement after the Trump–Xi dinner (Wednesday AEDT) and the leaders' communiqué.",
             "sources": [
               {
-                "label": "SCMP: No announcements expected from Trump–Xi dinner",
-                "url": "https://www.scmp.com/news/us/diplomacy/article/3377852/no-announcements-expected-trump-xi-miami-meeting-g20-white-house-says",
+                "label": "CNN: Trump prepares to host G20",
+                "url": "https://www.cnn.com/2026/12/13/politics/trump-g20-leaders-host-doral",
                 "claim_type": "reporting",
                 "date": "13 Dec 2026",
-                "perspective": "Hong Kong newspaper"
+                "perspective": "US cable network"
               },
               {
-                "label": "AP: At G20, Trump to dine with Xi, sign Vietnam deal",
-                "url": "https://www.tricityrecordnm.com/articles/associated-press-new-mexico/at-g20-trump-is-expected-to-dine-with-xi-meet-with-erdogan-and-sign-a-trade-deal-with-vietnam/",
+                "label": "Fox News: South Africa not invited to G20",
+                "url": "https://www.foxnews.com/politics/trumps-g20-guest-list-leaves-last-years-host-cold-ahead-trade-deadline",
                 "claim_type": "reporting",
-                "date": "12 Dec 2026",
-                "perspective": "US wire"
+                "date": "13 Dec 2026",
+                "perspective": "US cable network"
               },
               {
-                "label": "Newsquawk: Week in Focus",
+                "label": "AAP: PM arrives in Miami",
+                "url": "https://aapnews.aap.com.au/news/ai-bosses-to-cop-warning-as-pm-touches-down-in-us",
+                "claim_type": "reporting",
+                "date": "13 Dec 2026",
+                "perspective": "Australian newswire"
+              },
+              {
+                "label": "Newsquawk: Trump–Xi preview",
+                "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
+                "claim_type": "reporting",
+                "date": "11 Dec 2026",
+                "perspective": "market news service"
+              }
+            ]
+          },
+          {
+            "id": "china-activity-1214",
+            "headline": "China's November activity data due Tuesday after October misses",
+            "takeaway": "October retail sales, industrial output and investment all came in below expectations.",
+            "tags": [
+              "China",
+              "Data",
+              "Iron ore"
+            ],
+            "new_since_last_issue": "New card: Sunday's issue listed the release only in the calendar; adds November PMI, exports and Work Conference detail.",
+            "what_happened": "In October, China's retail sales rose 0.4% y/y (expected 0.8%), industrial production rose 4.8% (expected 5.3%) and fixed-asset investment fell 8.1% year-to-date. November's official manufacturing PMI was 49.4, still below 50, and exports rose 30.2% y/y. The Central Economic Work Conference called for reserve-requirement and interest-rate cuts next year ([Newsquawk](https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation)).",
+            "why_it_matters": "Chinese industrial output and investment drive demand for Australian iron ore and other resources. Iron ore prices are unavailable on our dashboard.",
+            "what_to_watch": "November activity data on Tuesday (time not confirmed).",
+            "sources": [
+              {
+                "label": "Newsquawk: China activity preview",
                 "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
                 "claim_type": "reporting",
                 "date": "11 Dec 2026",
@@ -1237,32 +997,22 @@
     "rates": {
       "rba": {
         "status": "available",
-        "summary": "Cash rate 4.85%. At the 11 December close, ASX 30-day interbank futures priced a 93% chance of a hold (7% cut) on 9 February and about 4.30% by December 2027 (−55 bp), with a cut fully priced by August, according to RBA Watch.",
-        "as_of": "11 Dec 2026, ASX close (RBA Watch, read 13 Dec)",
+        "summary": "Cash rate 4.85%. ASX 30-day interbank futures priced a 7% chance of a cut on 9 February at the 11 December close and 4% at 8:04am AEDT on 14 December, with about 4.30% by December 2027 and a cut fully priced by August 2027, according to RBA Watch.",
+        "as_of": "14 Dec 2026, 8:04am AEDT (RBA Watch; 7% at 11 Dec close)",
         "source": {
           "label": "RBA Watch: Interest rate forecast (ASX 30-day interbank futures)",
           "url": "https://rbawatch.com/interest-rate-forecast",
           "claim_type": "measurement",
-          "date": "11 Dec 2026",
+          "date": "14 Dec 2026",
           "perspective": "market pricing tracker"
         },
         "forecasts": [
           {
             "who": "Westpac",
-            "view": "Expects the cash rate to stay at 4.85% until August 2027.",
+            "view": "Expects the cash rate to stay at 4.85% until August 2027; a faster fall in employment would strengthen the case for earlier easing.",
             "source": {
-              "label": "Newsquawk: Week in Focus",
+              "label": "Newsquawk Week in Focus",
               "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
-              "claim_type": "forecast",
-              "date": "11 Dec 2026"
-            }
-          },
-          {
-            "who": "UBS",
-            "view": "Three 25 bp cuts from August 2027, to 4.10% by early 2028.",
-            "source": {
-              "label": "The Bull: UBS 2027 outlook",
-              "url": "https://thebull.com.au/news/what-to-expect-from-the-asx-200-next-year/",
               "claim_type": "forecast",
               "date": "11 Dec 2026"
             }
@@ -1271,33 +1021,23 @@
       },
       "fed": {
         "status": "available",
-        "summary": "CME FedWatch showed an 80.4% chance of a quarter-point hike in January after Thursday's CPI (Barron's, 10 Dec). Newsquawk said money markets priced 65 bp of tightening through September 2027 (11 Dec). These are different measures taken at different times, so we do not combine them; we found no named, dated reading after Friday's Fed remarks.",
-        "as_of": "10–11 Dec 2026",
+        "summary": "Money markets priced around a 70% chance of a January hike and two full 25 bp hikes in 2027, according to Newsquawk (11 Dec); CME FedWatch showed 80% on 10 Dec (WSJ). Different days and services, not combined. We found no named, dated reading after Friday's US close.",
+        "as_of": "11 Dec 2026 (Newsquawk)",
         "source": {
-          "label": "Barron's: CPI reinforces January rate-hike odds (CME FedWatch)",
-          "url": "https://www.barrons.com/livecoverage/stock-market-news-today-121026/card/cpi-reinforces-january-rate-hike-odds-jckpXl2NZWHoaQouYcmV",
+          "label": "Newsquawk: Week in Focus 14–18 Dec",
+          "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
           "claim_type": "reporting",
-          "date": "10 Dec 2026",
-          "perspective": "US financial weekly"
+          "date": "11 Dec 2026",
+          "perspective": "market news service"
         },
         "forecasts": [
           {
-            "who": "Franklin Templeton Institute (Jeff Schulze)",
-            "view": "Says a January hike is still the most likely outcome.",
+            "who": "FOMC median projection",
+            "view": "Fed funds at 4.625% at end-2027, implying two more 25 bp hikes; 9 of 18 officials see 50 bp of hikes in 2027 and 8 see 75 bp.",
             "source": {
-              "label": "Barron's",
-              "url": "https://www.barrons.com/livecoverage/stock-market-news-today-121026/card/cpi-reinforces-january-rate-hike-odds-jckpXl2NZWHoaQouYcmV",
-              "claim_type": "forecast",
-              "date": "10 Dec 2026"
-            }
-          },
-          {
-            "who": "Newsquawk (market pricing)",
-            "view": "65 bp of Fed tightening priced through September 2027, up from 60 bp before CPI.",
-            "source": {
-              "label": "Newsquawk: Week in Focus",
+              "label": "Newsquawk Week in Focus",
               "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
-              "claim_type": "reporting",
+              "claim_type": "official_statement",
               "date": "11 Dec 2026"
             }
           }
@@ -1306,52 +1046,127 @@
     },
     "calendar": [
       {
-        "when": "Tue 15 Dec, about 8am AEDT (after Monday's US close)",
-        "event": "Oracle fiscal Q2 results",
-        "country": "US",
-        "importance": "high",
+        "when": "Mon 14 Dec, morning AEDT (time not confirmed)",
+        "event": "CBA monthly wage and labour data",
+        "country": "AU",
+        "importance": "medium",
         "source": {
-          "label": "Market Sunrise: Week ahead",
-          "url": "https://marketsunrise.com/stock-market-week-ahead/",
+          "label": "ABC markets blog",
+          "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624",
           "claim_type": "reporting",
-          "date": "12 Dec 2026"
+          "date": "14 Dec 2026"
         }
       },
       {
-        "when": "Tue 15 Dec, 1:00pm AEDT",
-        "event": "China activity data (Nov): retail sales, industrial production, fixed-asset investment",
-        "country": "CN",
-        "importance": "high",
-        "prior": "Retail sales +0.4% y/y, industrial production +4.8% y/y (Oct)",
+        "when": "Mon 14 Dec, 10:00am AEDT",
+        "event": "US stock-index futures reopen",
+        "country": "US",
+        "importance": "medium",
         "source": {
-          "label": "Newsquawk: Week in Focus",
+          "label": "Market Sunrise",
+          "url": "https://marketsunrise.com/editions/2026-12-13/",
+          "claim_type": "reporting",
+          "date": "13 Dec 2026"
+        }
+      },
+      {
+        "when": "Mon 14 Dec, European/US time (Mon night or Tue AEDT; time not confirmed)",
+        "event": "OPEC monthly oil market report (Dec)",
+        "country": "Global",
+        "importance": "medium",
+        "source": {
+          "label": "Newsquawk Week in Focus",
           "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
           "claim_type": "reporting",
           "date": "11 Dec 2026"
         }
       },
       {
-        "when": "Wed 16 Dec AEDT (Tue evening in Miami), time not confirmed",
-        "event": "Trump–Xi bilateral dinner at the G20",
-        "country": "Global",
+        "when": "Tue 15 Dec AEDT (Mon 14 Dec in Florida; time not confirmed)",
+        "event": "G20 leaders' summit opens at Doral (runs 14–15 Dec US time); Trump hosts leaders' dinner at Mar-a-Lago Monday evening",
+        "country": "US",
         "importance": "high",
         "source": {
-          "label": "SCMP",
-          "url": "https://www.scmp.com/news/us/diplomacy/article/3377852/no-announcements-expected-trump-xi-miami-meeting-g20-white-house-says",
+          "label": "CNN",
+          "url": "https://www.cnn.com/2026/12/13/politics/trump-g20-leaders-host-doral",
           "claim_type": "reporting",
           "date": "13 Dec 2026"
+        }
+      },
+      {
+        "when": "Tue 15 Dec, about 8:00am AEDT (after Monday's US close)",
+        "event": "Oracle fiscal Q2 results",
+        "country": "US",
+        "importance": "high",
+        "consensus": "Revenue about US$21.3bn; EPS US$1.89",
+        "consensus_source": "Financial Modeling Prep (via Market Sunrise)",
+        "source": {
+          "label": "Market Sunrise",
+          "url": "https://marketsunrise.com/editions/2026-12-13/",
+          "claim_type": "reporting",
+          "date": "13 Dec 2026"
+        }
+      },
+      {
+        "when": "Tue 15 Dec (time not confirmed)",
+        "event": "Australian flash PMI (Dec)",
+        "country": "AU",
+        "importance": "medium",
+        "source": {
+          "label": "Newsquawk Week in Focus",
+          "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
+          "claim_type": "reporting",
+          "date": "11 Dec 2026"
+        }
+      },
+      {
+        "when": "Tue 15 Dec (time not confirmed)",
+        "event": "Westpac–Melbourne Institute consumer sentiment (Dec)",
+        "country": "AU",
+        "importance": "medium",
+        "source": {
+          "label": "ABC markets blog",
+          "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624",
+          "claim_type": "reporting",
+          "date": "14 Dec 2026"
+        }
+      },
+      {
+        "when": "Tue 15 Dec (time not confirmed)",
+        "event": "China activity data (Nov) - retail sales, industrial production, fixed-asset investment",
+        "country": "CN",
+        "importance": "high",
+        "prior": "Retail sales +0.4% y/y; industrial production +4.8% y/y; FAI −8.1% YTD (Oct)",
+        "source": {
+          "label": "Newsquawk Week in Focus",
+          "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
+          "claim_type": "reporting",
+          "date": "11 Dec 2026"
         }
       },
       {
         "when": "Wed 16 Dec, 12:30am AEDT",
         "event": "US producer prices (Nov)",
         "country": "US",
-        "importance": "medium",
+        "importance": "high",
+        "prior": "+6.5% y/y; +0.3% m/m (Oct)",
         "source": {
-          "label": "Kabutan: Key market events next week (JST)",
-          "url": "https://en.kabutan.com/jp/news/n202612111036",
+          "label": "Newsquawk Week in Focus",
+          "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
           "claim_type": "reporting",
           "date": "11 Dec 2026"
+        }
+      },
+      {
+        "when": "Wed 16 Dec AEDT (Tue night in Florida; time not confirmed)",
+        "event": "Trump–Xi dinner meeting at Mar-a-Lago",
+        "country": "US/CN",
+        "importance": "high",
+        "source": {
+          "label": "CNN",
+          "url": "https://www.cnn.com/2026/12/13/politics/trump-g20-leaders-host-doral",
+          "claim_type": "reporting",
+          "date": "13 Dec 2026"
         }
       },
       {
@@ -1360,11 +1175,13 @@
         "country": "US",
         "importance": "high",
         "prior": "+0.2% m/m (Oct)",
+        "consensus": "0.0% m/m",
+        "consensus_source": "Trading Economics (via Market Sunrise)",
         "source": {
-          "label": "Newsquawk: Week in Focus",
-          "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
+          "label": "Market Sunrise",
+          "url": "https://marketsunrise.com/editions/2026-12-13/",
           "claim_type": "reporting",
-          "date": "11 Dec 2026"
+          "date": "13 Dec 2026"
         }
       },
       {
@@ -1372,11 +1189,11 @@
         "event": "Australian labour force (Nov)",
         "country": "AU",
         "importance": "high",
-        "prior": "Unemployment 4.9%; employment −43.5k (Oct)",
+        "prior": "Employment −43.5k; unemployment 4.9% (Oct)",
         "consensus": "+20k jobs; unemployment 4.9%",
-        "consensus_source": "Newsquawk survey median",
+        "consensus_source": "Newsquawk survey median (Westpac +35k)",
         "source": {
-          "label": "Newsquawk: Week in Focus",
+          "label": "Newsquawk Week in Focus",
           "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
           "claim_type": "reporting",
           "date": "11 Dec 2026"
@@ -1387,49 +1204,56 @@
         "event": "Bank of England policy decision",
         "country": "UK",
         "importance": "high",
-        "prior": "Bank Rate 4.00%",
+        "prior": "Bank Rate 4%",
+        "consensus": "Split between a hold at 4% and a rise (Market Sunrise); the ABC says a 25 bp rise is expected",
+        "consensus_source": "Market Sunrise; ABC markets blog",
         "source": {
-          "label": "Kabutan: Key market events next week (JST)",
-          "url": "https://en.kabutan.com/jp/news/n202612111036",
+          "label": "Market Sunrise",
+          "url": "https://marketsunrise.com/editions/2026-12-13/",
           "claim_type": "reporting",
-          "date": "11 Dec 2026"
+          "date": "13 Dec 2026"
         }
       },
       {
         "when": "Fri 18 Dec, 12:15am AEDT",
-        "event": "ECB policy decision (Lagarde press conference 12:45am)",
+        "event": "ECB policy decision",
         "country": "EZ",
         "importance": "high",
+        "consensus": "Deposit rate up 25 bp to 2.75% (every economist polled)",
+        "consensus_source": "Reuters poll (via Market Sunrise)",
         "source": {
-          "label": "Kabutan: Key market events next week (JST)",
-          "url": "https://en.kabutan.com/jp/news/n202612111036",
+          "label": "Market Sunrise",
+          "url": "https://marketsunrise.com/editions/2026-12-13/",
           "claim_type": "reporting",
-          "date": "11 Dec 2026"
+          "date": "13 Dec 2026"
         }
       },
       {
-        "when": "Fri 18 Dec, time not confirmed",
+        "when": "Fri 18 Dec, about 8:00am AEDT (after Thursday's US close)",
+        "event": "Micron quarterly results",
+        "country": "US",
+        "importance": "high",
+        "consensus": "Revenue about US$61.8bn",
+        "consensus_source": "Benzinga (via Market Sunrise)",
+        "source": {
+          "label": "Market Sunrise",
+          "url": "https://marketsunrise.com/editions/2026-12-13/",
+          "claim_type": "reporting",
+          "date": "13 Dec 2026"
+        }
+      },
+      {
+        "when": "Fri 18 Dec (time not confirmed)",
         "event": "Bank of Japan policy decision",
         "country": "JP",
         "importance": "high",
-        "prior": "Policy rate 1.25%",
+        "consensus": "Rise to 1.5% (all 70 economists polled)",
+        "consensus_source": "Reuters poll (via Market Sunrise)",
         "source": {
-          "label": "Newsquawk: Week in Focus",
-          "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
+          "label": "Market Sunrise",
+          "url": "https://marketsunrise.com/editions/2026-12-13/",
           "claim_type": "reporting",
-          "date": "11 Dec 2026"
-        }
-      },
-      {
-        "when": "Fri 18 Dec, about 8am AEDT (after Thursday's US close)",
-        "event": "Micron results",
-        "country": "US",
-        "importance": "high",
-        "source": {
-          "label": "Market Sunrise: Week ahead",
-          "url": "https://marketsunrise.com/stock-market-week-ahead/",
-          "claim_type": "reporting",
-          "date": "12 Dec 2026"
+          "date": "13 Dec 2026"
         }
       }
     ]
