@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "type": "ai",
-  "date": "2026-12-19",
-  "generated_at_utc": "2026-12-18T21:36:30Z",
-  "title": "Daily AI report · Saturday 19 Dec 2026",
+  "date": "2026-12-20",
+  "generated_at_utc": "2026-12-19T21:34:29Z",
+  "title": "Daily AI report · Sunday 20 Dec 2026",
   "top_stories": [
     {
       "section_id": "models",
-      "card_id": "gpt-live-1-2",
-      "headline": "OpenAI ships GPT-Live-1.2 with full-duplex live video in the API and ChatGPT"
+      "card_id": "meta-muse-glimmer-1-5",
+      "headline": "Meta releases Muse Glimmer 1.5, a 30B local multimodal coding and agent model"
     },
     {
-      "section_id": "models",
-      "card_id": "gemini-helium",
-      "headline": "Google launches Gemini Helium: 40%+ fewer output tokens for high-volume and subagent workloads"
+      "section_id": "evals",
+      "card_id": "anthropic-ai-research-safeguards",
+      "headline": "Anthropic expands AI R&D safeguards to block LLM pretraining work on future Opus models"
     },
     {
-      "section_id": "industry",
-      "card_id": "bis-macklem-ai-financial-stability",
-      "headline": "Bank of Canada Governor and global watchdogs warn off-balance-sheet AI debt is growing fast"
+      "section_id": "frameworks",
+      "card_id": "mcp-python-sdk-2-4",
+      "headline": "MCP Python SDK 2.4.0 ships batteries-included OAuth client, provisional Agent Skills and middleware"
     }
   ],
   "sections": [
@@ -27,102 +27,105 @@
       "name": "Coding Agents",
       "cards": [
         {
-          "id": "copilot-cli-1-0-129",
-          "headline": "Follow-up: GitHub Copilot CLI 1.0.129 goes stable with saved folder access and workspace MCP configs",
-          "takeaway": "Stable release adds persistent directory permissions, trusted-workspace skills and MCP configs, and an account-switch sandbox fix.",
+          "id": "claude-code-2-1-353",
+          "headline": "Claude Code 2.1.353 makes MCP server Skills GA and adds multi-turn JSON output for headless runs",
+          "takeaway": "Skills served from Model Context Protocol servers are now generally available, and headless JSON mode captures earlier background-turn answers.",
           "tags": [
-            "Copilot CLI",
-            "Permissions",
-            "Sandboxing"
-          ],
-          "sources": [
-            "GitHub release"
-          ],
-          "verdict": "Worth trying",
-          "what_changed": "Released 19 Dec (Sydney, 18 Dec UTC), promoting yesterday's pre-release to stable. New since the pre-release note: save folder access across sessions in a repository with /add-dir <dir> --save (manage with /list-dirs and /remove-dir); load project skills from .copilot/skills/ and Model Context Protocol (MCP) servers from .copilot/mcp-config.json in trusted workspaces; fix account switching so sandbox settings and --no-sandbox warnings no longer inherit the previous account's policy; and remove the eMudhra emSign Root CA - G1 certificate from the built-in Node.js trust store. Keeps the change disabling built-in Computer Use by default when MCP sandboxing is enabled, with sandbox.computerUseBypass to opt in.",
-          "why_it_matters": "Account-switch sandbox bleed and per-workspace MCP configs are concrete governance details to check when reviewing coding-agent rollouts across enterprise and personal accounts.",
-          "caveats": "Project skills and MCP configs load only in trusted workspaces; opting into sandbox.computerUseBypass runs Computer Use unsandboxed.",
-          "how_to_try": "Update Copilot CLI to 1.0.129, run /add-dir <path> --save in a test repo, then verify /list-dirs and /remove-dir revoke access cleanly.",
-          "links": [
-            {
-              "label": "GitHub release v1.0.129",
-              "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.129"
-            }
-          ]
-        },
-        {
-          "id": "opencode-2-6-4",
-          "headline": "OpenCode 2.6.4 restores a consolidated sessions sidebar and widens Web browser support",
-          "takeaway": "OpenCode Web now runs on Safari and iOS 17.4+, Firefox 112+, and Chrome or Edge 114+, with a unified desktop model picker.",
-          "tags": [
-            "OpenCode",
-            "Web UI",
-            "Sessions"
-          ],
-          "sources": [
-            "GitHub release"
-          ],
-          "verdict": "Worth trying",
-          "what_changed": "Released 18 Dec (Sydney). Brings back a consolidated sessions sidebar as an alternative to top tabs, with optional grouping by project, shared sections, or session status (Unread, Running, Recent). Broadens OpenCode Web browser compatibility to Safari and iOS 17.4+, Firefox 112+, and Chrome/Edge 114+, with unsupported-browser notices localised across 62 locales. Desktop now opens Favorites, Recent, and the model catalog together in a unified model picker by default.",
-          "why_it_matters": "Better iOS Safari support makes checking long-running coding sessions from a phone practical, and optional status grouping helps track parallel agent runs.",
-          "caveats": "Follows yesterday''s 2.6.0 desktop rewrite; teams standardising on OpenCode should verify plugin and gateway behaviour on 2.6.4 before upgrading widely.",
-          "how_to_try": "Upgrade OpenCode to 2.6.4 and toggle between top Tabs and the consolidated Sessions sidebar in Desktop or Web.",
-          "links": [
-            {
-              "label": "GitHub release v2.6.4",
-              "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.4"
-            }
-          ]
-        },
-        {
-          "id": "openhands-1-56",
-          "headline": "OpenHands 1.56.0 adds per-run budgets to Canvas prompt automations",
-          "takeaway": "Teams running scheduled or triggered OpenHands Canvas automations can now cap spend per run.",
-          "tags": [
-            "OpenHands",
-            "Budgets",
-            "Automations"
-          ],
-          "sources": [
-            "GitHub release"
-          ],
-          "verdict": "Worth trying",
-          "what_changed": "Released 19 Dec (Sydney, 18 Dec UTC). Adds per-run budgets to prompt automations in Canvas (PR #20437) and enables tag editing for Cloud conversations in the conversation panel (PR #20622). Also allows user reactions without an experimental feature flag.",
-          "why_it_matters": "Hard per-run budget caps on autonomous coding workflows are a basic operational-risk control you can require when validating automated agent pipelines at a bank.",
-          "caveats": "The release notes are brief and do not detail whether budget enforcement hard-stops mid-tool-call or after the current step completes.",
-          "how_to_try": "Upgrade OpenHands to v1.56.0 and configure a low per-run budget on a test Canvas prompt automation to confirm how it halts on breach.",
-          "links": [
-            {
-              "label": "GitHub release v1.56.0",
-              "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.56.0"
-            }
-          ]
-        },
-        {
-          "id": "kilo-code-7-10-mcp-policy",
-          "headline": "Kilo Code 7.10.0 tightens SSO org switching; JetBrains RC enforces org MCP policy in code mode",
-          "takeaway": "Better enterprise sign-in across CLI, TUI and VS Code, while a JetBrains release candidate closes a scripted-MCP policy gap.",
-          "tags": [
-            "Kilo Code",
+            "Claude Code",
             "MCP",
-            "Enterprise auth"
+            "CLI"
           ],
           "sources": [
-            "GitHub release"
+            "Changelog",
+            "X"
           ],
-          "verdict": "Monitor only",
-          "what_changed": "Released 18–19 Dec (Sydney). Kilo Code v7.10.0 (wrapping VS Code 7.9.3 patch changes) preserves imported cloud session history when continuing a session and improves account sign-in and organisation switching across command-line interface (CLI), terminal user interface (TUI), and Visual Studio Code (VS Code) with device-code challenges, browser reopen/cancel controls, and locked organisation-only single sign-on (SSO) support. Separately, JetBrains release candidate v7.2.1-rc.19 enforces organisation-managed Model Context Protocol (MCP) policy per call inside experimental code mode instead of refusing all scripts, and adds Demonstrating Proof-of-Possession (DPoP) nonce retry.",
-          "why_it_matters": "Enforcing organisation MCP policies per call inside scripted code mode is a useful benchmark for how coding agents should govern programmatic tool execution.",
-          "caveats": "The per-call MCP policy enforcement is currently in a JetBrains pre-release (v7.2.1-rc.19), not yet in a stable release.",
-          "how_to_try": "If you test Kilo Code in JetBrains, try v7.2.1-rc.19 with an organisation MCP policy in experimental code mode and confirm disallowed calls are blocked per call.",
+          "verdict": "Worth trying",
+          "what_changed": "Claude Code 2.1.353 promotes Skills from Model Context Protocol (MCP) servers to general availability (GA), adds an earlier_results field to claude -p --output-format json when background work triggers a new turn, and introduces ctrl+x d to deny a blocked site or command and move on. It also adds fullscreen image thumbnails in Ghostty and kitty, link-address hover tooltips in fullscreen, and hand pointers over buttons and links in Ghostty, kitty and foot (all excluding third-party providers), flags org-disabled Claude in Chrome policies and Windows-style sandbox paths in claude doctor, and adds Bedrock retirement warnings for Claude Opus 4.1 (January 8, 2027). The companion Claude Agent SDK for TypeScript 0.3.353 adds openBlockers to TaskUpdate results, exposes subagent tool_use_result, and fixes HTTP MCP calls when notification streams drop.",
+          "why_it_matters": "For headless evaluation harnesses and continuous integration (CI) validation pipelines built around Claude Code, earlier_results removes a blind spot when background sub-tasks complete across turns, while GA MCP Skills lets teams distribute bank-approved coding workflows from a central MCP server.",
+          "caveats": "Fullscreen image thumbnails, tooltips and hand pointers are disabled on third-party model providers such as Bedrock and Vertex.",
+          "how_to_try": "Run claude update to reach 2.1.353, connect an internal MCP server that exposes a Skill, and run a multi-step claude -p --output-format json check to inspect earlier_results.",
           "links": [
             {
-              "label": "GitHub release v7.10.0",
-              "url": "https://github.com/Kilo-Org/kilocode/releases/tag/v7.10.0"
+              "label": "Claude Code v2.1.353 release notes",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
             },
             {
-              "label": "GitHub pre-release jetbrains/v7.2.1-rc.19",
-              "url": "https://github.com/Kilo-Org/kilocode/releases/tag/jetbrains/v7.2.1-rc.19"
+              "label": "Claude Agent SDK (TS) v0.3.353",
+              "url": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.353"
+            }
+          ]
+        },
+        {
+          "id": "t3-code-0-1-17",
+          "headline": "T3 Code 0.1.17 adds beta Broadcast mode to mask secrets, pasted API-key chips and voice notes",
+          "takeaway": "A major 240-contributor release adds screen-share redaction, automatic API-key chip review before sending, and per-repo GitHub account switching.",
+          "tags": [
+            "Coding Agents",
+            "Security",
+            "Open Source"
+          ],
+          "sources": [
+            "Changelog",
+            "X"
+          ],
+          "verdict": "Worth trying",
+          "what_changed": "T3 Code 0.1.17 ships 2,562 changes from 240 contributors, adding Broadcast mode (beta) to mask sensitive data while screen-sharing, pasted API-key detection that surfaces keys as chips to secure before sending, per-owner or per-repository GitHub account selection, terminal browser links that open remote dev servers inside the thread browser, voice notes in the composer, /fork from the last agent reply, and cross-machine moving of No project threads.",
+          "why_it_matters": "Pre-send API-key detection and screen-share masking are practical guardrails for live engineering demos and validation reviews where accidental credential leaks are a recurring bank risk.",
+          "caveats": "Broadcast mode is labelled beta and should not replace enterprise data-loss prevention (DLP) controls or scrubbed test fixtures.",
+          "how_to_try": "Download v0.1.17 from the pingdotgg/t3code GitHub releases page, enable Broadcast mode in settings, and paste a dummy token to test the key-chip review flow.",
+          "links": [
+            {
+              "label": "T3 Code v0.1.17 release notes",
+              "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.17"
+            }
+          ]
+        },
+        {
+          "id": "openai-skydive-windows",
+          "headline": "Follow-up: OpenAI brings Skydive desktop computer-use agent to Windows",
+          "takeaway": "OpenAI's real-time desktop computer-use interface is now available in the ChatGPT desktop app for Windows after launching on macOS earlier in the week.",
+          "tags": [
+            "Computer Use",
+            "OpenAI",
+            "Desktop Agents"
+          ],
+          "sources": [
+            "Blog",
+            "X"
+          ],
+          "verdict": "Worth trying",
+          "what_changed": "In a December 18 update to its December 14 launch post, OpenAI shipped Skydive inside the ChatGPT desktop app for Windows. Skydive views the screen and clicks, types and navigates across desktop apps via voice or text at speeds OpenAI says are over 10x faster than ChatGPT's earlier computer-use capability, letting users watch and steer actions in real time.",
+          "why_it_matters": "Most enterprise banking desktops run Windows; Skydive's Windows release makes it easier to benchmark fast graphical user interface (GUI)-level computer-use agents against browser-only or API-first agent architectures.",
+          "caveats": "Speed figures (over 10x faster) are vendor-reported by OpenAI, and desktop-wide GUI agents carry high privilege and auditability risks on corporate workstations.",
+          "how_to_try": "Update the ChatGPT desktop app on a personal or sandboxed Windows machine and test a read-only desktop task while observing every click and keystroke live.",
+          "links": [
+            {
+              "label": "Meet Skydive (OpenAI)",
+              "url": "https://openai.com/index/meet-skydive/"
+            }
+          ]
+        },
+        {
+          "id": "openhands-1-57",
+          "headline": "Follow-up: OpenHands 1.57.0 adds a Factories Overview page with run totals and merged PR metrics",
+          "takeaway": "Extends yesterday's Canvas budget controls with a persistent Factories Overview dashboard tracking automated run counts and merged pull requests.",
+          "tags": [
+            "OpenHands",
+            "Automation",
+            "Metrics"
+          ],
+          "sources": [
+            "Changelog"
+          ],
+          "verdict": "Monitor only",
+          "what_changed": "OpenHands 1.57.0 builds on 1.56.0's Canvas per-run budgets by adding a Factories Overview page with run totals, a merged pull requests (PRs) metric card, and saved Overview layout persistence in the automation service, alongside component bumps to agent-server 1.73.1, automation 2.1.0 and extensions 0.46.0.",
+          "why_it_matters": "Useful reference for how open-source coding-agent orchestrators expose operational metrics (runs vs merged PRs) that validation teams need when auditing autonomous engineering throughput.",
+          "caveats": "Incremental dashboard update; merged PR counts alone do not capture revert rates, defect escapes or review overhead.",
+          "how_to_try": "Upgrade a self-hosted OpenHands Factories deployment to v1.57.0 and open the new Factories Overview page to inspect run totals and merged PR cards.",
+          "links": [
+            {
+              "label": "OpenHands v1.57.0 release notes",
+              "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0"
             }
           ]
         }
@@ -133,104 +136,102 @@
       "name": "AI Evals, Safety & Governance",
       "cards": [
         {
-          "id": "arize-phoenix-23-1",
-          "headline": "Arize Phoenix 23.1.0 adds Google Gemini Decisions API evals and opt-in REST project costs",
-          "takeaway": "Phoenix evals now support gemini-decision-1, alongside OpenAPI webhook schemas and project cost queries.",
+          "id": "anthropic-ai-research-safeguards",
+          "headline": "Anthropic expands AI R&D safeguards to block LLM pretraining work on future Opus models",
+          "takeaway": "Anthropic will block LLM pretraining research on its next Opus model and disclosed training changes since Claude Fable 5.2 to cap public models' AI R&D gains.",
           "tags": [
-            "Arize Phoenix",
-            "Evals",
-            "Cost tracking"
+            "Safety",
+            "Governance",
+            "Anthropic"
           ],
           "sources": [
-            "GitHub release"
-          ],
-          "verdict": "Worth trying",
-          "what_changed": "Released 19 Dec (Sydney, 18 Dec UTC). Adds support for Google's Gemini Decisions application programming interface (API) (gemini-decision-1) inside Phoenix evals, exposes opt-in project costs on existing Representational State Transfer (REST) routes, defines webhook event schemas in OpenAPI, and requires a bounded first limit on every GraphQL connection field.",
-          "why_it_matters": "Plugging a dedicated probability-output decision model directly into an open-source eval stack gives you a faster, cheaper judge option to test against standard large language model (LLM) judges, while REST cost fields help track validation spend.",
-          "caveats": "Supports gemini-decision-1 in this release; check whether gemini-decision-2 (announced 17 Dec) requires an update or custom model string.",
-          "links": [
-            {
-              "label": "GitHub release arize-phoenix-v23.1.0",
-              "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.1.0"
-            }
-          ]
-        },
-        {
-          "id": "comet-opik-2-5-7",
-          "headline": "Comet Opik 2.5.7 adds baseline-comparison experiment scoring and serves an MCP server",
-          "takeaway": "Open-source Opik can now score experiments directly against a baseline run and expose an MCP server.",
-          "tags": [
-            "Opik",
-            "Evals",
-            "MCP"
-          ],
-          "sources": [
-            "GitHub release"
-          ],
-          "verdict": "Worth trying",
-          "what_changed": "Released 19 Dec (Sydney, 18 Dec UTC). Adds a software development kit (SDK) scorer that compares an experiment directly against a baseline run, serves the Model Context Protocol (MCP) server from open-source Opik, and applies read timeouts to custom large language model (LLM) judge calls. Also fixes dataset version item updates, generator tracking in traced functions, and preserving attachments on partial trace or span updates.",
-          "why_it_matters": "Baseline-comparison scoring maps directly to regression validation when a bank team swaps prompts or models, and an open-source MCP server lets coding agents query eval traces directly.",
-          "caveats": "Patch-level release bundled with several backend fixes; check upgrade notes before deploying to a shared self-hosted instance.",
-          "links": [
-            {
-              "label": "GitHub release 2.5.7",
-              "url": "https://github.com/comet-ml/opik/releases/tag/2.5.7"
-            }
-          ]
-        },
-        {
-          "id": "decide-voice-benchmark",
-          "headline": "DECIDE Benchmark: evaluating audio-level decisions in banking and healthcare voice AI calls",
-          "takeaway": "Tests whether voice call agents catch prosodic and acoustic cues that text-only transcription pipelines drop.",
-          "tags": [
-            "Voice AI",
-            "Benchmarks",
-            "Banking"
-          ],
-          "sources": [
-            "arXiv",
-            "GitHub"
+            "Blog",
+            "X"
           ],
           "verdict": "Worth reading",
-          "what_changed": "Published 17 Dec on arXiv by Tazo Labs, with code on GitHub. Introduces the Decision Evaluation in Calls (DECIDE) benchmark for customer-facing voice artificial intelligence (AI) systems in banking, finance, and healthcare. Focuses on the gap between cascaded automatic speech recognition (ASR) pipelines—which transcribe speech to text and lose prosodic and acoustic cues—and full large audio language models (LALMs), which handle audio directly at higher cost and latency.",
-          "why_it_matters": "As voice agents move into bank call centres—especially with new live audio-video models shipping this week—having a call-decision benchmark helps you test whether text-only transcripts miss caller distress, hesitation, or fraud signals.",
-          "caveats": "Early research benchmark from a small lab (Tazo Labs) with limited community adoption so far; inspect dataset construction and label quality before citing scores.",
+          "what_changed": "Anthropic Responsible Scaling Officer Sam McCandlish announced on December 18 that starting with the next Opus model, Anthropic will block research on large language model (LLM) pretraining. He also disclosed that since Claude Fable 5.2, Anthropic has made targeted training changes to slow how quickly public models improve at LLM R&D, aiming to keep them from advancing substantially beyond Claude Opus 5.5 in that area. Coding and non-LLM machine learning (financial models, recommendation systems, fraud prevention) are not targeted, blocks will be visible with fallback to an earlier Claude model, and Anthropic acknowledged that a June safeguard had briefly degraded responses invisibly before switching to visible fallback.",
+          "why_it_matters": "Directly affects model risk management and vendor governance: it shows frontier labs can alter capability profiles or trigger classifier-based model fallbacks mid-workflow, which validation harnesses must detect and log explicitly.",
+          "caveats": "Anthropic warns the classifiers are imperfect and may produce false positives on adjacent ML or LLM-related engineering work.",
           "links": [
             {
-              "label": "arXiv 2612.28106",
-              "url": "https://arxiv.org/abs/2612.28106"
-            },
-            {
-              "label": "GitHub tazolabs/DECIDE",
-              "url": "https://github.com/tazolabs/DECIDE"
+              "label": "Expanding our safeguards on AI research (Anthropic)",
+              "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
             }
           ]
         },
         {
-          "id": "langfuse-4-101-weekly",
-          "headline": "Langfuse 4.101.0 and weekly ship add normalized IO fixes, custom topic facets and gateway rate limits",
-          "takeaway": "Open-source release fixes ClickHouse queries and tool-call IO, while the weekly ship highlights gateway rate limits.",
+          "id": "mercor-safety-index",
+          "headline": "Mercor Safety Index benchmarks 17 open-weight models across Microsoft and NVIDIA's 5-domain risk taxonomy",
+          "takeaway": "A new public leaderboard scores 17 open-weight models on 10 third-party safety benchmarks, showing sharp gaps across agent security and human-agency tests.",
           "tags": [
-            "Langfuse",
-            "Observability",
-            "Rate limits"
+            "Safety",
+            "Benchmarks",
+            "Open Weights"
           ],
           "sources": [
-            "GitHub release",
-            "X (@langfuse)"
+            "Blog",
+            "X"
           ],
-          "verdict": "Monitor only",
-          "what_changed": "GitHub release v4.101.0 (18 Dec Sydney) preserves top-level text alongside tool calls in normalized input/output (IO) and scopes ClickHouse FINAL clauses to the written table. In its 18 Dec weekly ship post on X, Langfuse also highlighted custom topic facets with parent topics, gateway request rate limits and virtual model overrides, and threshold colours on dashboard big-number tiles.",
-          "why_it_matters": "Keeping text alongside tool calls in normalized IO prevents silent trace loss when auditing why an agent called a tool, and gateway rate limits help cap runaway agent loops.",
-          "caveats": "The weekly ship features (topic facets and gateway rate limits) were summarised on X without a standalone changelog link; verify whether they apply to self-hosted or Cloud before relying on them.",
+          "verdict": "Worth reading",
+          "what_changed": "Mercor launched the Mercor Safety Index (MSI), evaluating 17 open-weight models across 10 public safety benchmarks mapped to Microsoft and NVIDIA's five-domain Enterprise Model Risk Taxonomy (cybersecurity, data protection, content, human-AI interaction and bias). Muse Spark Open ranks first overall at 74.0 (followed by Amazon Ergo 1.0 at 71.5, DeepSeek-V4.1-Flash at 70.7 and Kimi K3.1 Pro at 70.1), while individual models vary widely by domain. Across all 17 models, the highest scores on Agent Security Bench (64.1) and HumanAgencyBench (47.1) lag far behind MASK (97.9).",
+          "why_it_matters": "Provides a structured, reweightable baseline mapped to an enterprise risk taxonomy—directly usable when screening open-weight candidates for internal banking agents, while reinforcing that tool-using agents still require external guardrails.",
+          "caveats": "Models are evaluated via hosted serving interfaces with provider-default sampling and active provider controls, so self-hosted open weights may behave differently without those controls.",
           "links": [
             {
-              "label": "GitHub release v4.101.0",
-              "url": "https://github.com/langfuse/langfuse/releases/tag/v4.101.0"
+              "label": "Mercor Safety Index blog post",
+              "url": "https://www.mercor.com/blog/mercor-safety-index/"
             },
             {
-              "label": "X: @langfuse",
-              "url": "https://x.com/langfuse/status/2133938133720871241"
+              "label": "Mercor Safety Index leaderboard",
+              "url": "https://www.mercor.com/research/safety-index/"
+            }
+          ]
+        },
+        {
+          "id": "vllm-zero-mismatch-gb200-h200",
+          "headline": "vLLM, NVIDIA and Inferact achieve 0-bit-diff inference parity across GB200 and H200 GPUs on a 552B model",
+          "takeaway": "Cross-architecture deterministic inference aligns all 480 full-vocabulary tensors bit-for-bit between Hopper and Blackwell GPUs on DeepSeek-V4.1-Flash.",
+          "tags": [
+            "Determinism",
+            "Inference",
+            "vLLM"
+          ],
+          "sources": [
+            "Blog",
+            "X"
+          ],
+          "verdict": "Worth reading",
+          "what_changed": "Engineers from NVIDIA and Inferact published hardware measurements and a vLLM protocol achieving strict 0-bit-difference forward logits (0/240 token positions, 0/480 129,280-dimension 32-bit floating-point (FP32) tensors) for the 552B DeepSeek-V4.1-Flash checkpoint across heterogeneous 8x H200 (Hopper) and 8x GB200 (Blackwell) clusters using VLLM_BATCH_INVARIANT=1 and a cross-architecture flag. They also validated hardware-agnostic sparse_disk/2 lossless delta compression (6.33x changed-tensor payload compression) for cross-cluster weight sync in disaggregated reinforcement learning (RL).",
+          "why_it_matters": "Bitwise-reproducible inference across mixed GPU generations is valuable not only for stable RL rollouts, but also for bank model-validation audits where reproducing an exact historical model output across different serving hardware is often required.",
+          "caveats": "Forward parity was verified on fixed-history inference without a full Megatron backward pass yet, and deterministic modes trade off some throughput versus unconstrained kernels.",
+          "links": [
+            {
+              "label": "Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs (vLLM Blog)",
+              "url": "https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41"
+            }
+          ]
+        },
+        {
+          "id": "nvidia-nemotron-arabic-asr-prompts",
+          "headline": "NVIDIA test shows switching prompt language from English to Arabic cuts ASR word error rate by 19.9%",
+          "takeaway": "On the 6,189-clip SADA benchmark, writing the transcription instruction in Arabic rather than English cut Nemotron 3.5 Transcribe errors by 19.9% without retraining.",
+          "tags": [
+            "Evals",
+            "Voice AI",
+            "Prompting"
+          ],
+          "sources": [
+            "Blog",
+            "X"
+          ],
+          "verdict": "Monitor only",
+          "what_changed": "In a Hugging Face blog post published December 18, NVIDIA evaluated Nemotron 3.5 Transcribe on the 6,189-clip SADA Arabic automatic speech recognition (ASR) test set and found that translating the instruction prompt from English into Arabic reduced word error rate (WER) by 19.9% with zero retraining. Follow-up ablations showed both instruction language and exact wording drove the gain.",
+          "why_it_matters": "A concrete reminder for multilingual contact-centre and voice-agent evaluations: prompt-language mismatch can masquerade as a model-quality defect if eval harnesses hardcode English system prompts.",
+          "caveats": "Tested on a single model (Nemotron 3.5 Transcribe) and one Arabic dataset (SADA); gains may not generalize to other languages or text-only models.",
+          "links": [
+            {
+              "label": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe (Hugging Face Blog)",
+              "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
             }
           ]
         }
@@ -241,122 +242,94 @@
       "name": "Agent Engineering & Frameworks",
       "cards": [
         {
-          "id": "google-managed-agents-gemini-api",
-          "headline": "Google Managed Agents on the Gemini API spins up a hosted Linux sandbox in one call",
-          "takeaway": "One Interactions API call provisions a remote Linux sandbox, runs the Antigravity agent loop, and returns files.",
+          "id": "mcp-python-sdk-2-4",
+          "headline": "MCP Python SDK 2.4.0 ships batteries-included OAuth client, provisional Agent Skills and middleware",
+          "takeaway": "Adds built-in OAuth flows for CLI, web and service clients, public protocol extension hooks and middleware, and Python 3.15 support.",
           "tags": [
-            "Gemini API",
-            "Sandboxes",
-            "Managed agents"
+            "MCP",
+            "Python",
+            "Auth"
           ],
           "sources": [
-            "Official docs",
-            "X (@GoogleAIStudio)"
+            "Changelog"
           ],
           "verdict": "Worth trying",
-          "what_changed": "Highlighted 18 Dec (Sydney) by Google AI Studio. Through the v1beta Interactions application programming interface (API), passing agent=\"antigravity-preview-09-2026\" and environment=\"remote\" provisions a hosted Linux sandbox where the agent can write and execute code, manage files, and stream multi-turn responses, returning both an interaction ID and environment ID.",
-          "why_it_matters": "Hosted sandboxed execution lowers the infrastructure barrier for prototyping code-running agents, and gives you another managed-sandbox architecture to compare against self-hosted container controls for bank compliance.",
-          "caveats": "Preview API (v1beta) with a predefined preview agent (antigravity-preview-09-2026); remote hosted sandboxes require data-residency and egress review before handling sensitive bank data.",
+          "what_changed": "Model Context Protocol (MCP) Python SDK 2.4.0 introduces mcp.client.oauth with BrowserAuth (CLIs/desktop), OAuthApp (multi-user web apps), ClientCredentialsAuth (service-to-service) and BearerAuth, plus pluggable token storage (FileOAuthStore or custom OAuthStore), token refresh and scope step-up (deprecating OAuthClientProvider). It also adds provisional Agent Skills support (SEP-2640), public extension points for custom protocol methods and middleware, and Python 3.15 support while dropping Python 3.10.",
+          "why_it_matters": "Enterprise bank MCP integrations depend on standardized OAuth 2.0 client credentials, scope step-up and request middleware for audit logging; having these first-party in mcp 2.4.0 removes fragile custom auth wrappers.",
+          "caveats": "Drops Python 3.10, Agent Skills (SEP-2640) is still provisional, and Windows/macOS users need truststore>=0.10.5.",
           "links": [
             {
-              "label": "Managed agents quickstart",
-              "url": "https://aistudio.google.com/docs/managed-agents-quickstart"
-            },
-            {
-              "label": "X: @GoogleAIStudio",
-              "url": "https://x.com/GoogleAIStudio/status/2133673008145498177"
+              "label": "mcp Python SDK v2.4.0 release notes",
+              "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0"
             }
           ]
         },
         {
-          "id": "microsoft-agent-framework-1-29",
-          "headline": "Microsoft Agent Framework Python 1.29.0 adds token, cost and time budgets plus MCP telemetry identity",
-          "takeaway": "AgentLoopMiddleware now enforces hard run budgets and stamps MCP server identity onto telemetry spans.",
+          "id": "pydantic-ai-2-83",
+          "headline": "Pydantic AI 2.83.0 emits deciding-guard telemetry spans and adds model-reviewed permissions",
+          "takeaway": "Guardrails now log which guard made the decision via shared telemetry, while Pax permissions can route undecided tool calls to the run's model.",
           "tags": [
-            "Microsoft Agent Framework",
-            "Budgets",
-            "Telemetry"
-          ],
-          "sources": [
-            "GitHub release"
-          ],
-          "verdict": "Worth trying",
-          "what_changed": "Released 19 Dec (Sydney, 18 Dec UTC). Adds token, cost, and time budgets on AgentLoopMiddleware, paired with loop signals to steer autonomous runs and signal when they should stop (PRs #10823, #10817). Also includes Model Context Protocol (MCP) server identity on tool and prompt telemetry spans (PR #10783).",
-          "why_it_matters": "Combining hard token/cost/time stop conditions with MCP server attribution on every telemetry span directly addresses two recurring audit questions for enterprise agentic apps: runaway spend and tool provenance.",
-          "caveats": "Applies to the Python package (python-1.29.0); verify parity if your teams use the .NET branch of Microsoft Agent Framework.",
-          "links": [
-            {
-              "label": "GitHub release python-1.29.0",
-              "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.29.0"
-            }
-          ]
-        },
-        {
-          "id": "mastra-core-1-91-desktop",
-          "headline": "Mastra 1.91.0 adds accessibility-tree Linux desktop automation in SandboxComputer",
-          "takeaway": "Agents can read and act on Linux desktop controls by accessibility ref instead of fragile pixel coordinates.",
-          "tags": [
-            "Mastra",
-            "Computer Use",
-            "Sandboxes"
-          ],
-          "sources": [
-            "GitHub release"
-          ],
-          "verdict": "Worth trying",
-          "what_changed": "Released 18 Dec (Sydney). @mastra/core 1.91.0 adds desktop automation via an accessibility control tree (read, act, and setText by reference) in SandboxComputer, alongside an experimental PlatformSandbox desktop template (Template().desktop() with computer: true) that includes screenshots, input control, and a noVNC viewer link.",
-          "why_it_matters": "Accessibility-tree refs are more deterministic and auditable than raw pixel clicks when testing computer-use agents against legacy desktop or browser-wrapped internal tools.",
-          "caveats": "The PlatformSandbox desktop template is marked experimental, and Linux accessibility trees still vary across legacy graphical applications.",
-          "links": [
-            {
-              "label": "GitHub release @mastra/core@1.91.0",
-              "url": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.91.0"
-            }
-          ]
-        },
-        {
-          "id": "openai-agents-python-0-28",
-          "headline": "OpenAI Agents SDK (Python) 0.28.0 adds an optional typed A2A client and voice synthesis limits",
-          "takeaway": "Python agents gain typed Agent-to-Agent client support and configurable speech synthesis caps on VoicePipeline.",
-          "tags": [
-            "OpenAI Agents SDK",
-            "A2A",
-            "Voice agents"
-          ],
-          "sources": [
-            "GitHub release"
-          ],
-          "verdict": "Worth trying",
-          "what_changed": "Released 19 Dec (Sydney, 18 Dec UTC). Adds an optional typed Agent-to-Agent (A2A) client for Python agents (PR #6725) and optional speech synthesis limits on VoicePipeline (PR #6730) in openai-agents-python v0.28.0.",
-          "why_it_matters": "Typed A2A clients make cross-agent handoffs easier to validate and schema-check, while synthesis limits cap runaway audio generation costs in voice workflows.",
-          "caveats": "Both the A2A client and speech synthesis limits are opt-in; check whether downstream agents implement the same A2A schema version.",
-          "links": [
-            {
-              "label": "GitHub release v0.28.0",
-              "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0"
-            }
-          ]
-        },
-        {
-          "id": "google-adk-js-2-7",
-          "headline": "Google ADK (JavaScript) 2.7.0 adds A2A converters, invocation rewind and span content controls",
-          "takeaway": "Brings EventActions.rewindBeforeInvocationId, telemetry span content controls, and McpInstructionProvider to JS agents.",
-          "tags": [
-            "Google ADK",
-            "A2A",
+            "Pydantic AI",
+            "Guardrails",
             "Observability"
           ],
           "sources": [
-            "GitHub release"
+            "Changelog"
           ],
           "verdict": "Worth trying",
-          "what_changed": "Released 18 Dec (Sydney). Google Agent Development Kit (ADK) for JavaScript v2.7.0 adds custom Agent-to-Agent (A2A) request and event converters with in-progress thoughts, EventActions.rewindBeforeInvocationId and span content controls, plus McpInstructionProvider, RunConfig.customMetadata, and improved agent-not-found diagnostics.",
-          "why_it_matters": "Span content controls let you strip sensitive payloads from OpenTelemetry traces before export—a key privacy requirement in banking—while invocation rewind helps test recovery from bad tool steps.",
-          "caveats": "Targets the JavaScript/TypeScript ADK (main-v2.7.0); Python ADK ships on a separate release track.",
+          "what_changed": "Pydantic AI 2.83.0 records Guardrails spans through shared telemetry helpers and names the deciding guard, lets Pax's auto permissions consult the run's model on tool calls left undecided by static rules via Permissions(review=...), adds InstructionPart(on_change='append') for ManagedPrompt, warns when CodeMode's max_duration_seconds is ignored under durable replay engines, and sends mid-conversation system prompts to Gemini 4 as system_input steps.",
+          "why_it_matters": "Naming the exact deciding guard in OpenTelemetry spans makes guardrail false-positive and block-rate audits dramatically easier when validating bank agent workflows.",
+          "caveats": "Using the run's own model to review undecided tool calls adds latency and creates a self-review trust boundary that should not replace deterministic policy checks for sensitive actions.",
           "links": [
             {
-              "label": "GitHub release main-v2.7.0",
-              "url": "https://github.com/google/adk-js/releases/tag/main-v2.7.0"
+              "label": "Pydantic AI v2.83.0 release notes",
+              "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.83.0"
+            }
+          ]
+        },
+        {
+          "id": "dspy-3-5-1",
+          "headline": "DSPy 3.5.1 drops orjson, bumps managed Deno to 2.9.9 for a V8 security fix and repairs cache keys",
+          "takeaway": "Simplifies Python dependencies to stdlib JSON, preserves disk-cache hits for small floats and patches an upstream V8 issue in its Deno sandbox.",
+          "tags": [
+            "DSPy",
+            "Security",
+            "Python"
+          ],
+          "sources": [
+            "Changelog"
+          ],
+          "verdict": "Worth trying",
+          "what_changed": "DSPy 3.5.1 removes orjson as a direct dependency in favor of Python's standard-library json, repairs an upgrade-time disk-cache miss for small finite floats (including temperature=0.00001) and JSON-adapter calls, and raises the managed Deno extra minimum to deno>=2.9.9,<3.0.0 to pull in an upstream V8 security fix, alongside interpreter, adapter and optimizer fixes.",
+          "why_it_matters": "Fewer compiled C/Rust dependencies reduce internal package-vetting friction in bank environments, and the Deno V8 security bump matters for any team running DSPy code-execution interpreters.",
+          "caveats": "Non-finite numbers and very large integers still serialize differently from 3.5.0, so not every legacy disk-cache entry will match.",
+          "links": [
+            {
+              "label": "DSPy 3.5.1 release notes",
+              "url": "https://github.com/stanfordnlp/dspy/releases/tag/3.5.1"
+            }
+          ]
+        },
+        {
+          "id": "litellm-1-114-2",
+          "headline": "LiteLLM 1.114.2 gates experimental spend reconciliation and adds Entra SCIM user-ID mapping",
+          "takeaway": "Requires explicit opt-in flags to keep experimental spend reconciliation or cache alerts enabled, and fixes Entra SCIM user-ID attribute mapping.",
+          "tags": [
+            "LiteLLM",
+            "Gateway",
+            "Enterprise"
+          ],
+          "sources": [
+            "Changelog"
+          ],
+          "verdict": "Monitor only",
+          "what_changed": "LiteLLM 1.114.2 turns off experimental spend reconciliation and prompt-cache alerts by default unless LITELLM_ENABLE_EXPERIMENTAL_SPEND_RECONCILIATION=true or LITELLM_ENABLE_EXPERIMENTAL_PROMPT_CACHE_ALERTS=true is set. It also adds scim_settings.attribute_mapping.userName: user_id to fix Microsoft Entra System for Cross-domain Identity Management (SCIM) updates and reads Vertex AI / Gemini behavior from gemini_ cost-map flags before model names.",
+          "why_it_matters": "Relevant operational heads-up if your LLM gateway uses LiteLLM with Entra SCIM provisioning or relies on experimental spend-reconciliation alerts.",
+          "caveats": "Breaking behavior change for teams relying on the two experimental cost flags without explicitly setting the new environment variables.",
+          "links": [
+            {
+              "label": "LiteLLM v1.114.2 release notes",
+              "url": "https://github.com/BerriAI/litellm/releases/tag/v1.114.2"
             }
           ]
         }
@@ -367,124 +340,83 @@
       "name": "Models & Major Releases",
       "cards": [
         {
-          "id": "gpt-live-1-2",
-          "headline": "OpenAI GPT-Live-1.2 adds full-duplex live video in the API and ChatGPT",
-          "takeaway": "Listens, speaks and sees simultaneously over WebRTC at $0.05/min audio or $0.07/min with video.",
+          "id": "meta-muse-glimmer-1-5",
+          "headline": "Meta releases Muse Glimmer 1.5, a 30B dense multimodal model built for local coding and agents",
+          "takeaway": "Runs on a Mac or single consumer GPU with image/video input, controllable reasoning effort and strong agentic coding benchmarks, with day-0 Unsloth support.",
           "tags": [
-            "OpenAI",
-            "Voice & Video",
-            "Realtime API"
+            "Meta",
+            "Local Models",
+            "Multimodal"
           ],
           "sources": [
-            "Official blog",
-            "API docs",
-            "System card",
-            "X (@OpenAIDevs)"
+            "Blog",
+            "Changelog",
+            "X"
           ],
           "verdict": "Worth trying",
-          "what_changed": "Released 18 Dec (US) / 19 Dec (Sydney). OpenAI launched GPT-Live-1.2 (gpt-live-1.2) with native full-duplex video alongside audio over a single Web Real-Time Communication (WebRTC) connection, plus configurable speech eagerness and backend task delegation. API pricing is $0.05/minute for audio and $0.07/minute while sharing video (backend model and tool usage billed separately). OpenAI reports that paired with GPT-6.3 Astra, GPT-Live-1.2 scores 91.3% on τ-Voice 2.0 English and 88.3% multilingual. GPT-Live-1.2 is now the default voice model in ChatGPT (Plus, Pro, Business, Enterprise) and Codex, with live video and screen sharing on iOS and Android; audio-only GPT-Live-1.2 Quip is the default for Free and Go.",
-          "why_it_matters": "Live video plus screen sharing over WebRTC opens new customer-support and document-walkthrough patterns—and raises new validation questions around accidental PII (personally identifiable information) exposure on camera or screen share.",
-          "caveats": "τ-Voice 2.0 scores are vendor-reported and measured with GPT-6.3 Astra as the paired backend; backend model and tool calls add to the per-minute session fee, and GPT-Live-1.2 Quip does not support video.",
+          "what_changed": "Meta introduced Muse Glimmer 1.5 on December 18, a 30B-parameter dense natively multimodal (image and video) model with controllable reasoning effort (low to xhigh) and shorter reasoning traces designed for Macs and single-GPU PCs. Meta reports 74.1 on DeepSWE v1.1, 65.0 on AutomationBench-AA, 34.9 on Terminal-Bench 4.1-AA and 32.1 on OSWorld v2.1 (all at xhigh). It ships on dev.meta.ai and Hugging Face in full precision, two quantized variants and DFlash-2 drafters, with llama.cpp, ExecuTorch, vLLM, SGLang and day-0 Unsloth (v0.1.939-beta, 17 GB RAM GGUF quantized) support.",
+          "why_it_matters": "A 30B dense model that runs locally in 17 GB RAM with strong coding and agentic tool-use scores is a prime candidate for offline or data-resident banking prototypes where sending code or customer data to external APIs is blocked.",
+          "caveats": "Benchmark scores are vendor-reported by Meta at xhigh reasoning effort; verify license terms and independent safety scores before enterprise deployment.",
           "links": [
             {
-              "label": "OpenAI announcement",
-              "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+              "label": "Muse Glimmer 1.5 announcement (Meta Research)",
+              "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
             },
             {
-              "label": "GPT-Live-1.2 API docs",
-              "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2"
-            },
-            {
-              "label": "GPT-Live-1.2 system card",
-              "url": "https://deploymentsafety.openai.com/gpt-live-1-2"
-            },
-            {
-              "label": "X: @OpenAIDevs",
-              "url": "https://x.com/OpenAIDevs/status/2133961310098583746"
+              "label": "Unsloth v0.1.939-beta day-0 support",
+              "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.939-beta"
             }
           ]
         },
         {
-          "id": "gemini-helium",
-          "headline": "Google Gemini Helium: fast model for high-volume workloads and parallel subagents",
-          "takeaway": "Unified 1M-token context, five thinking levels, and over 40% fewer output tokens than Gemini Hydrogen.",
+          "id": "prime-intellect-intellect-4",
+          "headline": "Prime Intellect releases INTELLECT-4, a 284B/13B-active MIT-licensed recursive language model with day-0 vLLM support",
+          "takeaway": "Post-trained from DeepSeek-V4-Flash for long-horizon multi-agent work with a 1M context window, open RL stack and day-0 vLLM serving recipes.",
           "tags": [
-            "Google DeepMind",
-            "High-volume",
-            "Subagents"
+            "Open Weights",
+            "Agents",
+            "RL"
           ],
           "sources": [
-            "Official blog",
-            "API docs",
-            "X (@GoogleAIStudio)"
+            "Blog",
+            "Paper",
+            "X"
           ],
           "verdict": "Worth trying",
-          "what_changed": "Released 18 Dec (US) / 19 Dec (Sydney). Google launched Gemini Helium (gemini-helium) in the Gemini application programming interface (API), Google AI Studio, Gemini app, and Google Search, replacing Gemini 4 Hydrogen as its fast, cost-efficient option. Features a unified 1-million-token context window, five configurable thinking levels, and automatic video processing by default. Google reports Helium uses over 40% fewer output tokens than Gemini Hydrogen and cuts live coding costs by up to 30%.",
-          "why_it_matters": "Faster, lower-token models with adjustable thinking budgets are ideal for high-volume subagent fan-out, classification, and automated eval judges where frontier-model latency and cost bottleneck validation suites.",
-          "caveats": "Token-reduction and 30% live-coding cost figures are Google-reported; independent third-party benchmarks are not yet available, and dropping version numbers means teams should pin exact model identifiers carefully.",
+          "what_changed": "Prime Intellect released INTELLECT-4 on December 18, a 284B-total / 13B-active Mixture-of-Experts (MoE) model with a 1M-token context window, post-trained from DeepSeek-V4-Flash as a native recursive language model (RLM) for its Prime Agent harness (persistent Python kernel, tool calls from code, sub-agent delegation and self-compaction). Prime Intellect reports 58.0 on DeepSWE 1.1, 81.0 on Terminal-Bench 2.1, 74.5 on AutomationBench v1.0.6 and 64.3 pass@1 on APEX-Agents 1.1. MIT-licensed weights ship on Hugging Face alongside prime-rl, verifiers, a technical report and day-0 vLLM support (intellect4 tokenizer mode).",
+          "why_it_matters": "Combines permissive MIT licensing, low active parameter count (13B) and native context self-compaction—an instructive open-weight baseline for evaluating long-running agent harnesses.",
+          "caveats": "Benchmark table reports the higher of model-author scores and Prime Intellect's own runs, and INTELLECT-4 was evaluated inside its co-designed RLM harness rather than identical scaffolds across all baselines.",
           "links": [
             {
-              "label": "Google blog announcement",
-              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+              "label": "INTELLECT-4 release blog (Prime Intellect)",
+              "url": "https://www.primeintellect.ai/blog/intellect-4"
             },
             {
-              "label": "Gemini Helium API docs",
-              "url": "https://aistudio.google.com/docs/models/gemini-helium"
-            },
-            {
-              "label": "X: @GoogleAIStudio",
-              "url": "https://x.com/GoogleAIStudio/status/2133964878956187721"
+              "label": "INTELLECT-4 technical report (PDF)",
+              "url": "https://primeintellect.ai/papers/intellect-4.pdf"
             }
           ]
         },
         {
-          "id": "thinking-machines-inkling-interaction",
-          "headline": "Thinking Machines Lab opens Inkling Interaction preview for always-on real-time collaboration",
-          "takeaway": "Multimodal interaction model watches and listens continuously while forking parallel streams for agentic tasks.",
+          "id": "ollama-0-40-25-rc0",
+          "headline": "Ollama 0.40.25-rc0 adds MLX support for Mistral 5 NemoChonk and headless Linux sign-in fix",
+          "takeaway": "Pre-release candidate brings Mistral 5 quantized trunk import and speculative drafting to Apple Silicon MLX, plus a llama.cpp bump.",
           "tags": [
-            "Thinking Machines Lab",
-            "Multimodal",
-            "Real-time agents"
+            "Ollama",
+            "Local Models",
+            "MLX"
           ],
           "sources": [
-            "Official blog"
+            "Changelog"
           ],
           "verdict": "Monitor only",
-          "what_changed": "Published 17 Dec (US) / 18 Dec (Sydney). Thinking Machines Lab opened a public playground preview of Inkling Interaction, an always-on interaction model that builds interactivity into the model rather than external scaffolding. It follows what the user sees, says, and does to decide when to interject or stay quiet, and forks parallel output streams for background agentic tasks (search, UI display, building) while staying engaged in the main conversation. An Interaction application programming interface (API) waitlist is open to design partners.",
-          "why_it_matters": "Native parallel task forking inside a real-time interaction model is an emerging architectural alternative to bolted-on orchestrator loops—worth tracking alongside OpenAI''s GPT-Live-1.2 and Google''s Gemini Live Duplex 1.",
-          "caveats": "Playground preview only; the Interaction API is restricted to a waitlist for design partners, and no public pricing, latency figures, or independent evals are published.",
+          "what_changed": "Ollama v0.40.25-rc0 adds mlxrunner support for NemoChonk (Mistral 5) with quantized trunk import, drafts the next block behind lone verification in MLX, fixes tokenization when message text spells out a control token, skips opening a browser during sign-in on headless Linux, and bumps llama.cpp to b13494.",
+          "why_it_matters": "Helpful for local Mac testing of Mistral 5 Nano and for avoiding control-token injection quirks when testing local open-weight models in Ollama.",
+          "caveats": "Release candidate (rc0), not yet a stable release.",
           "links": [
             {
-              "label": "Thinking Machines Lab blog",
-              "url": "https://thinkingmachines.ai/news/inkling-interaction/"
-            }
-          ]
-        },
-        {
-          "id": "gemma-4-litert-desktop",
-          "headline": "Google LiteRT desktop accelerators run Gemma 4 up to 1.6x faster on local GPUs and NPUs",
-          "takeaway": "Three new hardware-accelerated backends speed up offline Gemma 4 inference across Windows, macOS and Linux.",
-          "tags": [
-            "Gemma 4",
-            "On-device",
-            "LiteRT"
-          ],
-          "sources": [
-            "Official blog",
-            "X (@googlegemma)"
-          ],
-          "verdict": "Worth trying",
-          "what_changed": "Published 17 Dec (US) / 18 Dec (Sydney). Google AI Edge added three silicon-partner graphics processing unit (GPU) and Neural Processing Unit (NPU) backends to LiteRT (its cross-platform on-device runtime), enabling desktop apps on Windows, macOS, and Linux to run Gemma 4 models up to 1.6x faster—and with lower energy draw on NPUs—through the portable LiteRT application programming interface (API) without vendor-specific code.",
-          "why_it_matters": "Faster local inference on corporate laptops makes on-device redaction, classification, and offline helper agents more viable when sensitive banking data cannot leave the endpoint.",
-          "caveats": "The 1.6x speedup is Google-reported and depends on compatible desktop GPU or NPU hardware; local small models still trail cloud frontier models on complex multi-step reasoning.",
-          "links": [
-            {
-              "label": "Google Developers Blog",
-              "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/"
-            },
-            {
-              "label": "X: @googlegemma",
-              "url": "https://x.com/googlegemma/status/2133956601996591566"
+              "label": "Ollama v0.40.25-rc0 release notes",
+              "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0"
             }
           ]
         }
@@ -495,76 +427,75 @@
       "name": "AI Industry, Policy & Banking",
       "cards": [
         {
-          "id": "bis-macklem-ai-financial-stability",
-          "headline": "Bank of Canada Governor and global watchdogs warn off-balance-sheet AI debt is growing fast",
-          "takeaway": "BIS speech flags a 10x jump in big-tech off-balance-sheet AI obligations as transatlantic bank regulators probe exposure.",
+          "id": "cba-doubles-cyber-spending-ai-attacks",
+          "headline": "Commonwealth Bank to double cyber spending past A$2B a year as CEO warns of AI-driven attacks",
+          "takeaway": "Australia's largest bank will double annual cybersecurity investment amid escalating threats from criminal groups using lightly guardrailed AI models.",
           "tags": [
+            "Australia",
             "Banking",
-            "Financial stability",
-            "Regulation"
+            "Cybersecurity"
           ],
           "sources": [
-            "BIS speech",
-            "Bloomberg"
+            "News"
           ],
           "verdict": "Worth reading",
-          "what_changed": "Published 17 Dec by the Bank for International Settlements (BIS) (remarks delivered by Bank of Canada Governor Tiff Macklem) and followed by Bloomberg reporting on 18 Dec. Macklem noted that US artificial intelligence (AI) infrastructure investment has reached roughly US$600 billion a year (near 2% of US gross domestic product (GDP)) and warned that while large tech firms roughly doubled on-balance-sheet debt between 2024 and 2026, their off-balance-sheet obligations grew more than tenfold to roughly three times on-balance-sheet debt, alongside circular vendor financing and growing bank lending to funds and data-centre projects. Bloomberg separately reported that bank watchdogs on both sides of the Atlantic are gathering intelligence on banks' exposure to the AI financing web.",
-          "why_it_matters": "Gives you the macro-prudential framing bank risk committees and boards are reading right now—connecting vendor concentration and AI infrastructure financing directly to financial-stability oversight.",
-          "caveats": "Macklem''s speech focuses on Canadian and US markets, and Bloomberg''s reporting reflects early regulatory intelligence-gathering rather than finalised capital rules.",
+          "what_changed": "Commonwealth Bank of Australia (CBA) chief executive Matt Comyn said the bank will double its annual cybersecurity spending to more than A$2 billion, as reported by the Australian Financial Review on December 18. Comyn cited rising, relentless threats to major lenders from criminal organizations deploying increasingly capable AI models with few guardrails.",
+          "why_it_matters": "Signals where Australian major-bank executive budgets and risk scrutiny are concentrating: adversarial AI security, red-teaming and guardrails around internal and customer-facing agent deployments.",
+          "caveats": "Full AFR article is paywalled; specific breakdown of the A$2B+ spend between defensive AI tooling, staffing and infrastructure is not publicly detailed in the excerpt.",
           "links": [
             {
-              "label": "BIS speech (Tiff Macklem)",
-              "url": "https://www.bis.org/speeches/20261217-financial-stability-age-ai"
+              "label": "AFR report on CBA cyber spending",
+              "url": "https://www.afr.com/companies/financial-services/cba-to-double-cyber-spending-as-comyn-warns-of-relentless-attacks-20261218-p61msl"
+            }
+          ]
+        },
+        {
+          "id": "esma-chair-eu-ai-risks-warning",
+          "headline": "EU securities watchdog chair warns regulators cannot be \"kept in the dark\" on frontier AI and cyber risks",
+          "takeaway": "ESMA's new chair Carlo Comporti says Europe is not yet fully prepared for frontier AI risks and needs direct visibility into models built outside the bloc.",
+          "tags": [
+            "Banking",
+            "Regulation",
+            "EU"
+          ],
+          "sources": [
+            "News"
+          ],
+          "verdict": "Worth reading",
+          "what_changed": "In his first interview since taking office as chair of the European Securities and Markets Authority (ESMA), Carlo Comporti told POLITICO on December 18 that the EU needs stronger cyber-risk intelligence and better access to frontier AI models developed in other jurisdictions, warning \"we cannot be kept in the dark\" and noting \"to state that we are fully prepared would be an overstatement.\" The report also highlighted recent AI-agent-assisted cyberattacks on financial institutions, including banks in South Korea.",
+          "why_it_matters": "Reinforces the global regulatory direction for bank AI validation teams: supervisors increasingly expect demonstrable pre-deployment risk visibility, model-access documentation and cyber-resilience testing rather than vendor assurances alone.",
+          "caveats": "Policy interview rather than binding rulemaking; concrete ESMA supervisory mandates or technical standards have not yet been issued.",
+          "links": [
+            {
+              "label": "POLITICO interview with ESMA Chair Carlo Comporti",
+              "url": "https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning/"
+            }
+          ]
+        },
+        {
+          "id": "us-state-dept-ledger-ai-supply-chain",
+          "headline": "US State Department plans $30M \"Ledger\" early-warning platform for AI supply chain risks",
+          "takeaway": "Under the Pax Silica initiative with over two dozen allies, the US plans a $30M platform to flag AI hardware and critical-mineral disruptions early.",
+          "tags": [
+            "Policy",
+            "Supply Chain",
+            "Geopolitics"
+          ],
+          "sources": [
+            "News"
+          ],
+          "verdict": "Monitor only",
+          "what_changed": "The US State Department plans to fund a $30 million technology platform called the Ledger to warn the US and allied nations of AI supply chain shortages and shipping disruptions before they hit, according to Under Secretary of State for Economic Affairs Jacob Helberg in a December 18 Bloomberg interview (summarized by Techstrong.ai). The platform sits under Pax Silica, an effort with more than two dozen countries to diversify advanced-technology and critical-mineral supply chains away from China.",
+          "why_it_matters": "Background context for enterprise AI infrastructure planning: geopolitical supply-chain coordination continues to shape GPU availability, cloud capacity and sovereign-AI vendor roadmaps.",
+          "caveats": "Planned initiative reported by Bloomberg; rollout timeline, participating-country data-sharing rules and private-sector access are not yet public.",
+          "links": [
+            {
+              "label": "Techstrong.ai summary of the Ledger platform",
+              "url": "https://techstrong.ai/ai-infrastructure/u-s-plans-early-warning-system-for-ai-supply-chain-risks/"
             },
             {
               "label": "Bloomberg report",
-              "url": "https://www.bloomberg.com/news/articles/2026-12-18/ai-s-tangled-web-has-finance-watchdogs-struggling-to-grasp-risks"
-            }
-          ]
-        },
-        {
-          "id": "us-senate-caisi-eval-funding",
-          "headline": "US senators press to raise NIST frontier AI evaluation funding beyond $27M",
-          "takeaway": "Democratic Senate appropriators and the White House back larger FY2027 frontier-model testing budgets.",
-          "tags": [
-            "Policy",
-            "AI Safety",
-            "NIST"
-          ],
-          "sources": [
-            "Nextgov/FCW"
-          ],
-          "verdict": "Worth reading",
-          "what_changed": "Reported 17 Dec (US) / 18 Dec (Sydney) by Nextgov/FCW. At a Senate Appropriations subcommittee hearing, Sen. Brian Schatz and ranking member Sen. Chris Van Hollen indicated they want to sharply expand fiscal 2027 funding beyond the administration's $27 million request for the National Institute of Standards and Technology (NIST) unit that runs voluntary frontier artificial intelligence (AI) evaluations—the Center for AI Standards and Innovation (CAISI), recently renamed the Center for Advancing Innovation and Standards for Super Intelligence (CAISSI). Nextgov/FCW noted the White House also supports increased appropriations.",
-          "why_it_matters": "Expanded federal evaluation capacity at NIST tends to shape the voluntary standards and testing benchmarks that financial regulators and enterprise risk teams adopt downstream.",
-          "caveats": "Reflects hearing statements rather than enacted appropriations or binding legislation; final fiscal 2027 funding levels remain subject to congressional negotiation.",
-          "links": [
-            {
-              "label": "Nextgov/FCW report",
-              "url": "https://www.nextgov.com/artificial-intelligence/2026/12/lawmakers-signal-aim-greater-frontier-ai-model-evaluation-funding-next-year/417878/"
-            }
-          ]
-        },
-        {
-          "id": "us-senate-bipartisan-ai-diplomacy",
-          "headline": "Bipartisan US senators urge allied AI safety diplomacy and narrow risk talks with China",
-          "takeaway": "Sens. Shaheen and Cassidy call for joint pre-deployment testing and cross-border standards via NATO, G7 and Five Eyes.",
-          "tags": [
-            "Policy",
-            "AI Safety",
-            "Diplomacy"
-          ],
-          "sources": [
-            "US Senate press release"
-          ],
-          "verdict": "Monitor only",
-          "what_changed": "Published 18 Dec (US) / 19 Dec (Sydney) by the US Senate Foreign Relations Committee. Ranking Member Sen. Jeanne Shaheen (D-NH) and Health, Education, Labor, and Pensions (HELP) Committee Chairman Sen. Bill Cassidy (R-LA) sent a bipartisan letter on 17 Dec to Secretaries Marco Rubio (State), Scott Bessent (Treasury), Howard Lutnick (Commerce), and Robert F. Kennedy Jr. (Health and Human Services). They urged domestic regulation paired with allied diplomacy—expanding the network of artificial intelligence (AI) safety institutes with the North Atlantic Treaty Organization (NATO), Group of Seven (G7), and Five Eyes partners on common cross-border standards, joint pre-deployment testing, and incident sharing—followed by narrow, verifiable risk-reduction commitments with China.",
-          "why_it_matters": "Alignment across Five Eyes (including Australia), G7, and US Treasury/Commerce on pre-deployment testing and incident sharing would directly influence cross-border compliance standards for Australian banks deploying frontier models.",
-          "caveats": "A congressional letter rather than legislation or executive policy; no administration response has been announced yet.",
-          "links": [
-            {
-              "label": "US Senate Foreign Relations Committee release",
-              "url": "https://www.foreign.senate.gov/press/dem/release/ranking-member-shaheen-and-help-chairman-cassidy-urge-the-trump-administration-to-pursue-ai-safety-through-diplomacy/"
+              "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-to-build-platform-to-warn-of-ai-supply-chain-disruptions"
             }
           ]
         }
@@ -575,116 +506,114 @@
       "name": "Papers Worth Reading",
       "cards": [
         {
-          "id": "ageval-long-running-agents",
-          "headline": "Ageval: a composable, durable framework for evaluating long-running agents",
-          "takeaway": "Decouples task logic, harnesses and environments while checkpointing both interaction history and environment state.",
+          "id": "recurva-rsi-nested-loops",
+          "headline": "Recurva: infrastructure for executing, debugging and auditing recursive self-improvement loops",
+          "takeaway": "Separates base-system gains from improver gains using explicit nested loops so recursive self-improvement can be attributed and audited.",
           "tags": [
-            "Agent evals",
-            "Long-horizon",
-            "Reproducibility"
+            "Self-Improvement",
+            "Evals",
+            "Agents"
           ],
           "sources": [
-            "arXiv",
-            "GitHub"
+            "Paper",
+            "HF Papers"
           ],
           "verdict": "Worth reading",
-          "what_changed": "Published 17 Dec on arXiv with code at ZJU-REAL/ageval. Addresses a gap in evaluating multi-hour agent runs: existing frameworks couple control flow to one harness or backend and save only final outcomes. Ageval separates task logic, harnesses, execution environments, and model configurations while providing synchronised persistence of interaction history and environment state so interrupted runs can resume and intermediate states can be reused.",
-          "why_it_matters": "Directly useful for designing repeatable validation suites for long-running enterprise agents—letting you compare models and harnesses under identical tasks and grading rules without losing hours of run state on a timeout.",
-          "caveats": "Academic framework released on 17 Dec; check maintenance maturity and container isolation guarantees before adopting in regulated pipelines.",
+          "what_changed": "Published on arXiv (2612.29132) and featured on Hugging Face Daily Papers (49 upvotes), Recurva introduces an infrastructure for designing, executing, debugging and auditing recursive self-improvement (RSI) algorithms via explicit nested loops. It tackles attribution failure modes where task-score gains alone cannot distinguish a stronger system from a stronger improver or expose poor generalization masked by optimization feedback.",
+          "why_it_matters": "Directly relevant to auditing self-improving prompt optimizers and agent harnesses—the exact same attribution trap appears when an automated eval-and-refine loop overfits its own grading rubric.",
+          "caveats": "Research infrastructure paper; verify whether the authors' reference implementation and benchmarks match your target agent stack before adopting.",
           "links": [
             {
-              "label": "arXiv 2612.28044",
-              "url": "https://arxiv.org/abs/2612.28044"
+              "label": "arXiv 2612.29132",
+              "url": "https://arxiv.org/abs/2612.29132"
             },
             {
-              "label": "GitHub ZJU-REAL/ageval",
-              "url": "https://github.com/ZJU-REAL/ageval"
+              "label": "Hugging Face Papers page",
+              "url": "https://huggingface.co/papers/2612.29132"
             }
           ]
         },
         {
-          "id": "cirrus-search-35b",
-          "headline": "Cirrus-Search-35B: self-improving search agents trained over a 645M-document local web",
-          "takeaway": "Post-trains Qwen3.5-35B-A3B using its own search traces to synthesise harder follow-up questions at lower cost.",
-          "tags": [
-            "Search agents",
-            "Post-training",
-            "Synthetic data"
-          ],
-          "sources": [
-            "arXiv",
-            "GitHub"
-          ],
-          "verdict": "Worth reading",
-          "what_changed": "Published 17 Dec on arXiv with code at cirrus-agents/cirrus-search. Trains Cirrus-Search-35B from Qwen3.5-35B-A3B using policy-guided task synthesis, where the agent's own searches refine the next round of training questions. To avoid live-search API costs during reinforcement learning, the authors built a local search environment over 645 million documents designed to generalise to live web search.",
-          "why_it_matters": "Shows a practical pattern for testing and training research agents against a deterministic local corpus before exposing them to live external search—helpful for reproducible bank-domain retrieval evals.",
-          "caveats": "Offline corpora inevitably lag live web dynamics and anti-bot friction; check whether the local-to-live transfer holds on proprietary enterprise document stores.",
-          "links": [
-            {
-              "label": "arXiv 2612.28290",
-              "url": "https://arxiv.org/abs/2612.28290"
-            },
-            {
-              "label": "GitHub cirrus-agents/cirrus-search",
-              "url": "https://github.com/cirrus-agents/cirrus-search"
-            }
-          ]
-        },
-        {
-          "id": "arc-agi-3d",
-          "headline": "ARC-AGI-3D: benchmarking agent task execution from abstract goals in 3D environments",
-          "takeaway": "Physics-based benchmark with 12 scenes, 5 domains and 96 paired standard-vs-abstract task variants.",
+          "id": "autocv-bench-frontier-agents",
+          "headline": "AutoCV-Bench: 46 application-level computer vision engineering tasks for autonomous frontier agents",
+          "takeaway": "Benchmarks frontier models as autonomous computer vision engineers building deployable pipelines rather than direct image predictors.",
           "tags": [
             "Benchmarks",
-            "Reasoning",
-            "Embodied AI"
+            "Coding Agents",
+            "Computer Vision"
           ],
           "sources": [
-            "arXiv",
-            "GitHub",
-            "Hugging Face Papers"
+            "Paper",
+            "HF Papers"
           ],
           "verdict": "Worth reading",
-          "what_changed": "Published 17 Dec on arXiv (69 upvotes on Hugging Face Daily Papers) by InfRec and Cardinal AI Lab, with code on GitHub. Introduces ARC-AGI-3D, a physics-based benchmark of 12 scenes, 5 domains, and 48 tasks (levels L1–L4) each paired with a standard and an abstract prompt (96 variants) to probe rule discovery, planning, memory, and emergency handling across two control levels.",
-          "why_it_matters": "Pairing matched standard and abstract prompts under identical starting states is a clean experimental design you can borrow when testing whether an agent genuinely reasons or just pattern-matches explicit instructions.",
-          "caveats": "Focuses on simulated three-dimensional (3D) visual environments rather than enterprise text or API workflows, so headline scores do not transfer directly to banking agents.",
+          "what_changed": "AutoCV-Bench (arXiv 2612.29408, 47 upvotes on Hugging Face Daily Papers) evaluates four frontier models inside an Independent CV Agent harness across 46 application-level computer vision engineering problems in six domains. Each task includes a human expert reference solution and a fixed compute budget, testing whether agents can build deployable vision systems instead of relying on expensive direct vision-language model (VLM) inference.",
+          "why_it_matters": "Strong methodological template for bank agent evaluations: grading end-to-end deployable engineering artifacts against expert references and compute budgets rather than toy single-turn accuracy.",
+          "caveats": "Focused on computer vision engineering pipelines and only evaluates four frontier models under a single harness design.",
           "links": [
             {
-              "label": "arXiv 2612.28817",
-              "url": "https://arxiv.org/abs/2612.28817"
+              "label": "arXiv 2612.29408",
+              "url": "https://arxiv.org/abs/2612.29408"
             },
             {
-              "label": "GitHub Tulirous/ARC-AGI-3D",
-              "url": "https://github.com/Tulirous/ARC-AGI-3D"
+              "label": "Hugging Face Papers page",
+              "url": "https://huggingface.co/papers/2612.29408"
             }
           ]
         },
         {
-          "id": "apple-flint-embodied",
-          "headline": "Apple Flint: 283 first-person 3D puzzles to benchmark embodied fluid intelligence",
-          "takeaway": "Agents must infer hidden objectives purely from first-person vision and physical interaction, with no privileged state.",
+          "id": "subtlelens-agentic-behavioral-perception",
+          "headline": "SubtleLens and DyadKit: testing agentic harnesses on fleeting nonverbal shifts in conversation",
+          "takeaway": "Frames behavioral perception as active agentic investigation over full two-person video streams rather than static clip classification.",
           "tags": [
-            "Apple",
-            "Benchmarks",
-            "Embodied AI"
+            "Multimodal",
+            "Agent Harnesses",
+            "Benchmarks"
           ],
           "sources": [
-            "arXiv",
-            "GitHub",
-            "X (@_akhaliq)"
+            "Paper",
+            "HF Papers"
           ],
           "verdict": "Monitor only",
-          "what_changed": "Published 17 Dec on arXiv by Apple, with code at apple-aiml-research/ml-flint. Introduces Flint, a benchmark of 283 physical puzzles in immersive three-dimensional (3D) environments where agents perceive only first-person vision with no privileged state and must infer each environment's objective from its layout and appearance before solving it.",
-          "why_it_matters": "Useful as a reference point for evaluating generalisation in unfamiliar environments with zero explicit instructions, though further from day-to-day banking software workflows.",
-          "caveats": "Embodied 3D vision benchmark with limited direct overlap with text, code, or tabular enterprise agents.",
+          "what_changed": "Paper 2612.29005 (42 upvotes on Hugging Face Daily Papers) introduces Agentic Behavioral Perception, releasing DyadKit (a multimodal extraction and query engine for dyadic video) and SubtleLens (a controlled testbed for evolving agent harnesses that detect brief visual or vocal departures from a speaker's personal baseline).",
+          "why_it_matters": "Interesting harness-evolution pattern for multimodal agents that must query long streams selectively rather than stuffing raw media into context.",
+          "caveats": "Early research testbed focused on dyadic nonverbal cues; privacy and consent constraints limit direct banking deployment of behavioral video analysis.",
           "links": [
             {
-              "label": "arXiv 2612.29393",
-              "url": "https://arxiv.org/abs/2612.29393"
+              "label": "arXiv 2612.29005",
+              "url": "https://arxiv.org/abs/2612.29005"
             },
             {
-              "label": "GitHub apple-aiml-research/ml-flint",
-              "url": "https://github.com/apple-aiml-research/ml-flint"
+              "label": "Hugging Face Papers page",
+              "url": "https://huggingface.co/papers/2612.29005"
+            }
+          ]
+        },
+        {
+          "id": "worldatlas-world-generation-benchmark",
+          "headline": "WorldAtlas: 5,000 image-conditioned world specifications to unify world-model evaluation",
+          "takeaway": "Combines 5,000 core image-conditioned world specifications and 960 long-horizon memory inputs to evaluate physical consistency across video, 3D/4D and interactive world models.",
+          "tags": [
+            "World Models",
+            "Benchmarks",
+            "Multimodal"
+          ],
+          "sources": [
+            "Paper",
+            "HF Papers"
+          ],
+          "verdict": "Monitor only",
+          "what_changed": "WorldAtlas (arXiv 2612.29238, 57 upvotes on Hugging Face Daily Papers) proposes a unified benchmark spanning video synthesis, camera-conditioned video, 3D/4D generation and interactive world models, with 5,000 core image-conditioned world specifications and 960 long-horizon memory inputs to check whether visual quality reflects a physically consistent, controllable world.",
+          "why_it_matters": "Low direct overlap with banking agents today, but a useful benchmark design reference for unifying fragmented evaluation interfaces across related model families.",
+          "caveats": "Primarily targets visual and 3D world-generation research rather than enterprise text or tool-use agents.",
+          "links": [
+            {
+              "label": "arXiv 2612.29238",
+              "url": "https://arxiv.org/abs/2612.29238"
+            },
+            {
+              "label": "Hugging Face Papers page",
+              "url": "https://huggingface.co/papers/2612.29238"
             }
           ]
         }
@@ -695,71 +624,71 @@
       "name": "Repos Worth Trying",
       "cards": [
         {
-          "id": "google-gemini-skills",
-          "headline": "Follow-up: google-gemini/gemini-skills adds Gemini Helium migration skills and v0.8.0 CLI alignment",
-          "takeaway": "Apache-2.0 skills library updated on 18 Dec with Gemini Helium support and gemini-api v0.8.0 fixes.",
+          "id": "ag-ui-protocol-ag-ui",
+          "headline": "ag-ui-protocol/ag-ui: open event-based protocol connecting AI agents to frontend apps",
+          "takeaway": "Standardizes streaming events, shared state and human-in-the-loop UI controls between backend agent frameworks and web frontends.",
           "tags": [
-            "Gemini API",
-            "Skills",
-            "Coding agents"
+            "Protocol",
+            "Frontend",
+            "Agents"
           ],
           "sources": [
             "GitHub"
           ],
           "verdict": "Worth trying",
-          "what_changed": "Updated 18 Dec alongside the Gemini Helium launch (6,528 stars, Apache-2.0). New since yesterday's issue: commit f4f25e3 adds gemini-helium to the skills library (referenced directly in the Gemini Helium migration docs), and PR #123 aligns the gemini-api-cli SKILL.md with gemini-api v0.8.0. Covers the Gemini application programming interface (API), software development kit (SDK), and model/agent interactions.",
-          "why_it_matters": "Vendor-maintained skills updated on launch day reduce stale-API hallucinations when Claude Code or Codex writes integration or evaluation code against fast-moving model SDKs.",
-          "caveats": "Specific to Google''s Gemini API and SDK ecosystem; still review generated code against your own security and dependency policies.",
+          "what_changed": "Trending on GitHub TypeScript (23,127 stars, MIT license, active commits on December 19), AG-UI (Agent-User Interaction Protocol) defines a lightweight, event-driven transport layer connecting backend agent frameworks to user-facing web applications with typed state sync and human-in-the-loop interactions.",
+          "why_it_matters": "Standardizing the agent-to-UI event contract makes it easier to swap backend frameworks (such as LangGraph or Pydantic AI) without rewriting bank approval flows, audit trails or frontend validation harnesses.",
+          "caveats": "Adds another protocol layer alongside Model Context Protocol (MCP) and Agent2Agent (A2A); check adapter maturity for your specific backend framework.",
           "links": [
             {
-              "label": "GitHub google-gemini/gemini-skills",
-              "url": "https://github.com/google-gemini/gemini-skills"
+              "label": "ag-ui-protocol/ag-ui on GitHub",
+              "url": "https://github.com/ag-ui-protocol/ag-ui"
             }
           ]
         },
         {
-          "id": "claude-code-best-practice",
-          "headline": "shanraisshan/claude-code-best-practice: community guide and examples for Claude Code workflows",
-          "takeaway": "MIT-licensed repository collecting Claude Code orchestration patterns, skills, commands and subagent setups.",
+          "id": "flashml-freetoken",
+          "headline": "FlashML-org/FreeToken: datacenter-style local model serving for large models on desktop hardware",
+          "takeaway": "Apache-2.0 Python serving runtime designed to run large open-weight models locally on desktop hardware with datacenter-style optimizations.",
           "tags": [
-            "Claude Code",
-            "Workflows",
-            "Skills"
+            "Inference",
+            "Local Models",
+            "Python"
+          ],
+          "sources": [
+            "GitHub"
+          ],
+          "verdict": "Worth trying",
+          "what_changed": "Trending on GitHub Python (18,089 stars, Apache-2.0 license, pushed December 18), FreeToken packages datacenter-style model-serving optimizations into a local desktop runtime aimed at running large open-weight models efficiently on single-machine hardware.",
+          "why_it_matters": "Worth benchmarking alongside Ollama and llama.cpp for running larger local open-weight models (such as Muse Glimmer 1.5 or quantized Mixture-of-Experts (MoE) checkpoints) during air-gapped or local validation runs.",
+          "caveats": "Younger ecosystem than llama.cpp or vLLM; verify model-format compatibility and memory behavior on your exact GPU/Apple Silicon setup.",
+          "links": [
+            {
+              "label": "FlashML-org/FreeToken on GitHub",
+              "url": "https://github.com/FlashML-org/FreeToken"
+            }
+          ]
+        },
+        {
+          "id": "tobi-qmd",
+          "headline": "tobi/qmd: local CLI search engine for Markdown docs, knowledge bases and meeting notes",
+          "takeaway": "Lightweight TypeScript CLI that indexes and searches local docs, knowledge bases and notes for quick human or coding-agent retrieval.",
+          "tags": [
+            "CLI",
+            "Search",
+            "Retrieval"
           ],
           "sources": [
             "GitHub"
           ],
           "verdict": "Monitor only",
-          "what_changed": "Trending on GitHub (73,419 stars, MIT license; updated 18 Dec). Community-curated repository organising Claude Code practices, implementation examples, and orchestration workflows across agents, commands, and skills.",
-          "why_it_matters": "Useful reference checklist when comparing how engineering teams structure reusable Claude Code skills, commands, and multi-agent workflows before standardising internal conventions.",
-          "caveats": "Community-maintained rather than an official Anthropic repository, and includes third-party sponsor badges in the README; verify recommendations against official Claude Code documentation.",
+          "what_changed": "Trending on GitHub TypeScript (32,144 stars, MIT license, pushed December 19), qmd is a minimal command-line interface (CLI) search engine for local Markdown documentation, knowledge bases and meeting notes, designed to stay current with modern local retrieval techniques.",
+          "why_it_matters": "Handy lightweight local search tool to pair with Claude Code or Codex when querying internal runbooks, policy docs or validation notes without standing up a vector database.",
+          "caveats": "Personal/local CLI tool rather than a multi-tenant enterprise retrieval service with role-based access control.",
           "links": [
             {
-              "label": "GitHub shanraisshan/claude-code-best-practice",
-              "url": "https://github.com/shanraisshan/claude-code-best-practice"
-            }
-          ]
-        },
-        {
-          "id": "fastrepl-anarlog",
-          "headline": "fastrepl/anarlog: local-first, bot-free Rust AI meeting notepad with SQLite and BYOK",
-          "takeaway": "Open-source MIT alternative to cloud meeting bots that keeps transcripts in local SQLite with your own model key.",
-          "tags": [
-            "Local-first",
-            "Privacy",
-            "Rust"
-          ],
-          "sources": [
-            "GitHub"
-          ],
-          "verdict": "Monitor only",
-          "what_changed": "Trending on GitHub (10,490 stars, MIT license; updated 18 Dec). Open-source, local-first artificial intelligence (AI) notepad for private meetings built in Rust and GPUI (a GPU-accelerated user-interface framework), storing notes in local SQLite with bring-your-own-key (BYOK) model support and no cloud meeting bot joining calls.",
-          "why_it_matters": "A clean reference architecture for local-first, bot-free meeting capture when evaluating privacy-preserving productivity tools in regulated environments.",
-          "caveats": "Any bring-your-own-key cloud model endpoint still sends transcript text to that provider unless paired with a local model; corporate recording and consent policies still apply.",
-          "links": [
-            {
-              "label": "GitHub fastrepl/anarlog",
-              "url": "https://github.com/fastrepl/anarlog"
+              "label": "tobi/qmd on GitHub",
+              "url": "https://github.com/tobi/qmd"
             }
           ]
         }
