@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "type": "markets",
-  "date": "2026-12-20",
-  "generated_at_utc": "2026-12-19T21:34:29Z",
-  "title": "Markets: Sunday 20 December",
-  "edition": "weekend",
+  "date": "2026-12-21",
+  "generated_at_utc": "2026-12-20T21:34:24Z",
+  "title": "Markets: Monday 21 December",
+  "edition": "weekday",
   "morning": {
-    "cutoff_local": "2026-12-20T07:30:00+11:00",
-    "session_note": "Weekend edition · Sunday update & week ahead · official Friday 18 December closes",
+    "cutoff_local": "2026-12-21T07:30:00+11:00",
+    "session_note": "Weekday ASX edition · before the 10:00 open · US and ASX dashboard closes are Friday 18 December; Australian yields (16 Dec) are a lagged official series; Dated Brent spot, ASX SPI 200 futures and iron ore 62% Fe are unavailable on the dashboard",
     "summary": [
-      "Official Friday US closes confirmed a broad rebound, with the S&P 500 up 1.5% on the day (+3.3% wk) to 7,301.3 and the Nasdaq Composite up 1.9% (+5.5% wk) to 24,888.2, while VIX fell 2.99 points to 17.39 (−5.86 pts wk) ahead of a holiday-shortened week ([CNBC](https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html)).",
-      "New York Fed President John Williams said Friday afternoon that AI-driven demand will likely require higher interest rates, contrasting with White House National Economic Council Director Kevin Hassett's case for cuts ahead of Thursday's (AEDT) US November PCE release ([CNBC](https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html)).",
-      "Brent futures settled at US$90.02/bbl (+0.4% Fri, +6.2% wk) as Saturday reporting showed Iran widening drone and missile strikes outside the Strait of Hormuz to target ship-to-ship oil transfers off Fujairah and Oman ([CNN Business](https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices), [Al Jazeera](https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping))."
+      "Wall Street extended its rebound to a third session on Friday—the S&P 500 rose 1.5% to 7,301.3 and the Nasdaq Composite gained 1.9% to 24,888.2 while VIX dropped 2.99 points to 17.39—with pre-open futures pointing to a 0.3% to 0.5% rise on the ASX 200 after Friday's 0.7% close at 8,788.3 ([ABC News](https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310), [AFR](https://www.afr.com/markets/equity-markets/asx-set-to-rise-as-wall-street-revives-hopes-of-santa-rally-20261220-p61nr5)).",
+      "For Australia, the local index starts a shortened four-day pre-Christmas week roughly flat for 2026, with China's Loan Prime Rate decision due at 12:15 pm AEDT today and the RBA's December minutes tomorrow at 11:30 am AEDT ([Newsquawk](https://www.newsquawk.com/daily/5914-week-in-focus-21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc)).",
+      "Oil supply risk increased over the weekend after a Sunday drone strike on a tanker halted crude pumping at Iraq's Basra ports, while Thursday's (12:30 am AEDT) US November PCE release is the main global catalyst ahead of the January Federal Reserve meeting ([Euronews](https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor), [FXStreet](https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-us-pce-inflation-before-the-christmas-break-202612181729))."
     ],
     "prices": {
-      "retrieved_at_utc": "2026-12-19 21:28Z",
-      "cutoff_utc": "2026-12-19T20:30:00Z",
+      "retrieved_at_utc": "2026-12-20 21:28Z",
+      "cutoff_utc": "2026-12-20T20:30:00Z",
       "quotes": [
         {
           "id": "asx200",
@@ -43,14 +43,10 @@
           "comparison_date": "2026-12-17",
           "comparison_value": 8724.400391,
           "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-19 21:28Z",
+          "source_vintage": "retrieved 2026-12-20 21:28Z",
           "change_abs": 63.9,
           "change_pct": 0.73,
-          "display_change": "+0.7%",
-          "week_comparison_date": "2026-12-11",
-          "week_comparison_value": 8874.799805,
-          "week_change_pct": -0.97,
-          "display_week_change": "−1.0% wk"
+          "display_change": "+0.7%"
         },
         {
           "id": "sp500",
@@ -78,14 +74,10 @@
           "comparison_date": "2026-12-17",
           "comparison_value": 7196.600098,
           "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-19 21:28Z",
+          "source_vintage": "retrieved 2026-12-20 21:28Z",
           "change_abs": 104.7,
           "change_pct": 1.46,
-          "display_change": "+1.5%",
-          "week_comparison_date": "2026-12-11",
-          "week_comparison_value": 7066.169922,
-          "week_change_pct": 3.33,
-          "display_week_change": "+3.3% wk"
+          "display_change": "+1.5%"
         },
         {
           "id": "audusd",
@@ -114,14 +106,10 @@
           "comparison_date": "2026-12-17",
           "comparison_value": 0.6403,
           "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-19 21:28Z",
+          "source_vintage": "retrieved 2026-12-20 21:28Z",
           "change_abs": 0.0063,
           "change_pct": 0.98,
-          "display_change": "+0.98%",
-          "week_comparison_date": "2026-12-11",
-          "week_comparison_value": 0.6494,
-          "week_change_pct": -0.43,
-          "display_week_change": "−0.4% wk"
+          "display_change": "+0.98%"
         },
         {
           "id": "au10y",
@@ -150,13 +138,9 @@
           "comparison_date": "2026-12-15",
           "comparison_value": 4.668,
           "freshness_state": "scheduled_lag",
-          "source_vintage": "retrieved 2026-12-19 21:28Z",
+          "source_vintage": "retrieved 2026-12-20 21:28Z",
           "change_bp": 0.0,
-          "display_change": "±0 bp",
-          "week_comparison_date": "2026-12-09",
-          "week_comparison_value": 4.762,
-          "week_change_bp": -9.4,
-          "display_week_change": "−9 bp wk"
+          "display_change": "±0 bp"
         },
         {
           "id": "brent_spot",
@@ -205,14 +189,10 @@
           "comparison_date": "2026-12-17",
           "comparison_value": 20.38,
           "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-19 21:28Z",
+          "source_vintage": "retrieved 2026-12-20 21:28Z",
           "change_abs": -2.99,
           "change_pct": -14.67,
-          "display_change": "−2.99 pts",
-          "week_comparison_date": "2026-12-11",
-          "week_comparison_value": 23.25,
-          "week_change_abs": -5.86,
-          "display_week_change": "−5.86 pts wk"
+          "display_change": "−2.99 pts"
         },
         {
           "id": "nasdaq",
@@ -240,14 +220,10 @@
           "comparison_date": "2026-12-17",
           "comparison_value": 24420.179688,
           "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-19 21:28Z",
+          "source_vintage": "retrieved 2026-12-20 21:28Z",
           "change_abs": 468.0,
           "change_pct": 1.92,
-          "display_change": "+1.9%",
-          "week_comparison_date": "2026-12-11",
-          "week_comparison_value": 23587.960938,
-          "week_change_pct": 5.51,
-          "display_week_change": "+5.5% wk"
+          "display_change": "+1.9%"
         },
         {
           "id": "au2y",
@@ -275,13 +251,9 @@
           "comparison_date": "2026-12-15",
           "comparison_value": 4.461,
           "freshness_state": "scheduled_lag",
-          "source_vintage": "retrieved 2026-12-19 21:28Z",
+          "source_vintage": "retrieved 2026-12-20 21:28Z",
           "change_bp": 0.4,
-          "display_change": "±0 bp",
-          "week_comparison_date": "2026-12-09",
-          "week_comparison_value": 4.545,
-          "week_change_bp": -8.0,
-          "display_week_change": "−8 bp wk"
+          "display_change": "±0 bp"
         },
         {
           "id": "au_curve",
@@ -311,7 +283,7 @@
           "change_bp": -0.4,
           "display_change": "±0 bp",
           "freshness_state": "scheduled_lag",
-          "source_vintage": "retrieved 2026-12-19 21:28Z",
+          "source_vintage": "retrieved 2026-12-20 21:28Z",
           "note": "Derived from lagged RBA F2 legs; not a live curve mark."
         },
         {
@@ -340,13 +312,9 @@
           "comparison_date": "2026-12-17",
           "comparison_value": 4.99,
           "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-19 21:28Z",
+          "source_vintage": "retrieved 2026-12-20 21:28Z",
           "change_bp": -1.0,
-          "display_change": "−1 bp",
-          "week_comparison_date": "2026-12-11",
-          "week_comparison_value": 4.88,
-          "week_change_bp": 10.0,
-          "display_week_change": "+10 bp wk"
+          "display_change": "−1 bp"
         },
         {
           "id": "us2y",
@@ -374,13 +342,9 @@
           "comparison_date": "2026-12-17",
           "comparison_value": 4.81,
           "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-19 21:28Z",
+          "source_vintage": "retrieved 2026-12-20 21:28Z",
           "change_bp": 0.0,
-          "display_change": "±0 bp",
-          "week_comparison_date": "2026-12-11",
-          "week_comparison_value": 4.74,
-          "week_change_bp": 7.0,
-          "display_week_change": "+7 bp wk"
+          "display_change": "±0 bp"
         },
         {
           "id": "brent_fut",
@@ -401,22 +365,18 @@
           "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
           "official": false,
           "source_label": "delayed, unofficial",
-          "value": 90.019997,
-          "display_value": "90.02",
+          "value": 87.800003,
+          "display_value": "87.80",
           "market_session_date": "2026-12-18",
           "observation_timestamp_utc": "2026-12-18T21:59:30Z",
           "as_of_sydney": "19 Dec 2026, 08:59 AEDT",
           "comparison_date": "2026-12-17",
           "comparison_value": 89.660004,
           "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-19 21:28Z",
-          "change_abs": 0.36,
-          "change_pct": 0.4,
-          "display_change": "+0.4%",
-          "week_comparison_date": "2026-12-11",
-          "week_comparison_value": 84.769997,
-          "week_change_pct": 6.19,
-          "display_week_change": "+6.2% wk"
+          "source_vintage": "retrieved 2026-12-20 21:28Z",
+          "change_abs": -1.86,
+          "change_pct": -2.07,
+          "display_change": "−2.1%"
         },
         {
           "id": "gold_fut",
@@ -445,14 +405,10 @@
           "comparison_date": "2026-12-17",
           "comparison_value": 3734.600098,
           "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-19 21:28Z",
+          "source_vintage": "retrieved 2026-12-20 21:28Z",
           "change_abs": -56.7,
           "change_pct": -1.52,
-          "display_change": "−1.5%",
-          "week_comparison_date": "2026-12-11",
-          "week_comparison_value": 3743.699951,
-          "week_change_pct": -1.76,
-          "display_week_change": "−1.8% wk"
+          "display_change": "−1.5%"
         },
         {
           "id": "rba_cash",
@@ -480,7 +436,7 @@
           "comparison_date": "2026-11-03",
           "comparison_value": 4.6,
           "freshness_state": "scheduled_lag",
-          "source_vintage": "retrieved 2026-12-19 21:28Z",
+          "source_vintage": "retrieved 2026-12-20 21:28Z",
           "change_bp": 25.0,
           "display_change": "last move +25 bp (4 Nov)"
         },
@@ -531,96 +487,138 @@
         "id": "market-drivers",
         "cards": [
           {
-            "id": "us-close-holiday-week-ahead-1220",
-            "headline": "S&P 500 finishes week up 3.3%; thin holiday trade ahead",
-            "takeaway": "Official Friday US closes confirm Wall Street's strongest three-day rally since April 2025, shifting focus to thin Christmas-week liquidity and Thursday's (AEDT) US PCE print.",
+            "id": "asx-monday-open-santa-rally-1221",
+            "headline": "ASX set to open higher as Wall Street rally extends",
+            "takeaway": "Pre-open futures point to a 0.3% to 0.5% gain at 10:00 am AEDT after Friday's US tech-led rebound.",
             "tags": [
-              "US equities",
-              "Volatility",
-              "Week ahead"
+              "ASX 200",
+              "Wall Street",
+              "Equities"
             ],
-            "key_figure": "S&P 500: 7,301.3 (+1.5% Fri, +3.3% wk, 18 Dec)",
-            "new_since_last_issue": "Replaces Saturday's Thursday-close snapshot with official Friday 18 December closes: S&P 500 +1.5% (+3.3% wk), Nasdaq +1.9% (+5.5% wk), and VIX down 2.99 points to 17.39 (−5.86 pts wk).",
-            "what_happened": "US equities extended their rebound through Friday's official close, with the S&P 500 rising 1.5% to 7,301.3 (+3.3% on the week) and the Nasdaq Composite advancing 1.9% to 24,888.2 (+5.5% on the week), led by cybersecurity and technology shares ([CNBC](https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html)). The Cboe VIX dropped 2.99 points on Friday to 17.39, down 5.86 points over the week. From Tuesday's close through Friday, the S&P 500 gained 5.9% and the Nasdaq 7.7%, marking both indexes' best three-day stretch since April 2025 ([AP News](https://apnews.com/article/wall-street-stocks-dow-nasdaq-d4b680a5fa081093dd08a4b022ae55ac)).",
-            "why_it_matters": "With US, UK and Australian markets closing early on Thursday 24 December and shutting on Christmas Day, thinner order books could amplify price swings around Wednesday US (Thursday AEDT) inflation and GDP releases ([Morningstar / Dow Jones](https://www.morningstar.com/news/dow-jones/202612183204/week-ahead-for-fx-bonds-low-liquidity-over-festive-period-could-bring-increased-volatility)).",
-            "market_reaction": "All three major US benchmarks returned to positive territory for 2026 by Friday's close, with the S&P 500 up more than 6% year-to-date ([CNBC](https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html)).",
-            "what_to_watch": "Wednesday US (Thursday morning AEDT) releases of November PCE inflation, Q3 final GDP, durable goods orders and new home sales, followed by early Christmas Eve closes.",
-            "competing_views": [
-              {
-                "who": "LMAX Group (Joel Kruger)",
-                "view": "Said thinning year-end liquidity alongside persistent inflation risks, elevated energy prices and stretched positioning raises the risk of sharper moves as investors reduce exposure and lock in profits.",
-                "source": {
-                  "label": "Morningstar / Dow Jones: Week Ahead for FX, Bonds",
-                  "url": "https://www.morningstar.com/news/dow-jones/202612183204/week-ahead-for-fx-bonds-low-liquidity-over-festive-period-could-bring-increased-volatility",
-                  "claim_type": "opinion",
-                  "date": "18 Dec 2026",
-                  "perspective": "FX & market strategist"
-                }
-              },
-              {
-                "who": "Investec Economics",
-                "view": "Noted that Bank of America's December global fund managers survey showed continued bullishness, supporting prospects for a pre-Christmas rally, though markets must still adjust to higher interest rates.",
-                "source": {
-                  "label": "Morningstar / Dow Jones: Week Ahead for FX, Bonds",
-                  "url": "https://www.morningstar.com/news/dow-jones/202612183204/week-ahead-for-fx-bonds-low-liquidity-over-festive-period-could-bring-increased-volatility",
-                  "claim_type": "forecast",
-                  "date": "18 Dec 2026",
-                  "perspective": "UK investment bank"
-                }
-              }
-            ],
+            "key_figure": "S&P 500 +1.5% to 7,301.3 (Fri 18 Dec close)",
+            "new_since_last_issue": "Monday morning Australian pre-open futures readings (6:55 am–7:30 am AEDT) point to a 0.3% to 0.5% lift on the ASX 200 at 10:00 am.",
+            "what_happened": "US equities rose for a third consecutive session on Friday, with the S&P 500 up 1.5% to 7,301.3, the Nasdaq Composite up 1.9% to 24,888.2, and the VIX down 2.99 points to 17.39. Gains were led by consumer stocks and large-cap technology names including Microsoft and Apple, alongside an uptick in the University of Michigan consumer sentiment survey. On Monday morning in Sydney, pre-open reporting showed ASX 200 futures pointing to a 0.3% to 0.5% gain (ASX SPI 200 futures are unavailable on our dashboard) following Friday's 0.7% ASX 200 close at 8,788.3.",
+            "why_it_matters": "A firmer open would help the local market recover part of last week's 1% drop as holiday-thinned liquidity sets in ahead of Thursday's early 2:10 pm AEDT Christmas Eve close.",
+            "market_reaction": "In Friday's US session, European indices also finished higher (DAX +1.2%, FTSE +0.8%, Eurostoxx +1.1%), while US 10-year Treasury yields eased 1 bp to 4.98% and 2-year yields held at 4.81%.",
+            "what_to_watch": "Whether local buying holds past the 10:00 am AEDT open and how Asian equities trade into China's 12:15 pm AEDT lending-rate fixing.",
             "sources": [
               {
-                "label": "CNBC: Stock market close 18 December 2026",
-                "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+                "label": "ABC News: Markets live updates (21 Dec 2026)",
+                "url": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310",
                 "claim_type": "reporting",
-                "date": "18 Dec 2026",
-                "perspective": "US business TV"
+                "perspective": "Australian public broadcaster",
+                "date": "21 Dec 2026"
               },
               {
-                "label": "AP News: How major US stock indexes fared Friday 18 Dec 2026",
-                "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-d4b680a5fa081093dd08a4b022ae55ac",
+                "label": "AFR: ASX set to rise as Wall Street revives hopes of a Santa rally",
+                "url": "https://www.afr.com/markets/equity-markets/asx-set-to-rise-as-wall-street-revives-hopes-of-santa-rally-20261220-p61nr5",
                 "claim_type": "reporting",
-                "date": "18 Dec 2026",
-                "perspective": "US wire"
+                "perspective": "Australian financial press",
+                "date": "20 Dec 2026"
               },
               {
-                "label": "Morningstar / Dow Jones: Week Ahead for FX, Bonds",
-                "url": "https://www.morningstar.com/news/dow-jones/202612183204/week-ahead-for-fx-bonds-low-liquidity-over-festive-period-could-bring-increased-volatility",
+                "label": "SMH: Wall Street rallies again, ASX set for gains",
+                "url": "https://www.smh.com.au/business/markets/asx-set-to-rise-as-wall-street-surges-again-20261221-p61nuh.html",
                 "claim_type": "reporting",
-                "date": "18 Dec 2026",
-                "perspective": "US financial wire"
+                "perspective": "Australian metropolitan press",
+                "date": "21 Dec 2026"
               }
             ]
           },
           {
-            "id": "gold-usd-thin-trade-1220",
-            "headline": "Gold closes 1.8% lower on week as US dollar hits 21-month high",
-            "takeaway": "Official Friday COMEX gold settlement and a 21-month US dollar peak put Thursday's (AEDT) US PCE print in focus for bullion and the Australian dollar.",
+            "id": "oil-basra-pumping-halt-1221",
+            "headline": "Drone strike halts Basra oil pumping as Hormuz attacks widen",
+            "takeaway": "Iraq's Basra Oil Company suspended pumping after a Sunday tanker strike, while US officials say 80% of Hormuz flows are moving.",
             "tags": [
-              "Gold",
-              "FX",
-              "US dollar"
+              "Oil",
+              "Middle East",
+              "Energy"
             ],
-            "key_figure": "Gold (COMEX): US$3,677.9/oz (−1.5% Fri, −1.8% wk, 18 Dec)",
-            "new_since_last_issue": "Friday's official COMEX gold close fell 1.5% to US$3,677.9/oz (−1.8% wk) as the US Dollar Index pushed above 106.50 to its highest level since March 2025.",
-            "what_happened": "COMEX gold futures fell 1.5% on Friday to settle at US$3,677.9/oz, finishing the week down 1.8% as US Treasury yields climbed toward 5% and the US Dollar Index (DXY) rose above 106.50 to a 21-month high ([FXStreet](https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-us-pce-inflation-before-the-christmas-break-202612181729)). The Australian dollar briefly dipped below US$0.64 earlier in the week before rebounding 0.98% on Friday to close at US$0.6466 (−0.4% wk on RBA 4pm data) ([AMP](https://www.amp.com.au/resources/insights-hub/weekly-market-update-18-12-2026-amp)).",
-            "why_it_matters": "A stronger US dollar and higher US real yields increase the opportunity cost of holding non-yielding gold and keep pressure on commodity-linked currencies such as the AUD, though a weaker AUD cushions Australian exporters ([AMP](https://www.amp.com.au/resources/insights-hub/weekly-market-update-18-12-2026-amp)).",
-            "what_to_watch": "Whether US November core PCE surprises to the downside on Thursday morning AEDT, which could pull US yields and DXY back from 21-month highs during thin holiday FX trade.",
-            "sources": [
+            "key_figure": "Brent futures US$87.80 (−2.1%, Fri 18 Dec dashboard close)",
+            "new_since_last_issue": "On Sunday 20 December, a drone struck a tanker at Iraq's Basra ship-to-ship loading area, halting crude pumping, while Secretary of State Marco Rubio said Strait of Hormuz flows have returned to 80% of pre-war levels.",
+            "what_happened": "An unidentified drone struck the funnel of the Marshall Islands-flagged tanker SHT2 in Iraqi territorial waters off Basra on Sunday, with debris hitting the nearby Panama-flagged Ophelia 1, according to Iraqi security and port sources. No crew injuries were reported, and a Basra Oil Company source said crude pumping was temporarily halted as a precaution to clear the loading area. Separately, Iran's Islamic Revolutionary Guard Corps reported explosions and fires on two tankers in the Strait of Hormuz and warned it could disrupt ship-to-ship transfers as Washington said its blockade had reduced Iran's seaborne crude exports to zero. In a Fox News interview reported Sunday, US Secretary of State Marco Rubio said 20 to 30 energy vessels transit the Strait each night—restoring flows to 80% of pre-war levels with only Iranian crude blocked—while acknowledging vessels still face frequent fire and natural gas exports remain harder.",
+            "why_it_matters": "Disruptions at Iraqi loading terminals and Gulf ship-to-ship hubs add upside risk to global crude prices, feeding directly into ASX energy producers, airline costs and central-bank inflation paths.",
+            "market_reaction": "Front-month Brent futures on our dashboard closed Friday at US$87.80 (−2.1%), while Monday morning Australian market reporting quoted Brent futures near US$90.01/bbl (+0.4%) after a weekly rise of more than 6%. Dated Brent spot (FRED) is unavailable today.",
+            "what_to_watch": "Duration of the Basra pumping halt, Monday Asian crude trading, and any further attacks on offshore transfer areas off Fujairah, Oman or Iraq.",
+            "competing_views": [
               {
-                "label": "FXStreet: Forecasting the upcoming week — US PCE before Christmas",
-                "url": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-us-pce-inflation-before-the-christmas-break-202612181729",
-                "claim_type": "reporting",
-                "date": "18 Dec 2026",
-                "perspective": "FX market analysis"
+                "who": "Goldman Sachs (cited by Benzinga)",
+                "view": "Expects Brent crude to average US$80/bbl and WTI US$73/bbl in 2027, projecting a 2 million barrel-a-day global surplus next year.",
+                "source": {
+                  "label": "Benzinga: Crude oil jumps as Iran widens attacks, banks see lower 2027 prices",
+                  "url": "https://www.benzinga.com/markets/commodities/26/12/64327221/crude-oil-jumps-as-iran-widens-attacks-but-goldman-jpmorgan-and-bofa-see-prices-falling-in-2027",
+                  "claim_type": "forecast",
+                  "perspective": "financial media citing investment bank",
+                  "date": "20 Dec 2026"
+                }
               },
               {
-                "label": "AMP: Weekly market update (18 Dec 2026)",
-                "url": "https://www.amp.com.au/resources/insights-hub/weekly-market-update-18-12-2026-amp",
+                "who": "JPMorgan and Bank of America (cited by Benzinga)",
+                "view": "JPMorgan targets Brent at US$70/bbl in H1 2027 falling to US$60/bbl in H2; Bank of America expects oil prices to average US$80/bbl in 2027.",
+                "source": {
+                  "label": "Benzinga: Crude oil jumps as Iran widens attacks, banks see lower 2027 prices",
+                  "url": "https://www.benzinga.com/markets/commodities/26/12/64327221/crude-oil-jumps-as-iran-widens-attacks-but-goldman-jpmorgan-and-bofa-see-prices-falling-in-2027",
+                  "claim_type": "forecast",
+                  "perspective": "financial media citing investment banks",
+                  "date": "20 Dec 2026"
+                }
+              }
+            ],
+            "comparison": {
+              "title": "Which Brent crude figure?",
+              "why_different": "Different contract feeds and timestamps. Our dashboard pulls Yahoo Finance NYMEX Brent financial futures (BZ=F) Friday close, whereas ABC News and Benzinga cite ICE Brent front-month futures around Monday's Asian open and Sunday commentary. FRED's EIA Dated Brent spot series is unavailable today due to a 403 error.",
+              "resolution": "explained",
+              "rows": [
+                {
+                  "source": "Dashboard (Yahoo Finance BZ=F)",
+                  "url": "https://finance.yahoo.com/quote/BZ=F/",
+                  "figure": "US$87.80 (−2.1%)",
+                  "measure": "Front-month Brent financial futures close",
+                  "timestamp": "18 Dec 2026 close (19 Dec 08:59 AEDT)",
+                  "method": "Yahoo Finance daily close",
+                  "status": "primary measured"
+                },
+                {
+                  "source": "ABC News morning snapshot",
+                  "url": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310",
+                  "figure": "US$90.01 (+0.4%)",
+                  "measure": "Brent crude futures",
+                  "timestamp": "21 Dec 2026, ~7:00 am AEDT",
+                  "method": "Market quote snapshot",
+                  "status": "independently reported"
+                },
+                {
+                  "source": "Benzinga",
+                  "url": "https://www.benzinga.com/markets/commodities/26/12/64327221/crude-oil-jumps-as-iran-widens-attacks-but-goldman-jpmorgan-and-bofa-see-prices-falling-in-2027",
+                  "figure": "US$90.60",
+                  "measure": "Brent crude benchmark",
+                  "timestamp": "20 Dec 2026",
+                  "method": "Market report quote",
+                  "status": "independently reported"
+                }
+              ]
+            },
+            "sources": [
+              {
+                "label": "Euronews: Drone strike halts oil pumping in Basra",
+                "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
                 "claim_type": "reporting",
-                "date": "18 Dec 2026",
-                "perspective": "Australian asset manager"
+                "perspective": "European broadcaster citing Al Jazeera, Reuters and AP",
+                "date": "20 Dec 2026"
+              },
+              {
+                "label": "The National: Iran issues threat over ship-to-ship oil transfers",
+                "url": "https://www.thenationalnews.com/news/gulf/2026/12/20/iran-issues-threat-over-ship-to-ship-oil-transfers-in-strait-of-hormuz-escalation/",
+                "claim_type": "reporting",
+                "perspective": "Gulf regional outlet",
+                "date": "20 Dec 2026"
+              },
+              {
+                "label": "BusinessToday: Rubio says Strait of Hormuz oil flows are 80% back",
+                "url": "https://www.businesstoday.in/world/story/rubio-says-strait-of-hormuz-oil-flows-are-80-back-leaving-only-iranian-crude-blocked-574567-2026-12-20",
+                "claim_type": "official_statement",
+                "perspective": "Indian business press citing Fox News interview",
+                "date": "20 Dec 2026"
               }
             ]
           }
@@ -630,106 +628,108 @@
         "id": "australia-asx",
         "cards": [
           {
-            "id": "rba-minutes-recession-debate-1220",
-            "headline": "RBA minutes due Tuesday as AMP flags 2027 mild recession and four cuts",
-            "takeaway": "Economists are splitting over how soon the RBA will pivot from its 4.85% cash rate, making Tuesday's December meeting minutes the week's key local release.",
+            "id": "asx-tech-commodities-split-1221",
+            "headline": "ASX enters four-day week near flat for 2026 as bulk metals soften",
+            "takeaway": "Low AI exposure left the local bourse trailing Wall Street last week, with iron ore and gold weaker into Monday.",
             "tags": [
-              "RBA",
-              "Australia",
-              "Rates"
+              "ASX 200",
+              "Commodities",
+              "AUD"
             ],
-            "key_figure": "RBA cash rate: 4.85% (as of 17 Dec); AMP 2027 forecast: 3.85%",
-            "new_since_last_issue": "AMP's 18 December weekly update revised its 2027 Australian outlook to a mild recession (55% probability) and four 25 bp RBA rate cuts starting in May, sharpening the contrast with major-bank views ahead of Tuesday's minutes.",
-            "what_happened": "The Reserve Bank of Australia releases minutes of its 8 December Monetary Policy Board meeting on Tuesday at 11:30 am AEDT ([Newsquawk](https://www.newsquawk.com/daily/5914-week-in-focus-21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc)). At that meeting, the Board unanimously held the cash rate at 4.85%, stating inflation remained elevated and broad-based while unemployment had risen more than anticipated. On Friday, AMP revised its 2027 forecast to allow for a mild recession across two quarters and four 25 bp RBA cuts starting in May to bring the cash rate to 3.85% by end-2027 ([AMP](https://www.amp.com.au/resources/insights-hub/weekly-market-update-18-12-2026-amp)).",
-            "why_it_matters": "Tuesday's minutes will show how much weight the Board placed on rising unemployment and property-price weakness versus sticky inflation, shaping expectations for the RBA's February decision and Australian bond yields.",
-            "what_to_watch": "Any detail in Tuesday's minutes on the Board's threshold for easing versus holding restrictive settings into early 2027.",
+            "key_figure": "S&P/ASX 200 8,788.3 (+0.7% Fri); AUD/USD 0.6466 (+0.98% Fri)",
+            "new_since_last_issue": "Monday morning Australian market wrap notes iron ore finished Friday down 0.5% at US$86.20/tonne and LME copper down 0.4% at US$11,952/tonne, leaving the ASX 200 roughly where it started 2026.",
+            "what_happened": "Last week's 1% decline on the S&P/ASX 200 left the benchmark almost back at its opening level for 2026, lagging Wall Street's AI-driven rebound as Australia's heavier weighting to financials and resources limited its exposure to AI-linked gains. On Friday, the ASX 200 rose 0.7% to 8,788.3 and AUD/USD rose 0.98% to 0.6466 (RBA 4:00 pm fix), while COMEX gold futures fell 1.5% to US$3,677.9. Separate Monday morning reporting showed iron ore ended Friday down 0.5% at US$86.20/tonne (iron ore 62% Fe is unavailable on our dashboard) and LME copper fell 0.4% to US$11,952/tonne.",
+            "why_it_matters": "Softer iron ore and bullion prices could cap early gains for ASX materials stocks even if local tech and industrials follow Wall Street higher in this week's shortened four-day schedule.",
+            "what_to_watch": "Sector leadership between major banks and iron ore miners at the 10:00 am AEDT open, plus Thursday's 2:10 pm AEDT early ASX close.",
             "competing_views": [
               {
                 "who": "AMP (Dr Shane Oliver)",
-                "view": "Forecasts a mild Australian recession (55% probability) driven by cost-of-living pressures, prior rate hikes and falling home prices, with four 25 bp RBA cuts starting May 2027 to 3.85%.",
+                "view": "Notes Australian shares have averaged a 0.9% gain over the final two weeks of December in 10 of the past 16 years, but cautions higher oil prices, global rate hikes and domestic downturn risk keep near-term uncertainty elevated.",
                 "source": {
                   "label": "AMP: Weekly market update (18 Dec 2026)",
                   "url": "https://www.amp.com.au/resources/insights-hub/weekly-market-update-18-12-2026-amp",
-                  "claim_type": "forecast",
-                  "date": "18 Dec 2026",
-                  "perspective": "Australian asset manager"
-                }
-              },
-              {
-                "who": "CBA (cited by Newsquawk)",
-                "view": "Pencils in RBA cuts for August and November 2027, but views near-term risks as tilted toward a higher cash rate and has described the February meeting as live.",
-                "source": {
-                  "label": "Newsquawk: Week in Focus 21–24 December 2026",
-                  "url": "https://www.newsquawk.com/daily/5914-week-in-focus-21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc",
-                  "claim_type": "forecast",
-                  "date": "18 Dec 2026",
-                  "perspective": "major Australian bank"
-                }
-              },
-              {
-                "who": "Westpac and Goldman Sachs (cited by Newsquawk)",
-                "view": "Both forecast the first RBA rate cut in August 2027, later than AMP's May start.",
-                "source": {
-                  "label": "Newsquawk: Week in Focus 21–24 December 2026",
-                  "url": "https://www.newsquawk.com/daily/5914-week-in-focus-21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc",
-                  "claim_type": "forecast",
-                  "date": "18 Dec 2026",
-                  "perspective": "major bank / global investment bank"
+                  "claim_type": "opinion",
+                  "perspective": "Australian asset manager",
+                  "date": "18 Dec 2026"
                 }
               }
             ],
             "sources": [
               {
-                "label": "AMP: Weekly market update (18 Dec 2026)",
-                "url": "https://www.amp.com.au/resources/insights-hub/weekly-market-update-18-12-2026-amp",
-                "claim_type": "forecast",
-                "date": "18 Dec 2026",
-                "perspective": "Australian asset manager"
+                "label": "ABC News: Markets live updates (21 Dec 2026)",
+                "url": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310",
+                "claim_type": "reporting",
+                "perspective": "Australian public broadcaster",
+                "date": "21 Dec 2026"
+              },
+              {
+                "label": "AFR: ASX set to rise as Wall Street revives hopes of a Santa rally",
+                "url": "https://www.afr.com/markets/equity-markets/asx-set-to-rise-as-wall-street-revives-hopes-of-santa-rally-20261220-p61nr5",
+                "claim_type": "reporting",
+                "perspective": "Australian financial press",
+                "date": "20 Dec 2026"
+              },
+              {
+                "label": "RBA: Key indicators and exchange rates",
+                "url": "https://www.rba.gov.au/",
+                "claim_type": "measurement",
+                "perspective": "primary central bank data",
+                "date": "18 Dec 2026"
+              }
+            ]
+          },
+          {
+            "id": "rba-minutes-preview-1221",
+            "headline": "RBA December minutes tomorrow test February live-meeting debate",
+            "takeaway": "Tuesday's 11:30 am AEDT minutes are the final local policy catalyst of 2026 with the cash rate at 4.85%.",
+            "tags": [
+              "RBA",
+              "Rates",
+              "Australia"
+            ],
+            "key_figure": "RBA cash rate target 4.85%; October CPI 4.9% y/y",
+            "new_since_last_issue": "Focus shifts to tomorrow's 11:30 am AEDT release as Australian bond yields remain lagged on official RBA F2 data (10Y 4.67%, 2Y 4.46% as of 16 December).",
+            "what_happened": "The Reserve Bank of Australia will publish the minutes of its 8 December Monetary Policy Board meeting tomorrow at 11:30 am AEDT. At that meeting, the Board unanimously held the cash rate target at 4.85%—describing financial conditions as needing to stay restrictive for some time amid broad-based inflation (annual October CPI stood at 4.9%), while Governor Michele Bullock said the Board only considered holding and will reassess in February whether inflation is easing. Markets will scrutinise the minutes for the Board's labour-market assessment after November unemployment unexpectedly dipped to 4.8%.",
+            "why_it_matters": "Any language indicating the Board discussed a higher terminal rate or tolerated softer growth to contain inflation would move Australian bond yields, bank valuations and AUD/USD ahead of the 9 February 2027 decision.",
+            "what_to_watch": "Tuesday's 11:30 am AEDT RBA minutes and the next monthly CPI update scheduled for 6 January 2027.",
+            "competing_views": [
+              {
+                "who": "CBA (cited by Newsquawk)",
+                "view": "Sees near-term risks tilted towards a higher cash rate and describes February as live, while forecasting cuts in August and November 2027.",
+                "source": {
+                  "label": "Newsquawk: Week in Focus 21–24 December 2026",
+                  "url": "https://www.newsquawk.com/daily/5914-week-in-focus-21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc",
+                  "claim_type": "forecast",
+                  "perspective": "major Australian bank",
+                  "date": "18 Dec 2026"
+                }
+              },
+              {
+                "who": "Westpac and Goldman Sachs (cited by Newsquawk)",
+                "view": "Both forecast the first RBA rate cut in August 2027.",
+                "source": {
+                  "label": "Newsquawk: Week in Focus 21–24 December 2026",
+                  "url": "https://www.newsquawk.com/daily/5914-week-in-focus-21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc",
+                  "claim_type": "forecast",
+                  "perspective": "major bank / global investment bank",
+                  "date": "18 Dec 2026"
+                }
+              }
+            ],
+            "sources": [
+              {
+                "label": "RBA: Monetary policy and key indicators",
+                "url": "https://www.rba.gov.au/",
+                "claim_type": "official_statement",
+                "perspective": "primary central bank",
+                "date": "18 Dec 2026"
               },
               {
                 "label": "Newsquawk: Week in Focus 21–24 December 2026",
                 "url": "https://www.newsquawk.com/daily/5914-week-in-focus-21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc",
                 "claim_type": "reporting",
-                "date": "18 Dec 2026",
-                "perspective": "market wire"
-              },
-              {
-                "label": "RBA: Monetary Policy Decision Statement (8 Dec 2026)",
-                "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
-                "claim_type": "official_statement",
-                "date": "8 Dec 2026",
-                "perspective": "central bank"
-              }
-            ]
-          },
-          {
-            "id": "asx-rotation-holiday-week-1220",
-            "headline": "ASX enters shortened week after bank selling leaves index down 1.0%",
-            "takeaway": "Heavyweight financials dragged the ASX 200 lower last week even as small caps and technology rallied, setting up a four-day pre-Christmas trading week.",
-            "tags": [
-              "ASX 200",
-              "Financials",
-              "Week ahead"
-            ],
-            "key_figure": "S&P/ASX 200: 8,788.3 (+0.7% Fri, −1.0% wk, 18 Dec)",
-            "new_since_last_issue": "Full weekly sector breakdown shows financials fell 4.81% while technology jumped 7.95% and the Small Ordinaries climbed 2.40%, ahead of Monday's China LPR fixing and Thursday's 2:10 pm AEDT early close.",
-            "what_happened": "The S&P/ASX 200 finished Friday at 8,788.3 (+0.7% on the day, −1.0% over the week), underperforming US benchmarks as concentrated selling in major banks pulled financials down 4.81% for the week ([SmallCaps](https://smallcaps.com.au/article/weekly-wrap-bank-selling-leaves-asx-200-down-0-97-for-week-as-small-caps-rise)). Beneath the headline index, the S&P/ASX Small Ordinaries rose 2.40% and technology gained 7.95%. Lower local exposure to AI shares, domestic downturn concerns and cyber-attack disruptions also weighed on the broader benchmark ([AMP](https://www.amp.com.au/resources/insights-hub/weekly-market-update-18-12-2026-amp)).",
-            "why_it_matters": "With ASX SPI 200 futures unavailable on free feeds, Monday's open will digest Friday's US tech-led rally alongside China's 12:15 pm AEDT Loan Prime Rate fixing, before liquidity thins into Thursday's shortened Christmas Eve session (closing auction 2:10 pm AEDT).",
-            "what_to_watch": "Whether Friday's US tech strength extends ASX technology outperformance on Monday, and whether Tuesday's RBA minutes stabilise bank stocks.",
-            "sources": [
-              {
-                "label": "SmallCaps: Weekly Wrap — Bank selling leaves ASX 200 down 0.97%",
-                "url": "https://smallcaps.com.au/article/weekly-wrap-bank-selling-leaves-asx-200-down-0-97-for-week-as-small-caps-rise",
-                "claim_type": "reporting",
-                "date": "18 Dec 2026",
-                "perspective": "Australian equities press"
-              },
-              {
-                "label": "AMP: Weekly market update (18 Dec 2026)",
-                "url": "https://www.amp.com.au/resources/insights-hub/weekly-market-update-18-12-2026-amp",
-                "claim_type": "reporting",
-                "date": "18 Dec 2026",
-                "perspective": "Australian asset manager"
+                "perspective": "market wire",
+                "date": "18 Dec 2026"
               }
             ]
           }
@@ -739,118 +739,146 @@
         "id": "rates-expectations",
         "cards": [
           {
-            "id": "fed-williams-white-house-pce-1220",
-            "headline": "NY Fed's Williams flags AI-driven inflation as White House urges cuts",
-            "takeaway": "Friday afternoon remarks from New York Fed President John Williams and NEC Director Kevin Hassett sharpened the policy divide ahead of Thursday's (AEDT) US November PCE release.",
+            "id": "china-lpr-decision-today-1221",
+            "headline": "China expected to hold lending rates for 19th month today",
+            "takeaway": "All 26 respondents in a Reuters poll expect the PBoC to keep 1Y LPR at 3.00% and 5Y at 3.50% at 12:15 pm AEDT.",
             "tags": [
-              "Federal Reserve",
-              "US yields",
-              "PCE"
+              "China",
+              "PBoC",
+              "Commodities"
             ],
-            "key_figure": "US 10Y: 4.98% (−1 bp Fri, +10 bp wk, 18 Dec)",
-            "new_since_last_issue": "Williams told CNBC Friday afternoon (after Saturday's dashboard cutoff) that AI-driven demand will likely require 'somewhat higher rates', directly contrasting with Hassett's case for rate cuts; US 10Y settled Friday at 4.98% (+10 bp wk) and US 2Y at 4.81% (+7 bp wk).",
-            "what_happened": "In a Friday afternoon CNBC interview, New York Federal Reserve President and FOMC Vice Chair John Williams said AI-related investment and spending are creating 'a pretty significant and more persistent demand shock' that will likely require 'somewhat higher rates' ([CNBC](https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html)). Earlier on the same programme, White House National Economic Council Director Kevin Hassett said FOMC members 'might be overplaying their hand' and stated President Trump believes supply-shock growth allows for rate cuts, citing a 1.9% six-month CPI rate versus 3.7% year-on-year in November. Over the week, US 10-year Treasury yields rose 10 bp to 4.98% and 2-year yields rose 7 bp to 4.81%, widening the gap with Australian 10-year yields at 4.67% (−9 bp wk to 16 Dec) and 2-year yields at 4.46% (−8 bp wk).",
-            "why_it_matters": "Markets already price roughly 20 bp of tightening—about an 80% chance of a 25 bp hike—for the 27 January FOMC meeting ([Newsquawk](https://www.newsquawk.com/daily/5914-week-in-focus-21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc), [FXStreet](https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-us-pce-inflation-before-the-christmas-break-202612181729)). Thursday's (AEDT) November PCE release will test whether US yields break above 5% or retrace.",
-            "priced_in": "Approximately 80% probability of a 25 bp Federal Reserve rate hike on 27 January (as of 18 Dec 2026, per Newsquawk and FXStreet); Australian RBA market pricing unavailable from a named dated source.",
-            "what_to_watch": "November headline and core PCE inflation on Thursday morning AEDT (forecast core PCE at 3.3% y/y and 0.2% m/m per FXStreet).",
-            "competing_views": [
-              {
-                "who": "John Williams (NY Fed President)",
-                "view": "Said AI-related investment and spending are creating persistent demand-driven inflation pressures that will likely require somewhat higher interest rates.",
-                "source": {
-                  "label": "CNBC: Williams says AI-driven inflation likely will require higher rates",
-                  "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-                  "claim_type": "official_statement",
-                  "date": "18 Dec 2026",
-                  "perspective": "US central bank"
-                }
-              },
-              {
-                "who": "Kevin Hassett (White House NEC Director)",
-                "view": "Said the FOMC may be relying on an outdated Phillips-curve framework and that waning supply shocks and a 1.9% six-month CPI rate support cutting rates.",
-                "source": {
-                  "label": "CNBC: Williams says AI-driven inflation likely will require higher rates",
-                  "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-                  "claim_type": "official_statement",
-                  "date": "18 Dec 2026",
-                  "perspective": "US White House"
-                }
-              },
-              {
-                "who": "Oxford Economics",
-                "view": "Nowcasts headline November PCE easing to 3.7% y/y (from 3.8% in October) with no relief in core inflation (cited by Newsquawk as +0.2% m/m and 3.3% y/y), supporting 25 bp Fed hikes in both January and March 2027.",
-                "source": {
-                  "label": "Oxford Economics: US PCE nowcast",
-                  "url": "https://www.oxfordeconomics.com/resource/us-pce-nowcast-broad-inflation-pressures-strengthen-case-for-january-rate-hike/",
-                  "claim_type": "forecast",
-                  "date": "16 Dec 2026",
-                  "perspective": "economic consultancy"
-                }
-              },
-              {
-                "who": "Pantheon Macroeconomics (cited by Newsquawk)",
-                "view": "Forecasts a slightly firmer November core PCE monthly rise of 0.26% m/m.",
-                "source": {
-                  "label": "Newsquawk: Week in Focus 21–24 December 2026",
-                  "url": "https://www.newsquawk.com/daily/5914-week-in-focus-21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc",
-                  "claim_type": "forecast",
-                  "date": "18 Dec 2026",
-                  "perspective": "macro research"
-                }
-              }
-            ],
+            "key_figure": "1Y LPR 3.00% / 5Y LPR 3.50% (consensus unchanged)",
+            "new_since_last_issue": "Decision day arrives at 12:15 pm AEDT today, the second LPR fixing since the overnight reverse repo rate (1.25%) became China's main policy rate.",
+            "what_happened": "The People's Bank of China sets its December Loan Prime Rates today at 12:15 pm AEDT. Every one of the 26 market participants surveyed by Reuters expects the one-year LPR to remain at 3.00% and the five-year benchmark at 3.50% for a 19th consecutive month. Although weak November activity data and the Central Economic Work Conference's call for an appropriately loose policy stance strengthened arguments for stimulus, analysts expect the central bank to favour targeted support rather than a broad rate cut while US tightening pressures the yuan.",
+            "why_it_matters": "An unchanged fixing would reinforce expectations of measured rather than broad-based Chinese property and infrastructure stimulus, keeping near-term upside for Australian iron ore exporters and the AUD modest.",
+            "what_to_watch": "The 12:15 pm AEDT LPR announcement and any immediate move in AUD/USD and ASX bulk miners.",
             "sources": [
-              {
-                "label": "CNBC: Williams says AI-driven inflation likely will require higher rates",
-                "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-                "claim_type": "reporting",
-                "date": "18 Dec 2026",
-                "perspective": "US business TV"
-              },
-              {
-                "label": "Oxford Economics: US PCE nowcast",
-                "url": "https://www.oxfordeconomics.com/resource/us-pce-nowcast-broad-inflation-pressures-strengthen-case-for-january-rate-hike/",
-                "claim_type": "forecast",
-                "date": "16 Dec 2026",
-                "perspective": "economic consultancy"
-              },
               {
                 "label": "Newsquawk: Week in Focus 21–24 December 2026",
                 "url": "https://www.newsquawk.com/daily/5914-week-in-focus-21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc",
                 "claim_type": "reporting",
-                "date": "18 Dec 2026",
-                "perspective": "market wire"
+                "perspective": "market wire",
+                "date": "18 Dec 2026"
+              },
+              {
+                "label": "The Economic Times (Reuters): China likely to keep benchmark lending rates unchanged for 19th straight month",
+                "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/china-likely-to-keep-benchmark-lending-rates-unchanged-for-19th-straight-month/articleshow/136845214.cms",
+                "claim_type": "reporting",
+                "perspective": "financial press citing Reuters poll",
+                "date": "18 Dec 2026"
+              },
+              {
+                "label": "China Foreign Exchange Trade System (CFETS): LPR benchmark",
+                "url": "https://www.chinamoney.com.cn/",
+                "claim_type": "measurement",
+                "perspective": "primary Chinese market operator",
+                "date": "20 Nov 2026"
               }
             ]
           },
           {
-            "id": "asia-cb-china-lpr-tokyo-cpi-1220",
-            "headline": "China LPR fixing and Tokyo CPI test Asian policy divergence",
-            "takeaway": "Following Friday's Bank of Japan rate hike to 1.50%, Monday's Chinese lending-rate decision and Thursday's Tokyo inflation print anchor Asian macro risk.",
+            "id": "boj-yen-slip-fed-divergence-1221",
+            "headline": "Yen weakens past 161 per dollar as BoJ hike trails Fed hawkishness",
+            "takeaway": "Despite raising rates to 1.50% on Friday, Governor Ueda's lack of a preset hiking pace left the yen vulnerable.",
             "tags": [
-              "China",
-              "Japan",
-              "Central banks"
+              "Bank of Japan",
+              "FX",
+              "Asia"
             ],
-            "key_figure": "China LPR expected unchanged: 3.00% (1Y) / 3.50% (5Y)",
-            "new_since_last_issue": "Attention shifts from Friday's BoJ rate hike to Monday's 12:15 pm AEDT China LPR fixing and Thursday's 10:30 am AEDT Tokyo December CPI, the first inflation test since Japan raised rates to 1.50%.",
-            "what_happened": "The People's Bank of China is widely expected on Monday to keep its 1-year Loan Prime Rate at 3.00% and 5-year LPR at 3.50% for a 19th consecutive month, despite weaker November activity data and Central Economic Work Conference pledges of appropriately loose policy ([Newsquawk](https://www.newsquawk.com/daily/5914-week-in-focus-21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc)). In Japan, Thursday's Tokyo December CPI follows November core inflation at a 16-month high of 2.9% y/y and Friday's BoJ hike to 1.50%, where Governor Kazuo Ueda flagged inflation overshoot risks without pre-committing to the next hike's timing.",
-            "why_it_matters": "For Australian exporters and the AUD, a Chinese hold signals continued reliance on targeted stimulus rather than broad rate cuts, while a firm Tokyo CPI print would strengthen the case for further BoJ tightening in 2027 and support the yen.",
-            "what_to_watch": "Monday's 12:15 pm AEDT PBoC LPR announcement and Thursday's 10:30 am AEDT Tokyo December CPI.",
+            "key_figure": "USD/JPY 161.67 (early NY trade, Fri 18 Dec)",
+            "new_since_last_issue": "Post-decision trading showed the yen reversing an initial 0.5% gain to weaken to ¥161.67 per dollar as investors focused on the Federal Reserve's hawkish 2027 rate path.",
+            "what_happened": "The yen slipped to ¥161.67 per US dollar in early New York trading on Friday—reversing an earlier 0.5% rise—after the Bank of Japan raised its policy rate to 1.50% with two board members (Toichiro Asada and Ayano Sato) dissenting. Governor Kazuo Ueda pledged to consider policy changes at every meeting and flagged currency-driven inflation risks, but said he has no specific pace of rate hikes in mind. The US Dollar Index climbed above 106.50 during the week to its highest level since March 2025.",
+            "why_it_matters": "Broad US dollar strength and yen weakness tighten financial conditions across Asia and keep AUD/USD sensitive to rate-differential shifts ahead of Friday's Tokyo December CPI.",
+            "what_to_watch": "Tokyo December CPI on Friday 25 December at 10:30 am AEDT (23:30 GMT Thursday; prior 2.8% y/y headline, 2.9% y/y core; FXStreet consensus 3.2% y/y core) and any Japanese official commentary on currency volatility.",
+            "competing_views": [
+              {
+                "who": "Neil Parker, TTT Moneycorp",
+                "view": "Said Ueda's remarks were not hawkish enough to support the yen given market expectations that the next BoJ hike will not arrive until April.",
+                "source": {
+                  "label": "Japan Times (Bloomberg): Yen slips as BOJ’s Ueda struggles to out-hawk Fed",
+                  "url": "https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/",
+                  "claim_type": "opinion",
+                  "perspective": "FX strategist",
+                  "date": "19 Dec 2026"
+                }
+              }
+            ],
             "sources": [
+              {
+                "label": "Japan Times (Bloomberg): Yen slips as BOJ’s Ueda struggles to out-hawk Fed",
+                "url": "https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/",
+                "claim_type": "reporting",
+                "perspective": "Japanese English-language daily citing Bloomberg",
+                "date": "19 Dec 2026"
+              },
+              {
+                "label": "FXStreet: Forecasting the upcoming week",
+                "url": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-us-pce-inflation-before-the-christmas-break-202612181729",
+                "claim_type": "reporting",
+                "perspective": "FX market commentary",
+                "date": "18 Dec 2026"
+              }
+            ]
+          },
+          {
+            "id": "us-pce-gas-prices-fed-1221",
+            "headline": "US pump prices hit nine-month low ahead of Thursday's PCE test",
+            "takeaway": "AAA data showed regular US gasoline down to US$3.34/gallon on Sunday, even as markets price ~80% odds of a January Fed hike.",
+            "tags": [
+              "Federal Reserve",
+              "US Inflation",
+              "Bonds"
+            ],
+            "key_figure": "US regular gas US$3.34/gal (AAA, 20 Dec); US 10Y 4.98% (−1 bp Fri)",
+            "new_since_last_issue": "Sunday AAA data reported by Fox Business showed US retail gasoline down roughly 35 cents in a month to its lowest level since early March, providing a near-term headline inflation offset before Thursday's PCE print.",
+            "what_happened": "The US national average price for regular gasoline fell to US$3.34 a gallon on Sunday, down from US$3.42 a week earlier and US$3.69 a month ago, according to AAA data highlighted in a White House memo. Even with softer retail fuel prices, money markets are pricing roughly 20 bp of tightening—about an 80% probability of a 25 bp rate hike—at the 27 January 2027 FOMC meeting ahead of Thursday's (12:30 am AEDT) November PCE inflation release, where consensus looks for core PCE at 3.3% y/y (+0.2% m/m).",
+            "why_it_matters": "With a January Fed hike already heavily priced, a cooler-than-expected core PCE print could pull US Treasury yields off near-5% levels (US 10Y closed Friday at 4.98%), supporting global equity multiples and the Australian dollar; an upside surprise could push yields above 5%.",
+            "what_to_watch": "Thursday 24 December at 12:30 am AEDT: US November PCE, Q3 final GDP, durable goods orders and jobless claims.",
+            "competing_views": [
+              {
+                "who": "Oxford Economics (nowcast & cited by Newsquawk)",
+                "view": "Forecasts headline PCE easing to 3.7% y/y (+0.1% m/m) and core PCE at 3.3% y/y (+0.2% m/m), and expects 25 bp Fed hikes in both January and March 2027.",
+                "source": {
+                  "label": "Oxford Economics: US PCE nowcast",
+                  "url": "https://www.oxfordeconomics.com/resource/us-pce-nowcast-broad-inflation-pressures-strengthen-case-for-january-rate-hike/",
+                  "claim_type": "forecast",
+                  "perspective": "economic consultancy",
+                  "date": "16 Dec 2026"
+                }
+              },
+              {
+                "who": "Pantheon Macroeconomics (cited by Newsquawk)",
+                "view": "Forecasts a slightly firmer November core PCE reading of 0.26% m/m.",
+                "source": {
+                  "label": "Newsquawk: Week in Focus 21–24 December 2026",
+                  "url": "https://www.newsquawk.com/daily/5914-week-in-focus-21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc",
+                  "claim_type": "forecast",
+                  "perspective": "macro research firm",
+                  "date": "18 Dec 2026"
+                }
+              }
+            ],
+            "sources": [
+              {
+                "label": "Fox Business: US gas prices drop to $3.34 a gallon",
+                "url": "https://www.foxbusiness.com/economy/gas-prices-drop-3-34-gallon-lowest-since-march-white-house-memo-hails",
+                "claim_type": "reporting",
+                "perspective": "US business news citing AAA and White House memo",
+                "date": "20 Dec 2026"
+              },
               {
                 "label": "Newsquawk: Week in Focus 21–24 December 2026",
                 "url": "https://www.newsquawk.com/daily/5914-week-in-focus-21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc",
                 "claim_type": "reporting",
-                "date": "18 Dec 2026",
-                "perspective": "market wire"
+                "perspective": "market wire",
+                "date": "18 Dec 2026"
               },
               {
-                "label": "Morningstar / Dow Jones: Week Ahead for FX, Bonds",
-                "url": "https://www.morningstar.com/news/dow-jones/202612183204/week-ahead-for-fx-bonds-low-liquidity-over-festive-period-could-bring-increased-volatility",
+                "label": "FXStreet: Forecasting the upcoming week",
+                "url": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-us-pce-inflation-before-the-christmas-break-202612181729",
                 "claim_type": "reporting",
-                "date": "18 Dec 2026",
-                "perspective": "US financial wire"
+                "perspective": "FX market commentary",
+                "date": "18 Dec 2026"
               }
             ]
           }
@@ -860,172 +888,63 @@
         "id": "global-risk",
         "cards": [
           {
-            "id": "iran-widens-hormuz-sts-attacks-1220",
-            "headline": "Iran widens attacks beyond Hormuz to target ship-to-ship oil transfers",
-            "takeaway": "Saturday reporting shows Iranian strikes reaching waters off Fujairah and Oman, threatening the tanker-shuttle workaround as Brent futures closed at US$90.02/bbl.",
+            "id": "ukraine-crimea-bridge-black-sea-1221",
+            "headline": "Ukraine hits Kerch Bridge again as Black Sea shipping risk rises",
+            "takeaway": "Sunday strikes halted traffic on the Crimean Bridge after Russian attacks hit seven Ukrainian regions and Romania cited Black Sea ship strikes.",
             "tags": [
-              "Iran war",
-              "Hormuz",
-              "Oil"
+              "Geopolitics",
+              "Europe",
+              "Shipping"
             ],
-            "key_figure": "Brent futures: US$90.02/bbl (+0.4% Fri, +6.2% wk, 18 Dec)",
-            "new_since_last_issue": "Saturday 19 December reporting confirmed Iran has expanded drone and missile attacks beyond the Persian Gulf to anchorages off Fujairah and Oman targeting ship-to-ship oil transfers, while official Friday Brent futures settled at US$90.02/bbl (+6.2% wk).",
-            "what_happened": "Iran has widened the geographic range of its drone and missile strikes beyond the Strait of Hormuz into anchorages off the UAE port of Fujairah and Oman's coast, targeting ship-to-ship (STS) crude transfers that operators have used to move Gulf exports out of the war zone ([CNN Business](https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices), [Al Jazeera](https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping)). Energy data firm Vortexa reported that crude flows through Hormuz fell from nearly 85% of pre-war levels in October to about 60%—roughly 8.6 million barrels a day—in early December, with around 20% of the 174 shuttle tankers hit at least once. Iran's Islamic Revolutionary Guard Corps (IRGC) Navy said on state media that targeting unauthorised STS transfers is part of a new phase pushing back against the US naval blockade, stating that vessels disabled transponders under US fighter cover, a statement not independently verified ([Al Jazeera](https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping)). US Treasury Secretary Scott Bessent has said Washington's Operation Economic Outcast and naval blockade aim to sever Iran's remaining oil revenue ([Fox Business](https://www.foxbusiness.com/economy/bessent-tightens-noose-around-iran-targeting-shadow-oil-network)).",
-            "why_it_matters": "Relocating STS transfers further afield—such as toward western India or southern Oman—nearly doubles some voyage times from 50 to 100 days, lifting freight and charter costs and sustaining an energy-inflation floor that complicates global central bank paths ([CNN Business](https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices)).",
-            "market_reaction": "Brent crude futures rose 0.4% on Friday to settle at US$90.02/bbl, up 6.2% over the week (Brent spot unavailable due to a FRED 403 error).",
-            "what_to_watch": "Weekend maritime incident reports off Fujairah and Oman and whether Brent opens above US$90/bbl on Monday.",
-            "competing_views": [
-              {
-                "who": "Marisks (Dimitris Maniatis)",
-                "view": "Said the wider footprint of strikes is beginning to undermine the mechanisms that enabled Gulf export recovery, though ship-to-ship transfers remain viable with risk mitigation as acceptable risk margins narrow.",
-                "source": {
-                  "label": "CNN Business: Iran expands attacks beyond the Strait of Hormuz",
-                  "url": "https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices",
-                  "claim_type": "opinion",
-                  "date": "19 Dec 2026",
-                  "perspective": "maritime risk consultancy"
-                }
-              },
-              {
-                "who": "EOS Risk (John Walker)",
-                "view": "Described ship-to-ship transfers as inherently vulnerable with no simple defence against drone and missile threats at Fujairah, noting that moving transfers further away raises voyage costs.",
-                "source": {
-                  "label": "CNN Business: Iran expands attacks beyond the Strait of Hormuz",
-                  "url": "https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices",
-                  "claim_type": "opinion",
-                  "date": "19 Dec 2026",
-                  "perspective": "maritime security adviser"
-                }
-              }
-            ],
+            "new_since_last_issue": "On Sunday 20 December, Ukraine launched another drone-and-missile strike on the Kerch Bridge, halting traffic, while Romanian President Nicușor Dan attributed earlier Black Sea commercial-vessel drone strikes to Russia.",
+            "what_happened": "Ukraine staged a renewed drone-and-missile attack on the Kerch Bridge linking annexed Crimea to Russia on Sunday, suspending traffic, according to Russian-appointed Crimea official Sergei Aksyonov. Earlier, Ukrainian President Volodymyr Zelenskyy said overnight Russian strikes hit targets across seven regions—including railway and substation infrastructure—killing four people and wounding 65 in Zaporizhzhia. Separately, Romanian President Nicușor Dan said Saturday that Russian drones launched from Crimea struck three commercial vessels in the Black Sea; Russian authorities have consistently denied responsibility for maritime incidents.",
+            "why_it_matters": "Heightened strikes on Black Sea commercial shipping and regional energy and rail links days before the scheduled 24 December 48-hour holiday ceasefires keep European freight, grain and energy risk premia elevated.",
+            "what_to_watch": "Whether the 48-hour Christmas ceasefire takes hold on 24 December and any disruption to Black Sea grain or oil-product loadings.",
             "sources": [
               {
-                "label": "CNN Business: Iran expands attacks beyond the Strait of Hormuz",
-                "url": "https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices",
+                "label": "Al Jazeera: Russian attacks on Zaporizhzhia; Ukraine attacks Crimea bridge again",
+                "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again",
                 "claim_type": "reporting",
-                "date": "19 Dec 2026",
-                "perspective": "US mainstream media"
+                "perspective": "international broadcaster citing AFP and Reuters",
+                "date": "20 Dec 2026"
               },
               {
-                "label": "Al Jazeera: Iran targets ship-to-ship transfers",
-                "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping",
+                "label": "Fox News: Romanian president attributes Black Sea drone strikes to Russia",
+                "url": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
                 "claim_type": "reporting",
-                "date": "19 Dec 2026",
-                "perspective": "Middle East regional outlet"
-              },
-              {
-                "label": "Fox Business: Treasury's Operation Economic Outcast targets Iran oil network",
-                "url": "https://www.foxbusiness.com/economy/bessent-tightens-noose-around-iran-targeting-shadow-oil-network",
-                "claim_type": "reporting",
-                "date": "8 Dec 2026",
-                "perspective": "US conservative business media"
+                "perspective": "US conservative-leaning news outlet",
+                "date": "19 Dec 2026"
               }
             ]
           },
           {
-            "id": "russia-ukraine-truce-energy-strikes-1220",
-            "headline": "Russia and Ukraine trade energy strikes days before Christmas truce",
-            "takeaway": "Overnight Saturday attacks damaged energy infrastructure in southern Russia and hit Zaporizhzhia, testing US-brokered 48-hour holiday ceasefires starting 24 December.",
-            "tags": [
-              "Russia-Ukraine",
-              "Energy",
-              "Geopolitics"
-            ],
-            "key_figure": "3 × 48-hour holiday truces starting 24 Dec",
-            "new_since_last_issue": "Overnight Friday-to-Saturday (19 December) strikes hit Zaporizhzhia and damaged a power substation and industrial enterprise in Russia's Rostov and Krasnodar regions, hours after Zelenskyy said upcoming holiday truces offer a 'good chance' for a longer ceasefire.",
-            "what_happened": "Russian strikes killed one person and injured at least three in Ukraine's Zaporizhzhia region early Saturday, while Russia's Defence Ministry said air defences downed 180 Ukrainian drones overnight over Rostov, Krasnodar, Crimea and the Black and Azov Seas ([Al Jazeera](https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia)). Drone debris damaged a power substation in Rostov and sparked a fire at an enterprise in Krasnodar's Seversky district. Hours earlier, Ukrainian President Volodymyr Zelenskyy said US-brokered 48-hour ceasefires—scheduled for 24–25 December, 31 December–1 January, and 6–7 January, and extending to the Black Sea—offer a 'good chance' to achieve a lasting truce ([The Guardian](https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire), [BBC News](https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o)).",
-            "why_it_matters": "Whether the 24–25 December ceasefire holds—especially across energy infrastructure and Black Sea shipping lanes—directly affects European natural gas, refined-fuel supply risk and geopolitical risk premia into January.",
-            "what_to_watch": "Compliance with the first 48-hour truce window starting Thursday 24 December and any follow-on diplomatic talks.",
-            "sources": [
-              {
-                "label": "Al Jazeera: Russia strikes Zaporizhzhia; Ukrainian drones hit southern Russia (19 Dec)",
-                "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia",
-                "claim_type": "reporting",
-                "date": "19 Dec 2026",
-                "perspective": "international news"
-              },
-              {
-                "label": "The Guardian: Zelenskyy says upcoming truces offer 'good chance' for longer ceasefire",
-                "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire",
-                "claim_type": "reporting",
-                "date": "19 Dec 2026",
-                "perspective": "UK centre-left"
-              },
-              {
-                "label": "BBC News: Russia confirms Christmas and New Year ceasefires in Ukraine",
-                "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o",
-                "claim_type": "reporting",
-                "date": "14 Dec 2026",
-                "perspective": "UK public broadcaster"
-              }
-            ]
-          },
-          {
-            "id": "g20-aftermath-trade-truce-deadline-1220",
-            "headline": "Markets eye 10 January US-China trade truce deadline after Miami G20",
-            "takeaway": "Following the White House's $625B G20 trade-deal tally and verbal Trump–Xi chip signals, investors await formal confirmation that the US-China tariff truce will be extended.",
+            "id": "tech-export-controls-china-demand-1221",
+            "headline": "Micron and Nike slides flag China demand and export-control risks",
+            "takeaway": "Sharp post-earnings drops in both stocks contrast with Friday's broader US tech rally ahead of the 10 January tariff-truce deadline.",
             "tags": [
               "US-China",
-              "Trade",
-              "Tariffs"
+              "Earnings",
+              "Tech"
             ],
-            "key_figure": "US-China trade truce expiry: 10 January 2027",
-            "new_since_last_issue": "With the Miami G20 concluded, weekend market focus shifts to the 10 January expiry of the US-China trade truce and the gap between verbal chip-cooperation statements and formal US policy.",
-            "what_happened": "In a White House release after the Miami G20 summit, the administration highlighted the Doral Declaration on deregulation, energy security, AI and safe passage through the Strait of Hormuz, alongside bilateral trade deals with India and Vietnam ([White House](https://www.whitehouse.gov/releases/2026/12/blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/)), with President Trump citing US$625 billion in trade and investment commitments—though it remains unclear which commitments make up the full total, how much is new investment and when funds will flow—while linking US market access to trade deficits ([Fox News](https://www.foxnews.com/politics/trumps-g20-victory-lap-mixes-ambitious-promises-blunt-warnings-allies-adversaries)). On US-China trade, China's Ministry of Commerce (MOFCOM) said the two sides will implement a further truce and Trump said he expects to extend the pact beyond its 10 January expiry, while a US official stated there was no change to US policy on Taiwan or chip exports ([Newsquawk](https://www.newsquawk.com/daily/5914-week-in-focus-21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc)).",
-            "why_it_matters": "Semiconductor shares and China-exposed assets—including the Australian dollar and resources—rebounded last week on hopes of US-China chip cooperation ([AMP](https://www.amp.com.au/resources/insights-hub/weekly-market-update-18-12-2026-amp)); without a formal written extension before 10 January, tariff-escalation risk could return quickly.",
-            "what_to_watch": "Any formal joint US-China announcement extending the tariff truce or clarifying export rules on 'non-elite' chips before 10 January.",
+            "key_figure": "Micron −6.2%, Nike −6.7% (Fri 18 Dec)",
+            "new_since_last_issue": "Monday morning Australian market briefings highlight Friday's post-earnings sell-offs in Micron and Nike as key micro-level warnings on Chinese demand and US chip-export curbs.",
+            "what_happened": "Despite beating quarterly profit and revenue estimates and issuing stronger-than-expected profit guidance, Micron Technology fell 6.2% on Friday after management flagged headwinds from US export controls, weakness in China and stricter data-centre regulations. Nike fell 6.7% (6.6% per SMH) after missing quarterly revenue estimates and reporting a steep decline in Chinese sales. By contrast, FactSet estimates cited in Monday's market wrap still point to S&P 500 fourth-quarter earnings growth above 25%, which would mark a fourth consecutive quarter above that threshold.",
+            "why_it_matters": "While mega-cap AI momentum lifted US indices into the weekend, company-level commentary shows Chinese consumer softness and US–China export friction remain active earnings headwinds for globally exposed multinationals and Australian commodity suppliers.",
+            "what_to_watch": "Any formal US or Chinese confirmation on extending the US–China tariff truce before the 10 January 2027 deadline.",
             "sources": [
               {
-                "label": "White House: G20 Summit Doral Declaration and trade deals",
-                "url": "https://www.whitehouse.gov/releases/2026/12/blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/",
-                "claim_type": "official_statement",
-                "date": "15 Dec 2026",
-                "perspective": "US government"
+                "label": "ABC News: Markets live updates (21 Dec 2026)",
+                "url": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310",
+                "claim_type": "reporting",
+                "perspective": "Australian public broadcaster",
+                "date": "21 Dec 2026"
               },
               {
-                "label": "Fox News: Trump cites $625B in deals as G20 Summit closes",
-                "url": "https://www.foxnews.com/politics/trumps-g20-victory-lap-mixes-ambitious-promises-blunt-warnings-allies-adversaries",
+                "label": "SMH: Wall Street rallies again, ASX set for gains",
+                "url": "https://www.smh.com.au/business/markets/asx-set-to-rise-as-wall-street-surges-again-20261221-p61nuh.html",
                 "claim_type": "reporting",
-                "date": "16 Dec 2026",
-                "perspective": "US conservative media"
-              },
-              {
-                "label": "Newsquawk: Week in Focus — Trump-Xi review",
-                "url": "https://www.newsquawk.com/daily/5914-week-in-focus-21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc",
-                "claim_type": "reporting",
-                "date": "18 Dec 2026",
-                "perspective": "market wire"
-              }
-            ]
-          },
-          {
-            "id": "uk-europe-growth-test-after-cb-split-1220",
-            "headline": "UK final GDP and Eurozone confidence test Europe after ECB–BoE split",
-            "takeaway": "After the euro slid to a 21-month low despite an ECB hike, Tuesday's UK Q3 final GDP and Monday's Eurozone confidence print close out Europe's 2026 macro calendar.",
-            "tags": [
-              "Europe",
-              "UK",
-              "FX"
-            ],
-            "key_figure": "UK Q3 GDP forecast: 0.7% q/q, 1.9% y/y (Tue 22 Dec)",
-            "new_since_last_issue": "Looks ahead to Europe's final 2026 releases—Eurozone consumer confidence (Mon) and UK Q3 final GDP and public borrowing (Tue)—after the euro fell to a 21-month low despite Thursday's ECB rate hike to 2.75%.",
-            "what_happened": "Europe enters a holiday-shortened week with German, Swiss and Italian markets closed on Christmas Eve and UK markets closing early ([Newsquawk](https://www.newsquawk.com/daily/5914-week-in-focus-21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc)). Monday brings Eurozone flash December consumer confidence (forecast −17 vs −16.9 prior), followed Tuesday at 6:00 pm AEDT by the UK's final Q3 GDP estimate—forecast unrevised at 0.7% quarter-on-quarter and 1.9% year-on-year—and November Public Sector Net Borrowing ([FXStreet](https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-us-pce-inflation-before-the-christmas-break-202612181729)). Despite the ECB lifting its deposit rate to 2.75% last week, EUR/USD fell to a 21-month low against a strengthening US dollar.",
-            "why_it_matters": "Any downward revision to UK Q3 growth or wider fiscal borrowing would test sterling and gilt yields after the Bank of England's 5–4 hold, while weak Eurozone sentiment underscores how US rate expectations continue to dominate G10 FX.",
-            "what_to_watch": "UK Q3 final GDP and November PSNB on Tuesday at 6:00 pm AEDT, and EUR/USD reaction to Thursday's (AEDT) US PCE print.",
-            "sources": [
-              {
-                "label": "FXStreet: Forecasting the upcoming week — EUR & GBP outlook",
-                "url": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-us-pce-inflation-before-the-christmas-break-202612181729",
-                "claim_type": "reporting",
-                "date": "18 Dec 2026",
-                "perspective": "FX market analysis"
-              },
-              {
-                "label": "Newsquawk: Week in Focus 21–24 December 2026",
-                "url": "https://www.newsquawk.com/daily/5914-week-in-focus-21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc",
-                "claim_type": "reporting",
-                "date": "18 Dec 2026",
-                "perspective": "market wire"
+                "perspective": "Australian metropolitan press citing FactSet",
+                "date": "21 Dec 2026"
               }
             ]
           }
@@ -1039,13 +958,13 @@
         "forecasts": [
           {
             "who": "AMP (Dr Shane Oliver)",
-            "view": "Forecasts four 25 bp RBA rate cuts starting in May 2027, taking the cash rate from 4.85% to 3.85% by year-end.",
+            "view": "Forecasts a mild Australian recession in 2027 and four RBA rate cuts starting in May, while flagging that the Bank currently appears willing to tolerate recession to bring inflation under control.",
             "source": {
               "label": "AMP: Weekly market update (18 Dec 2026)",
               "url": "https://www.amp.com.au/resources/insights-hub/weekly-market-update-18-12-2026-amp",
               "claim_type": "forecast",
-              "date": "18 Dec 2026",
-              "perspective": "Australian asset manager"
+              "perspective": "Australian asset manager",
+              "date": "18 Dec 2026"
             }
           },
           {
@@ -1055,8 +974,8 @@
               "label": "Newsquawk: Week in Focus 21–24 December 2026",
               "url": "https://www.newsquawk.com/daily/5914-week-in-focus-21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc",
               "claim_type": "forecast",
-              "date": "18 Dec 2026",
-              "perspective": "major bank / global investment bank"
+              "perspective": "major bank / global investment bank",
+              "date": "18 Dec 2026"
             }
           },
           {
@@ -1066,8 +985,8 @@
               "label": "Newsquawk: Week in Focus 21–24 December 2026",
               "url": "https://www.newsquawk.com/daily/5914-week-in-focus-21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc",
               "claim_type": "forecast",
-              "date": "18 Dec 2026",
-              "perspective": "major Australian bank"
+              "perspective": "major Australian bank",
+              "date": "18 Dec 2026"
             }
           }
         ]
@@ -1080,19 +999,19 @@
           "label": "Newsquawk: Week in Focus 21–24 December 2026",
           "url": "https://www.newsquawk.com/daily/5914-week-in-focus-21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc",
           "claim_type": "reporting",
-          "date": "18 Dec 2026",
-          "perspective": "market wire"
+          "perspective": "market wire",
+          "date": "18 Dec 2026"
         },
         "forecasts": [
           {
             "who": "Oxford Economics",
-            "view": "Expects 25 bp Federal Reserve rate hikes at both the January and March 2027 FOMC meetings, with headline PCE averaging 2.8% and core PCE 2.7% in 2027.",
+            "view": "Forecasts 25 bp Federal Reserve rate hikes at both the January and March 2027 FOMC meetings, with headline PCE averaging 2.8% and core PCE 2.7% in 2027.",
             "source": {
               "label": "Oxford Economics: US PCE nowcast",
               "url": "https://www.oxfordeconomics.com/resource/us-pce-nowcast-broad-inflation-pressures-strengthen-case-for-january-rate-hike/",
               "claim_type": "forecast",
-              "date": "16 Dec 2026",
-              "perspective": "economic consultancy"
+              "perspective": "economic consultancy",
+              "date": "16 Dec 2026"
             }
           }
         ]
@@ -1119,12 +1038,9 @@
         "event": "Eurozone December Flash Consumer Confidence",
         "country": "EU",
         "importance": "medium",
-        "prior": "-16.9",
-        "consensus": "-17.0",
-        "consensus_source": "FXStreet",
         "source": {
-          "label": "FXStreet: Forecasting the upcoming week",
-          "url": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-us-pce-inflation-before-the-christmas-break-202612181729",
+          "label": "Newsquawk: Week in Focus 21–24 December 2026",
+          "url": "https://www.newsquawk.com/daily/5914-week-in-focus-21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc",
           "claim_type": "reporting",
           "date": "18 Dec 2026"
         }
@@ -1146,12 +1062,9 @@
         "event": "UK Q3 Final GDP & November Public Sector Net Borrowing",
         "country": "UK",
         "importance": "medium",
-        "prior": "0.7% q/q / 1.9% y/y (GDP prelim)",
-        "consensus": "0.7% q/q / 1.9% y/y (unrevised)",
-        "consensus_source": "FXStreet",
         "source": {
-          "label": "FXStreet: Forecasting the upcoming week",
-          "url": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-us-pce-inflation-before-the-christmas-break-202612181729",
+          "label": "Newsquawk: Week in Focus 21–24 December 2026",
+          "url": "https://www.newsquawk.com/daily/5914-week-in-focus-21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc",
           "claim_type": "reporting",
           "date": "18 Dec 2026"
         }
@@ -1172,19 +1085,6 @@
         }
       },
       {
-        "when": "Thu 24 Dec, 10:30 am AEDT",
-        "event": "Tokyo December CPI",
-        "country": "JP",
-        "importance": "high",
-        "prior": "2.8% y/y headline / 2.9% y/y core (Nov)",
-        "source": {
-          "label": "Newsquawk: Week in Focus 21–24 December 2026",
-          "url": "https://www.newsquawk.com/daily/5914-week-in-focus-21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc",
-          "claim_type": "reporting",
-          "date": "18 Dec 2026"
-        }
-      },
-      {
         "when": "Thu 24 Dec, 2:10 pm AEDT",
         "event": "ASX shortened Christmas Eve session (US & UK early closes; DE/CH/IT shut)",
         "country": "GLOBAL",
@@ -1197,13 +1097,16 @@
         }
       },
       {
-        "when": "Fri 25 Dec (All day)",
-        "event": "Christmas Day — ASX, US, UK and European markets closed",
-        "country": "GLOBAL",
-        "importance": "medium",
+        "when": "Fri 25 Dec, 10:30 am AEDT",
+        "event": "Tokyo December CPI",
+        "country": "JP",
+        "importance": "high",
+        "prior": "2.8% y/y headline / 2.9% y/y core (Nov)",
+        "consensus": "3.2% y/y core",
+        "consensus_source": "FXStreet",
         "source": {
-          "label": "Newsquawk: Week in Focus 21–24 December 2026",
-          "url": "https://www.newsquawk.com/daily/5914-week-in-focus-21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc",
+          "label": "FXStreet: Forecasting the upcoming week",
+          "url": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-us-pce-inflation-before-the-christmas-break-202612181729",
           "claim_type": "reporting",
           "date": "18 Dec 2026"
         }
