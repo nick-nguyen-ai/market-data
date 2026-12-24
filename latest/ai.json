@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "type": "ai",
-  "date": "2026-12-24",
-  "generated_at_utc": "2026-12-23T21:35:11Z",
-  "title": "Daily AI report · Thursday 24 Dec 2026",
+  "date": "2026-12-25",
+  "generated_at_utc": "2026-12-24T21:38:16Z",
+  "title": "Daily AI report · Friday 25 Dec 2026",
   "top_stories": [
     {
       "section_id": "models",
-      "card_id": "zai-glm-5-4-loop-transformer",
-      "headline": "Z.ai open-weights GLM-5.4, its first flagship Loop Transformer model, with Day-0 vLLM and SGLang support"
+      "card_id": "tencent-hunyuan-hy4-1-flash",
+      "headline": "Tencent open-weights Hy4.1 flash, a 220B-total / 12B-active multimodal model with 1M context and 74.9% on OSWorld 2.1"
     },
     {
       "section_id": "agents",
-      "card_id": "openai-agents-api-prebuilt-agents",
-      "headline": "OpenAI adds three customizable prebuilt engineering agents to the Agents API beta for CI diagnosis, code review, and security review"
+      "card_id": "vllm-semantic-router-mobius-1",
+      "headline": "vLLM Semantic Router releases Apache 2.0 MOBIUS 1.0, answering up to 128 calibrated routing or guardrail decisions in one input read"
     },
     {
       "section_id": "industry",
-      "card_id": "ey-australia-ai-agent-oversight-gaps",
-      "headline": "EY survey finds 26% of Australian firms let AI agents initiate payments or trades, while only 9% have full stop-and-undo controls"
+      "card_id": "bot-ai-cyberattack-circular",
+      "headline": "Bank of Thailand directs financial institutions to harden cyber resilience against AI-enabled attacks under Circular BOT.W.7717/2569"
     }
   ],
   "sections": [
@@ -27,102 +27,103 @@
       "name": "Coding Agents",
       "cards": [
         {
-          "id": "opencode-native-preview-9",
-          "headline": "Follow-up: OpenCode ships opencode-native 0.1.0-preview.9 with Linux musl and signed Windows ARM64 builds",
-          "takeaway": "Preview 9 expands the Rust terminal client to 8 release targets and switches its media gallery to lazy server-backed asset loading.",
+          "id": "mistral-vibe-harness-update",
+          "headline": "Mistral AI ships an updated Vibe harness, lifting Mistral 5 Nano and Flash on the Artificial Analysis Coding Agent Index",
+          "takeaway": "Harness engineering alone pushed Mistral 5 Nano from 31 to 42 and Flash from 43 to 47 on the Artificial Analysis Coding Agent Index.",
           "tags": [
-            "OpenCode",
-            "Rust TUI",
+            "Mistral Vibe",
+            "Harness Engineering",
             "Coding Agents"
           ],
           "sources": [
-            "GitHub Release"
-          ],
-          "verdict": "Worth trying",
-          "what_changed": "Following preview 8 covered yesterday, OpenCode released cli-rs-v0.1.0-preview.9 of opencode-native, its Rust Terminal User Interface (TUI) client. It expands coverage to 8 platforms by adding static Linux musl builds (x86_64 and aarch64 for Alpine/musl environments) and signed Windows ARM64 binaries, backs the media viewer gallery lazily via the server's session_assets endpoint, and updates plugin and slash-command handling.",
-          "why_it_matters": "Static Linux musl and signed Windows ARM64 binaries make it much easier to test OpenCode inside locked-down container sandboxes and enterprise developer laptops without glibc mismatches.",
-          "caveats": "Remains a pre-release; maintainers have interactively tested Linux x64 and run Continuous Integration (CI) tests on Linux and Windows, while macOS, Windows, and Linux arm64/musl builds have not all been interactively verified.",
-          "how_to_try": "Download the matching cli-rs-v0.1.0-preview.9 binary for Linux musl or Windows ARM64 from the GitHub release page and connect it to a local OpenCode server to verify TUI media and slash commands.",
-          "links": [
-            {
-              "label": "opencode-native 0.1.0-preview.9 release",
-              "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.9"
-            }
-          ]
-        },
-        {
-          "id": "copilot-cli-1-0-130-5-and-6",
-          "headline": "Follow-up: GitHub Copilot CLI 1.0.130-5 and 1.0.130-6 fix PowerShell drive-root prompts and ACP MCP collisions",
-          "takeaway": "New pre-releases stop false drive-root permission prompts on PowerShell path checks and keep built-in GitHub MCP tools intact alongside ACP servers.",
-          "tags": [
-            "GitHub Copilot",
-            "Permissions",
-            "MCP"
-          ],
-          "sources": [
-            "GitHub Release"
-          ],
-          "verdict": "Worth trying",
-          "what_changed": "Building on v1.0.130-4 covered yesterday, GitHub shipped v1.0.130-5 and v1.0.130-6. Release 1.0.130-5 fixes PowerShell commands using TrimEnd, StartsWith, or Set-Location with Join-Path from triggering false drive-root permission prompts, preserves built-in GitHub Model Context Protocol (MCP) tools when an Agent Client Protocol (ACP) editor registers an MCP server with the same name, respects Linux GNOME system proxy settings when XDG_RUNTIME_DIR is not writable, and fixes a crash when concurrent model streams finish in one session. Release 1.0.130-6 follows with additional maintenance fixes.",
-          "why_it_matters": "Avoiding false permission prompts reduces approval fatigue for developers, while preventing MCP name collisions and honoring corporate Linux proxies directly affects banking workstation rollouts.",
-          "caveats": "Both builds are pre-releases, and v1.0.130-6 provides only a generic \"Fixes and changes\" note without an itemized changelog.",
-          "how_to_try": "Install Copilot CLI pre-release 1.0.130-5 or 1.0.130-6 and test a PowerShell path-trim command or an ACP editor configured with a same-named MCP server.",
-          "links": [
-            {
-              "label": "Copilot CLI 1.0.130-5 release",
-              "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-5"
-            },
-            {
-              "label": "Copilot CLI 1.0.130-6 release",
-              "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-6"
-            }
-          ]
-        },
-        {
-          "id": "boris-cherny-claude-code-workflow-2026",
-          "headline": "Claude Code creator Boris Cherny shares his updated late-2026 agentic engineering workflow",
-          "takeaway": "Cherny's updated X thread emphasizes scheduled routines, repo-level product and threat-model docs, and automated Claude pull-request stewarding.",
-          "tags": [
-            "Claude Code",
-            "Workflows",
-            "Coding Agents"
-          ],
-          "sources": [
+            "GitHub Release",
             "X"
           ],
-          "verdict": "Worth reading",
-          "what_changed": "Claude Code creator Boris Cherny published an updated 12-part X thread detailing how his daily Claude Code usage has changed over the past year. Highlights include running scheduled routines for dead-code deletion, fuzzing, and flaky-test fixes; shifting from prescriptive step-by-step instructions to high-level coworker-style prompts; storing docs/PRODUCT.md, docs/DESIGN.md, and threat models directly in repositories as agent context; and using Claude at Anthropic for code review, test/build stewarding, and pull-request approvals.",
-          "why_it_matters": "Placing explicit threat models and design principles inside the repository gives both Claude Code and Codex durable, reviewable guardrails—and highlights why automated pull-request approvals need independent validation controls in a bank.",
-          "caveats": "Self-reported practitioner workflow on X from Anthropic's team rather than a controlled benchmark; automated pull-request approval patterns require strict human-in-the-loop separation in regulated banking environments.",
-          "how_to_try": "Add a concise docs/THREAT_MODEL.md or docs/DESIGN.md file to a non-production repo and run a Claude Code or Codex review pass to see how it flags boundary violations.",
+          "verdict": "Worth trying",
+          "what_changed": "One week after launching Mistral 5, Mistral AI released an improved agent harness for Mistral Vibe, reporting Artificial Analysis Coding Agent Index gains from 31 to 42 for Mistral 5 Nano and from 43 to 47 for Mistral 5 Flash. Alongside the harness update, mistral-vibe v3.2.9 added device-code sign-in in vibe --setup, kept Unix background services alive after headless Command-Line Interface (CLI) runs by default, and replaced animated GIFs returned by Model Context Protocol (MCP) tools with placeholders so multi-turn sessions no longer fail.",
+          "why_it_matters": "A double-digit benchmark jump from harness changes alone reinforces why your bank validation suites should version-lock both the model and the agent harness rather than attributing score changes solely to model weights.",
+          "caveats": "The updated Nano (42) and Flash (47) scores are vendor-reported on X; check the live Artificial Analysis leaderboard once independently refreshed, and set headless_keep_processes = false if your Continuous Integration (CI) jobs expect background services to exit.",
+          "how_to_try": "Update mistral-vibe to v3.2.9, run vibe --setup (press d for device-code login in locked-down terminals), and compare a multi-file bug-fix task against your baseline Claude Code or Codex run.",
           "links": [
             {
-              "label": "Boris Cherny X thread",
-              "url": "https://x.com/bcherny/status/2135821781680509089"
+              "label": "mistral-vibe v3.2.9 release notes",
+              "url": "https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.9"
+            },
+            {
+              "label": "Mistral AI harness announcement on X",
+              "url": "https://x.com/MistralAI/status/2136113685974421903"
             }
           ]
         },
         {
-          "id": "openai-codex-0-181-0-alpha-12",
-          "headline": "OpenAI Codex CLI advances to rust-v0.181.0-alpha.8 through alpha.12",
-          "takeaway": "OpenAI cut five rapid Rust CLI alpha tags on 23 December moving into the 0.181.0 pre-release series.",
+          "id": "copilot-cli-1-0-130-7",
+          "headline": "Follow-up: GitHub Copilot CLI v1.0.130-7 trims Assisted Permissions judge credits and speeds cold starts",
+          "takeaway": "Pre-release 1.0.130-7 lowers default permission-judge credit usage in long sessions and discovers enterprise MCP plugins without cached policy.",
           "tags": [
-            "Codex",
-            "Coding Agents",
-            "Release"
+            "Copilot CLI",
+            "MCP",
+            "Permissions"
+          ],
+          "sources": [
+            "GitHub Release"
+          ],
+          "verdict": "Worth trying",
+          "what_changed": "Following v1.0.130-5 and v1.0.130-6 covered yesterday, GitHub Copilot Command-Line Interface (CLI) v1.0.130-7 speeds up startup when the package cache is empty and reduces AI credit consumption for Assisted Permissions automatic reviews using its default judge in long sessions. It also fixes copilot mcp list and copilot mcp get so they find Model Context Protocol (MCP) servers from enterprise-managed plugins even before policy is cached, and stops copilot login --with-token from leaking typed text to the shell if a signal interrupts login.",
+          "why_it_matters": "Reducing permission-judge credit overhead and fixing uncached enterprise MCP plugin discovery directly helps teams running governed CLI coding agents in ephemeral bank developer containers.",
+          "caveats": "Ships as a pre-release build; Assisted Permissions credit savings depend on session length and using the default judge.",
+          "how_to_try": "Upgrade Copilot CLI to v1.0.130-7, run copilot mcp list in a fresh container without cached policy, and check credit usage across a long Assisted Permissions session.",
+          "links": [
+            {
+              "label": "Copilot CLI v1.0.130-7 release",
+              "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-7"
+            }
+          ]
+        },
+        {
+          "id": "claude-code-2-1-358",
+          "headline": "Claude Code v2.1.358 hardens Windows auto mode for Git Bash rm commands with implicit targets",
+          "takeaway": "A targeted single-item update makes Windows auto mode inspect compound Git Bash rm commands instead of blocking or prompting.",
+          "tags": [
+            "Claude Code",
+            "Windows",
+            "Safety"
           ],
           "sources": [
             "GitHub Release"
           ],
           "verdict": "Monitor only",
-          "what_changed": "OpenAI published five sequential Rust Command-Line Interface (CLI) alpha releases on 23 December UTC (rust-v0.181.0-alpha.8 through rust-v0.181.0-alpha.12), stepping the Codex pre-release branch from 0.180.0-alpha to 0.181.0-alpha.",
-          "why_it_matters": "Signals an active release train ahead of the next stable Codex CLI cut, worth tracking before upgrading pinned enterprise or validation environments.",
-          "caveats": "Alpha tags carry minimal release notes (\"Release 0.181.0-alpha.12\") with no public summary of user-facing changes; wait for a documented stable release before adopting in daily workflows.",
-          "how_to_try": "Monitor the openai/codex releases page or inspect commits between rust-v0.180.0-alpha.11 and rust-v0.181.0-alpha.12 before testing in an isolated sandbox.",
+          "what_changed": "Claude Code v2.1.358 ships one Command-Line Interface (CLI) change: on Windows, auto mode now evaluates Git Bash rm commands whose target is implicit from an earlier directory change—such as cd out && rm -rf *—instead of automatically prompting or refusing.",
+          "why_it_matters": "Useful to note if you or your banking colleagues run Claude Code on corporate Windows laptops with Git Bash and want predictable auto-mode guardrails around destructive shell commands.",
+          "caveats": "Windows-only single-line patch with no macOS or Linux changes.",
+          "how_to_try": "On a Windows machine with Claude Code v2.1.358, test a safe scratch directory cleanup such as cd tmp-test && rm -rf * under auto mode to confirm the new check behaviour.",
           "links": [
             {
-              "label": "Codex rust-v0.181.0-alpha.12 release",
-              "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.12"
+              "label": "Claude Code v2.1.358 release",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
+            }
+          ]
+        },
+        {
+          "id": "openai-codex-sound-generation",
+          "headline": "OpenAI upgrades sound generation in ChatGPT and Codex with layered stereo audio",
+          "takeaway": "Developers can now generate and layer stereo sound effects, ambience, music, and speech directly inside ChatGPT and Codex.",
+          "tags": [
+            "Codex",
+            "OpenAI",
+            "Audio"
+          ],
+          "sources": [
+            "X"
+          ],
+          "verdict": "Monitor only",
+          "what_changed": "OpenAI Developers announced improved sound generation in ChatGPT and Codex, supporting realistic layered audio effects, ambience, instrumental music, and speech in stereo for games, animations, videos, and interactive prototypes.",
+          "why_it_matters": "Unlocks self-contained asset generation inside Codex for User Interface (UI) prototypes or demo apps, though it has limited direct impact on backend banking validation workflows.",
+          "caveats": "Official X-only announcement (unverified outside X) without published Application Programming Interface (API) pricing, model specifications, or enterprise audio-watermarking documentation yet.",
+          "how_to_try": "Open Codex or ChatGPT on a prototype repository and prompt it to generate a short UI interaction sound effect or ambient stereo track to test output fidelity.",
+          "links": [
+            {
+              "label": "OpenAI Developers announcement on X",
+              "url": "https://x.com/OpenAIDevs/status/2135893530501685493"
             }
           ]
         }
@@ -133,74 +134,79 @@
       "name": "AI Evals, Safety & Governance",
       "cards": [
         {
-          "id": "langfuse-v4-104-0",
-          "headline": "Langfuse v4.104.0 adds session code-evaluator testing, split MCP policies, and OpenCode discovery",
-          "takeaway": "Latest Langfuse release lets teams test code evaluators directly on multi-turn sessions and match MCP gateway policies on server and tool names separately.",
+          "id": "arize-phoenix-v23-3-0",
+          "headline": "Arize Phoenix v23.3.0 adds project evaluator Evaluations tabs and dataset evaluator input guards",
+          "takeaway": "Open-source observability platform Phoenix tightens dataset evaluator forms and gives project evaluators a dedicated Evaluations view.",
           "tags": [
-            "Langfuse",
+            "Arize Phoenix",
             "Evals",
-            "MCP Governance"
+            "Observability"
           ],
           "sources": [
             "GitHub Release"
           ],
           "verdict": "Worth trying",
-          "what_changed": "Langfuse v4.104.0 introduces testing code evaluators directly against a session (PR #22812), separate server-name and tool-name matching for Artificial Intelligence (AI) Gateway Model Context Protocol (MCP) policy entries, OpenCode MCP setup and model discovery (PR #22828), dashboard and trace filters for missing values (PR #22720), saved logarithmic Y-axis charts, and an opt-in ClickHouse active-replica wait for schema migrations.",
-          "why_it_matters": "Testing deterministic code evaluators on full agent sessions and writing granular server-plus-tool MCP access policies directly maps to bank-grade agent validation and tool-permission governance.",
-          "caveats": "Teams self-hosting Langfuse on replicated ClickHouse clusters should review the new opt-in migration wait setting before upgrading.",
+          "what_changed": "Arize Phoenix v23.3.0 adds an Evaluations tab to project evaluator detail pages, introduces input guarding, gating, and descriptions on dataset evaluator forms, and lets PXI edit dataset decision and built-in evaluators.",
+          "why_it_matters": "Input gating and explicit field descriptions on dataset evaluators reduce silent misconfiguration when non-Machine Learning (ML) risk or compliance reviewers run Large Language Model (LLM)-as-judge suites on banking test sets.",
+          "caveats": "Check breaking-change notes if upgrading across major Phoenix v23 releases from older self-hosted deployments.",
           "how_to_try": "",
           "links": [
             {
-              "label": "Langfuse v4.104.0 release",
-              "url": "https://github.com/langfuse/langfuse/releases/tag/v4.104.0"
+              "label": "Arize Phoenix v23.3.0 release",
+              "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.3.0"
             }
           ]
         },
         {
-          "id": "comet-opik-2-5-15",
-          "headline": "Comet Opik 2.5.15 fixes standalone Guardrail.validate calls and adds online eval string filters",
-          "takeaway": "Opik 2.5.15 allows guardrails to run without an active trace, adds starts-with/ends-with rule filters, and prices optimizer spans with org rates.",
+          "id": "pangram-4-2-ai-detector",
+          "headline": "Pangram Labs releases Pangram 4.2, cutting GPT-6.3 Astra false negatives to 2.2%",
+          "takeaway": "Retrained AI text detector slashes frontier-model misses while lowering pooled human false positives to 0.009%, though code and Markdown remain out of scope.",
           "tags": [
-            "Opik",
-            "Guardrails",
-            "Evals"
+            "AI Detection",
+            "Safety",
+            "Governance"
           ],
           "sources": [
-            "GitHub Release"
-          ],
-          "verdict": "Worth trying",
-          "what_changed": "Comet Opik 2.5.15 fixes Guardrail.validate in the Software Development Kit (SDK) so it works without an active trace (PR #10602), adds starts-with and ends-with operators to online evaluation rule filters (PR #9178), rejects invalid --filter arguments during experiment exports (PR #10643), calculates optimizer span costs using organization-defined model prices (PR #10249), and updates sanitize-html to v2.18.2 for security.",
-          "why_it_matters": "Standalone guardrail validation without requiring an enclosing trace simplifies unit-testing safety checks in Continuous Integration (CI) pipelines before full agent orchestration runs.",
-          "caveats": "Mostly a bug-fix and security-dependency release; nightly 2.5.16 builds already follow it on the repository.",
-          "how_to_try": "",
-          "links": [
-            {
-              "label": "Comet Opik 2.5.15 release",
-              "url": "https://github.com/comet-ml/opik/releases/tag/2.5.15"
-            }
-          ]
-        },
-        {
-          "id": "fli-ai-safety-index-winter-2026",
-          "headline": "Future of Life Institute Winter 2026 AI Safety Index grades 11 labs, led by Anthropic at C",
-          "takeaway": "Expert scorecard shows US frontier labs slipping slightly from Summer 2026 while several Chinese and European labs edge up from low bases.",
-          "tags": [
-            "Safety Governance",
-            "Benchmarks",
-            "AI Labs"
-          ],
-          "sources": [
-            "Report"
+            "Model Card"
           ],
           "verdict": "Worth reading",
-          "what_changed": "The Future of Life Institute (FLI) published its Winter 2026 AI Safety Index grading 11 AI labs across Risk Assessment, Safety Frameworks, Current Harms, and Existential Safety. Anthropic ranked highest at C (2.20, down from C+), followed by Google DeepMind (D+, 1.66) and OpenAI (D+, 1.58), all declining from Summer 2026. Z.ai (D, 1.28), Alibaba (D, 1.02), Mistral (D-, 0.90), and DeepSeek (D-, 0.72) improved over their Summer grades, while Meta scored D (1.12), Tencent D- (0.90), Moonshot AI D- (0.85), and SpaceXSI F (0.59).",
-          "why_it_matters": "Useful external reference when comparing vendor safety-framework maturity during third-party AI model risk assessments, showing that no frontier vendor yet clears a B grade on independent governance criteria.",
-          "caveats": "FLI is an advocacy organization whose rubric weights existential-safety indicators alongside current harms; scores reflect publicly disclosed practices and panel judgment rather than live red-team testing.",
+          "what_changed": "Pangram Labs released Pangram 4.2, retraining its EditLens-based AI text detector on augmented synthetic data from newer frontier models without changing its architecture. On Pangram's internal benchmarks, GPT-6.3 Astra false negatives drop from 7.1% (v4.1) to 2.2%, long-form creative writing false negatives fall from 48% to 0.3%, and pooled false positives across 11 human writing domains decrease from 0.014% to 0.009%. It also fixes a rare Unicode preprocessing bug that could perturb mixed-text segment labels.",
+          "why_it_matters": "Relevant benchmark context if your bank's fraud, communications, or model-governance teams evaluate AI-content detectors for customer correspondence or document verification.",
+          "caveats": "Closed-weight commercial model with vendor-reported benchmarks; Pangram explicitly marks texts under 50 words, source code, markup, Markdown, and machine translations as out of scope.",
           "how_to_try": "",
           "links": [
             {
-              "label": "FLI AI Safety Index Winter 2026",
-              "url": "https://futureoflife.org/ai-safety-index-winter-2026/"
+              "label": "Pangram 4.2 model card",
+              "url": "https://www.pangram.com/research/model-card/pangram-4-2"
+            }
+          ]
+        },
+        {
+          "id": "langfuse-topics-groups-v4-105-0",
+          "headline": "Follow-up: Langfuse adds topic groups for agent failure maps and ships v4.105.0",
+          "takeaway": "Langfuse Topics now clusters fine-grained agent trace labels into high-level groups, while v4.105.0 speeds evaluator discovery from home.",
+          "tags": [
+            "Langfuse",
+            "Observability",
+            "Agent Evals"
+          ],
+          "sources": [
+            "Changelog",
+            "GitHub Release"
+          ],
+          "verdict": "Worth trying",
+          "what_changed": "Building on v4.104.0 covered yesterday, Langfuse shipped Topic Groups (Beta) in Langfuse Topics so open-ended facets such as Intent cluster similar fine-grained topics into overarching groups before drilling down. Alongside it, Langfuse v4.105.0 adds home quick-search for dashboards, prompts, and evaluators, persists environment filter selections in the Uniform Resource Locator (URL), and displays ClickHouse progress on multi-query charts.",
+          "why_it_matters": "Hierarchical topic grouping makes post-deployment failure clustering practical when auditing thousands of production banking-agent traces for recurring refusal, routing, or tool-call breakdowns.",
+          "caveats": "Topic Groups is labelled Beta and relies on underlying facet extraction quality; verify sampling caps and data-residency settings before enabling on sensitive logs.",
+          "how_to_try": "",
+          "links": [
+            {
+              "label": "Langfuse Topic Groups changelog",
+              "url": "https://langfuse.com/changelog/2026-12-23-topics-groups-stable-maps"
+            },
+            {
+              "label": "Langfuse v4.105.0 release",
+              "url": "https://github.com/langfuse/langfuse/releases/tag/v4.105.0"
             }
           ]
         }
@@ -211,108 +217,107 @@
       "name": "Agent Engineering & Frameworks",
       "cards": [
         {
-          "id": "openai-agents-api-prebuilt-agents",
-          "headline": "OpenAI adds three prebuilt engineering agents to the Agents API beta for CI, code and security review",
-          "takeaway": "OpenAI packaged its internal pull-request, CI-failure, and security-review agent templates as customizable read-only GitHub agents in the Agents API beta.",
+          "id": "vllm-semantic-router-mobius-1",
+          "headline": "vLLM Semantic Router releases Apache 2.0 MOBIUS 1.0 for single-read calibrated agent decisions",
+          "takeaway": "One read of text, JSON, images, video, or PDFs answers 1 to 128 routing, verification, or extraction questions with calibrated probabilities.",
           "tags": [
-            "OpenAI",
-            "Agents API",
-            "Security Review"
+            "vLLM",
+            "Guardrails",
+            "Routing"
           ],
           "sources": [
-            "Official Docs",
-            "X"
+            "Blog",
+            "GitHub"
           ],
           "verdict": "Worth trying",
-          "what_changed": "OpenAI Developers announced three customizable prebuilt agents in the Agents Application Programming Interface (API) beta—CI diagnosis, code review, and security review—drawing on the prompts, skills, and configurations OpenAI uses internally. Each ships with a model, task instructions, and read-only GitHub tools, and supports per-session overrides to fan out subagents in parallel (for example, inspecting callers alongside tests or reviewing diff sections concurrently).",
-          "why_it_matters": "Having reference read-only agent templates for Continuous Integration (CI) diagnosis and security regression review gives Nick a concrete baseline to compare against internal bank code-review and validation harnesses.",
-          "caveats": "Agents API remains in public beta and runs on OpenAI-managed cloud infrastructure, which may restrict use on proprietary banking repositories without enterprise data-residency approval.",
+          "what_changed": "The vLLM Semantic Router team open-sourced MOBIUS 1.0 under Apache 2.0 (in BF16, FP8, and INT4), a foundation decision model that reads an input once and answers 1 to 128 structured questions across nine types (choice, yes/no, score, extract, span, verify, relation, box, and track) without autoregressive token generation. On Decision Bench v4 it scores 95.14% (1,019 of 1,071, ranking first of 62) with a 0.03 Expected Calibration Error (ECE), achieving median latencies of 299 ms (1 question), 333 ms (8 questions), and 1.5 s (128 questions) on a 2,000-token text in BF16 on one AMD Instinct MI325X. Six pluggable adapters extend a frozen core without altering core outputs.",
+          "why_it_matters": "Directly applicable to bank agentic AI validation: running policy checks, grounding verification, Personally Identifiable Information (PII) tagging, and model routing in a single calibrated pass cuts guardrail latency and eliminates cascading Large Language Model (LLM) judge calls.",
+          "caveats": "Latency and Decision Bench v4 results are vendor-reported on an AMD Instinct MI325X Graphics Processing Unit (GPU); verify accuracy on domain-specific Australian banking policies before replacing existing guardrails.",
           "how_to_try": "",
           "links": [
             {
-              "label": "CI diagnosis agent docs",
-              "url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/ci-diagnosis"
+              "label": "MOBIUS 1.0 release post",
+              "url": "https://vllm-sr.ai/blog/mobius-1-0-one-read-every-decision"
             },
             {
-              "label": "Code review agent docs",
-              "url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review"
-            },
-            {
-              "label": "Security review agent docs",
-              "url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/security-review"
+              "label": "vllm-project/semantic-router on GitHub",
+              "url": "https://github.com/vllm-project/semantic-router"
             }
           ]
         },
         {
-          "id": "pydantic-ai-v2-84-0",
-          "headline": "Pydantic AI v2.84.0 enforces removed-tool refusals across compaction and adds prompt-authority sanitization",
-          "takeaway": "New release prevents models from calling revoked tools after context compaction and downgrades over-privileged stored system prompts to framed data.",
+          "id": "cloudflare-tepd-disaggregation-vllm",
+          "headline": "Cloudflare cuts multimodal p95 TTFT by 51.9% with TEPD disaggregation on vLLM",
+          "takeaway": "Separating Tokenize and Encode from Prefill and Decode keeps CPU tokenization and vision encoders from starving GPU KV cache.",
           "tags": [
-            "Pydantic AI",
-            "Context Engineering",
-            "Security"
+            "vLLM",
+            "Inference",
+            "Multimodal"
+          ],
+          "sources": [
+            "Engineering Blog"
+          ],
+          "verdict": "Worth reading",
+          "what_changed": "Cloudflare Workers AI detailed Tokenize-Encode-Prefill-Decode (TEPD) disaggregation on top of vLLM, moving tokenization to Central Processing Unit (CPU)-only services and vision encoding to four single-Graphics Processing Unit (GPU) replicas while enabling Key-Value (KV) cache-aware routing without session affinity hints. In production on DeepSeek-V4.1-Flash-1214, Cloudflare reports a 51.9% reduction in p95 Time to First Token (TTFT) alongside 24.2% higher prompt tokens per second.",
+          "why_it_matters": "Offers a concrete production serving blueprint if your team self-hosts open-weight multimodal models for document-heavy banking workflows where image encoding causes tail-latency spikes or Out-of-Memory (OOM) errors.",
+          "caveats": "Production benchmarks are specific to Cloudflare's multi-tenant Workers AI fleet on DeepSeek-V4.1-Flash-1214; adding separate tokenize and encode tiers increases operational complexity for smaller deployments.",
+          "how_to_try": "",
+          "links": [
+            {
+              "label": "Cloudflare TEPD disaggregation blog post",
+              "url": "https://blog.cloudflare.com/tepd-disaggregation/"
+            }
+          ]
+        },
+        {
+          "id": "openai-agents-python-v0-30-0",
+          "headline": "OpenAI Agents SDK for Python v0.30.0 adds configurable initial guardrail input formats",
+          "takeaway": "v0.30.0 lets developers customize how inputs reach initial guardrails and fixes resume-state handling before pending handoffs.",
+          "tags": [
+            "OpenAI Agents SDK",
+            "Guardrails",
+            "Python"
           ],
           "sources": [
             "GitHub Release"
           ],
           "verdict": "Worth trying",
-          "what_changed": "Pydantic AI v2.84.0 records tools that leave a run in ToolAvailabilityDeltaPart.tools_removed, informs every model, refuses subsequent calls to those tools, and keeps unloaded capability tools withdrawn even after context compaction (PR #16804). It also adds CompactionSurvival(keep_latest_by=...) so critical capability state survives compaction (PR #18146), records state before the user prompt by default, and lowers stored SystemPromptPart messages exceeding sanitize_messages(max_authority=...) into framed data (PR #16263).",
-          "why_it_matters": "Enforcing tool revocation across compaction and capping stored prompt authority directly addresses two real failure modes in long-running banking agents—stale permissions and indirect prompt-privilege escalation.",
-          "caveats": "Changing default state placement to before the user prompt may subtly shift behavior in existing prompt-sensitive eval suites; re-run regression tests after upgrading.",
+          "what_changed": "OpenAI Agents Software Development Kit (SDK) for Python v0.30.0 adds configuration for the input format passed to initial guardrails (#6951) and fixes bugs that blocked adding inputs via RunState.add_input or on resume before a pending agent handoff (#6957, #6962).",
+          "why_it_matters": "Cleanly formatting structured inputs before initial guardrails run—and preserving human-in-the-loop input before a handoff—is essential for deterministic audit logs in multi-agent banking apps.",
+          "caveats": "Small minor release focused on guardrail input formatting and handoff-resume edge cases; verify custom RunState serializers against the updated handoff path.",
           "how_to_try": "",
           "links": [
             {
-              "label": "Pydantic AI v2.84.0 release",
-              "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.84.0"
+              "label": "openai-agents-python v0.30.0 release",
+              "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0"
             }
           ]
         },
         {
-          "id": "vllm-ergo-activation-sparsity",
-          "headline": "vLLM experimental kernels exploit ReLU² activation sparsity in Amazon Ergo for 7–16% faster decode",
-          "takeaway": "Skipping zero-valued expert down-projection weights in Amazon Ergo speeds up B200 coding-agent decode by 7–10% without pruning or fine-tuning.",
+          "id": "aws-strands-agents-sdk-v1-71-0",
+          "headline": "AWS Strands Agents Harness SDK adds Python Graph concurrency caps and SigV4 HTTP decision models",
+          "takeaway": "Paired Python v1.71.0 and TypeScript v1.30.0 releases add graph concurrency limits, AWS SigV4 decision-model auth, and empty tool-reply retries.",
           "tags": [
-            "vLLM",
-            "Inference",
-            "MoE"
-          ],
-          "sources": [
-            "Blog",
-            "X"
-          ],
-          "verdict": "Worth reading",
-          "what_changed": "Red Hat and vLLM engineers published measurements showing that 84–97% of inputs to routed Mixture-of-Experts (MoE) down projections in Amazon Ergo are exactly zero due to squared Rectified Linear Unit (ReLU²) activations. Their experimental Hopper and Blackwell vLLM kernels skip loading those zeroed weights with zero model changes, delivering 7–10% faster per-user decode on an NVIDIA B200 across 4–32 concurrent AgentX coding-agent sessions and up to 16% speedup on random prompts.",
-          "why_it_matters": "Demonstrates lossless inference latency gains tailored to low-to-medium concurrency agentic coding workloads, where token generation speed directly limits multi-step agent responsiveness.",
-          "caveats": "Kernels are experimental and gains shrink at high batch sizes when more tokens hit the same expert, where the dense path remains faster; vendor/author benchmarked on Amazon Ergo only.",
-          "how_to_try": "",
-          "links": [
-            {
-              "label": "vLLM activation sparsity blog",
-              "url": "https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity"
-            }
-          ]
-        },
-        {
-          "id": "vercel-ai-sdk-7-1-19",
-          "headline": "Vercel AI SDK 7.1.19 switches API response parsing to secure JSON helpers and fixes TypeScript 7.1 types",
-          "takeaway": "Patch release hardens provider JSON parsing across the SDK and tightens workflow-harness time-slice accounting.",
-          "tags": [
-            "Vercel AI SDK",
-            "Security",
-            "TypeScript"
+            "Strands Agents",
+            "AWS",
+            "SDK"
           ],
           "sources": [
             "GitHub Release"
           ],
           "verdict": "Monitor only",
-          "what_changed": "Vercel released ai@7.1.19 alongside @ai-sdk/provider-utils@5.0.99 and provider patches (including @ai-sdk/xai@5.0.70 and @ai-sdk/zai@3.0.76), replacing raw response.json() calls with secure JavaScript Object Notation (JSON) parsing helpers (commit b6942d3) and fixing TypeScript 7.1 declaration types. In the same release wave, @ai-sdk/workflow-harness@1.0.225 updated time-slice budgeting to include session attach time.",
-          "why_it_matters": "Small but practical hardening update for TypeScript agent services that consume third-party model endpoints and enforce strict execution budgets.",
-          "caveats": "Patch-level maintenance release with no new agent features; mainly worth picking up during routine dependency hygiene.",
+          "what_changed": "Amazon Web Services (AWS) Strands Agents Harness Software Development Kit (SDK) shipped python/v1.71.0 and typescript/v1.30.0, porting max_concurrency caps to Python Graph, adding HttpDecisionModel with AWS Signature Version 4 (SigV4) authentication in Python, retrying empty tool-use replies in TypeScript and Rust, and supporting ollama/ and litellm/ model strings in harness-rs.",
+          "why_it_matters": "Concurrency caps and native AWS SigV4 auth for external decision models are practical building blocks for enterprise teams running agent graphs on AWS with strict rate-limit and identity controls.",
+          "caveats": "Release notes are auto-drafted from conventional commits; confirm canonical documentation on the Strands website before adopting HttpDecisionModel in production.",
           "how_to_try": "",
           "links": [
             {
-              "label": "Vercel AI SDK ai@7.1.19 release",
-              "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.19"
+              "label": "strands-agents python/v1.71.0",
+              "url": "https://github.com/strands-agents/harness-sdk/releases/tag/python/v1.71.0"
+            },
+            {
+              "label": "strands-agents typescript/v1.30.0",
+              "url": "https://github.com/strands-agents/harness-sdk/releases/tag/typescript/v1.30.0"
             }
           ]
         }
@@ -323,106 +328,85 @@
       "name": "Models & Major Releases",
       "cards": [
         {
-          "id": "zai-glm-5-4-loop-transformer",
-          "headline": "Z.ai open-weights GLM-5.4, its first flagship Loop Transformer model, with Day-0 vLLM and SGLang support",
-          "takeaway": "GLM-5.4 loops weight-shared middle layers with reused sparse attention indices and sliding-window KV cache, shipping with Day-0 serving recipes.",
+          "id": "tencent-hunyuan-hy4-1-flash",
+          "headline": "Tencent open-weights Hy4.1 flash, a 220B-total / 12B-active multimodal model with 1M context and Day-0 vLLM support",
+          "takeaway": "Trained with the WorkBuddy harness in the RL loop, Hy4.1 flash hits 74.9% on OSWorld 2.1 and includes a built-in 0.85B speculative drafter.",
           "tags": [
-            "Z.ai",
+            "Tencent Hunyuan",
             "Open Weights",
-            "Loop Transformer"
+            "Multimodal"
           ],
           "sources": [
             "Hugging Face",
-            "Blog",
             "X"
           ],
           "verdict": "Worth trying",
-          "what_changed": "Z.ai released open weights for GLM-5.4 on Hugging Face, its first flagship model built on the Loop Transformer architecture by adapting a 750-billion-parameter-class base through continued training. Looping weight-shared middle layers increases effective depth without duplicating weights; the second pass reuses first-pass sparse attention indices and adds only a sliding-window Key-Value (KV) cache rather than a full context cache. Z.ai reports 10–14% shorter chain-of-thought outputs on controlled 30B iso-parameter ablations (GPQA-Diamond, MMLU-Pro) and claims intelligence comparable to 2T–3T parameter models. Day-0 deployment works in vLLM (NVIDIA, AMD, Ascend), SGLang, TokenSpeed, and Transformers.",
-          "why_it_matters": "Signals a major architectural shift toward recurrent-depth open-weight models for long-horizon coding and reasoning—and pairs directly with new research showing looped depth improves confidence calibration.",
-          "caveats": "Released under a custom GLM-5.4 License with specific Model-as-a-Service terms rather than Apache 2.0 or MIT; Z.ai also notes the model can still fall into overly long \"marathon thinking\" loops, and its 2T–3T equivalence claim is vendor-reported.",
+          "what_changed": "Tencent released Hy4.1 flash (plus an INT4 quantized variant) as open weights on Hugging Face with Day-0 vLLM support. The Mixture-of-Experts (MoE) model totals ~220B parameters (155.5B language backbone + 63.5B Engram n-gram embeddings + 0.43B Vision Transformer (ViT) + 0.85B DFly2.1 5-layer speculative drafter) with 11.3B text + 0.43B vision active parameters per token and a 1,048,576-token context window. It combines 1:3 Sparse and Sliding-Window Attention (SWA) with LatentMoE (16 of 512 routed experts + 1 shared) and reaches a vendor-reported 74.9% task success rate on OSWorld 2.1 (+6.8 points over Hy4 flash).",
+          "why_it_matters": "Pairing 1M context, low active parameter count (~12B), built-in speculative decoding, and strong computer-use scores makes Hy4.1 flash a strong open-weight candidate to benchmark for cost-sensitive document and User Interface (UI)-automation validation.",
+          "caveats": "Released under the custom tencent-hy-license rather than Apache 2.0 or MIT, so legal review is required before enterprise use; OSWorld 2.1 results are vendor-reported and Tencent notes multi-app coordination remains an area for improvement.",
           "how_to_try": "",
           "links": [
             {
-              "label": "GLM-5.4 on Hugging Face",
-              "url": "https://huggingface.co/zai-org/GLM-5.4"
+              "label": "tencent/Hy4.1-flash on Hugging Face",
+              "url": "https://huggingface.co/tencent/Hy4.1-flash"
+            }
+          ]
+        },
+        {
+          "id": "pulse-labs-caspian-ocr-mini",
+          "headline": "Pulse Labs open-weights Caspian OCR Mini, a 12.39 MB CPU-first document OCR model",
+          "takeaway": "A modular line detector, router, and four specialist recognizers run at 18.50 pages/s on a 16-core CPU without a GPU.",
+          "tags": [
+            "OCR",
+            "Open Weights",
+            "Edge AI"
+          ],
+          "sources": [
+            "Technical Report",
+            "GitHub"
+          ],
+          "verdict": "Worth trying",
+          "what_changed": "Pulse Labs released Caspian OCR Mini (Model 1.0.0, Software Development Kit (SDK) 1.0.3), its first open-weight Optical Character Recognition (OCR) model for printed and handwritten documents on Central Processing Units (CPUs). It loads 12.39 MB at startup (40.73 MB across all CPU routes) by combining a line detector, a per-line router, and four specialist recognizers (Latin print, handwriting, Chinese/Japanese/Korean (CJK), and other languages). Pulse reports 18.50 pages/s on a 16-core CPU and scores of 73.88 (reserved set) and 72.05 across six public tasks.",
+          "why_it_matters": "Banking document pipelines—statements, IDs, handwritten forms—often overpay for Vision-Language Model (VLM) calls when a deterministic, CPU-only 12 MB OCR pre-stage can extract structured text cheaply inside air-gapped environments.",
+          "caveats": "While the SDK and Command-Line Interface (CLI) are Apache 2.0, model weights, Open Neural Network Exchange (ONNX) files, and calibration data use the custom Pulse Open-Weights Model License v1.2; accuracy numbers are vendor-reported.",
+          "how_to_try": "",
+          "links": [
+            {
+              "label": "Caspian OCR Mini technical report",
+              "url": "https://engineering.runpulse.com/caspian-ocr-mini"
             },
             {
-              "label": "Z.ai GLM-5.4 technical blog",
-              "url": "https://z.ai/blog/glm-5.4"
+              "label": "Pulse-Software-Corp/caspian-ocr-mini on GitHub",
+              "url": "https://github.com/Pulse-Software-Corp/caspian-ocr-mini"
             }
           ]
         },
         {
-          "id": "zyphra-zonos3-small",
-          "headline": "Zyphra open-sources ZONOS3-Small, a 61B-total / 3.9B-active Apache 2.0 omni audio model",
-          "takeaway": "Single Apache 2.0 Mixture-of-Experts checkpoint unifies controllable speech synthesis, transcription, and general audio understanding.",
+          "id": "nanbeige-4-3-3b-pi-adapted",
+          "headline": "Hugging Face releases Nanbeige4.3-3B-pi-adapted, a 3B LoRA adapter RL-trained inside the Pi harness",
+          "takeaway": "Harness-specific Reinforcement Learning lifts a 3B model from 45% to 58% on Terminal-Bench 2.1 while cutting runtime by 22%.",
           "tags": [
-            "Zyphra",
-            "Audio AI",
-            "Open Weights"
+            "Small Models",
+            "RL",
+            "Coding Agents"
           ],
           "sources": [
-            "Blog",
+            "Hugging Face",
             "X"
           ],
           "verdict": "Worth trying",
-          "what_changed": "Zyphra released ZONOS3-Small under Apache 2.0, a Mixture-of-Experts (MoE) audio-language model with 61 billion total parameters and 3.9 billion active parameters covering Text-to-Speech (TTS), Automatic Speech Recognition (ASR), speech translation, and audio question answering. In Zyphra's evaluation on its ZTTS2-Eval benchmark, ZONOS3-Small posts a 4.84% clean-set Word Error Rate (WER) across 35 languages (lowest of 23 full-coverage systems) and 4.7% in-the-wild WER across 20 languages, while outperforming Whisper-Large on general English ASR.",
-          "why_it_matters": "An Apache 2.0 omni audio model with only 3.9B active parameters is a strong open-weight candidate for self-hosted banking voice-agent prototypes where customer audio cannot leave controlled infrastructure.",
-          "caveats": "ZTTS2-Eval numbers are vendor-reported, and the 61B total parameter footprint still requires substantial memory despite the 3.9B active compute budget.",
+          "what_changed": "Hugging Face engineers published Nanbeige4.3-3B-pi-adapted—a Low-Rank Adaptation (LoRA) adapter for the 3B-parameter Nanbeige4.3 model post-trained with Reinforcement Learning (RL) inside the Pi coding-agent harness—alongside its training recipe, dataset, and evaluations. On 86 Terminal-Bench 2.1 tasks, the solve rate rose from 45% to 58% (with 56% solved within 60k output tokens vs 42% for the base model); on the 51-task SWE-bench Pro hard subset, solve rate rose from 35% to 43%, taking 22% less time and 8% fewer output tokens on jointly solved tasks.",
+          "why_it_matters": "Demonstrates a repeatable recipe for adapting small, locally hostable 3B models to a bank's specific internal agent harness and tool schema rather than defaulting to frontier Application Programming Interfaces (APIs) for routine tasks.",
+          "caveats": "Post-trained specifically for the Pi harness; gains may not transfer directly to Claude Code or Codex without retraining on those harnesses' tool-call formats, and evaluations are author-reported.",
           "how_to_try": "",
           "links": [
             {
-              "label": "Zyphra ZONOS3-Small release post",
-              "url": "https://www.zyphra.com/our-work/zonos3-small"
-            }
-          ]
-        },
-        {
-          "id": "sglang-v1-0-1",
-          "headline": "SGLang v1.0.1 ships 2,256 PRs adding Day-0 support for 20+ new LLM, VLM, rerank and diffusion models",
-          "takeaway": "Major serving update consolidates support for Qwen4-35B-A3B, Mistral-Large-4, Amazon Ergo, and Nemotron 3.5 Decision/Rerank models.",
-          "tags": [
-            "SGLang",
-            "Model Serving",
-            "Open Weights"
-          ],
-          "sources": [
-            "GitHub Release"
-          ],
-          "verdict": "Worth reading",
-          "what_changed": "SGLang released v1.0.1, bundling 2,256 pull requests from 485 contributors. The release adds serving support and cookbooks for more than 20 models across Large Language Models (LLMs), Vision-Language Models (VLMs), rerankers, and diffusion models, including Qwen4-35B-A3B, Mistral-Large-4, Amazon Ergo, Step-5-Preview, MiniCPM5-15B-A2.5B, and NVIDIA's Nemotron 3.5 Parse, Decision, and Rerank models.",
-          "why_it_matters": "Keeps self-hosted inference stacks current across both US and Chinese open-weight releases—including specialized decision and reranking models useful in agentic retrieval and guardrail pipelines.",
-          "caveats": "Large multi-contributor point release; validate quantization and throughput regressions on your target GPU hardware before rolling out to production.",
-          "how_to_try": "",
-          "links": [
+              "label": "harness-hub/Nanbeige4.3-3B-pi-adapted on Hugging Face",
+              "url": "https://huggingface.co/harness-hub/Nanbeige4.3-3B-pi-adapted"
+            },
             {
-              "label": "SGLang v1.0.1 release notes",
-              "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1"
-            }
-          ]
-        },
-        {
-          "id": "ollama-cloud-clef-2",
-          "headline": "Cloudflare's Clef 2 decision model lands on Ollama Cloud via ollama run clef-2:cloud",
-          "takeaway": "Ollama Cloud now hosts Cloudflare's Clef 2 decision model for cross-platform CLI and API access.",
-          "tags": [
-            "Cloudflare",
-            "Ollama",
-            "Decision Models"
-          ],
-          "sources": [
-            "Official Docs",
-            "X"
-          ],
-          "verdict": "Monitor only",
-          "what_changed": "Ollama added Cloudflare's Clef 2 decision model to Ollama Cloud, making it runnable from any platform via ollama run clef-2:cloud and Ollama's API. Cloudflare originally launched Clef 2 on Workers AI earlier in December; local execution via Ollama currently requires a Mac and Ollama 0.40.6 or later.",
-          "why_it_matters": "Dedicated decision models are worth watching for lightweight routing, classification, and guardrail checks inside agent workflows without paying frontier reasoning-model latency.",
-          "caveats": "Cloud-hosted inference on Ollama Cloud is unsuitable for sensitive customer data, and local execution is currently Mac-only.",
-          "how_to_try": "",
-          "links": [
-            {
-              "label": "Clef 2 on Ollama Library",
-              "url": "https://ollama.com/library/clef-2"
+              "label": "Release thread by Ben Burtenshaw on X",
+              "url": "https://x.com/ben_burtenshaw/status/2135759839179723049"
             }
           ]
         }
@@ -433,99 +417,79 @@
       "name": "AI Industry, Policy & Banking",
       "cards": [
         {
-          "id": "ey-australia-ai-agent-oversight-gaps",
-          "headline": "EY survey: 26% of Australian firms let AI agents initiate payments or trades, but only 9% have full stop-and-undo controls",
-          "takeaway": "EY and Oxford Economics survey of 101 Australian agent-using organisations highlights wide gaps between delegated financial authority and kill-switch governance.",
+          "id": "bot-ai-cyberattack-circular",
+          "headline": "Bank of Thailand directs financial institutions to harden defences against AI-enabled cyberattacks",
+          "takeaway": "Circular BOT.W.7717/2569 instructs banks to adopt AI-assisted penetration testing, faster patching, third-party controls, and dual-failure data recovery.",
           "tags": [
-            "Australia",
             "Banking",
-            "Agent Governance"
+            "Cybersecurity",
+            "Regulation"
+          ],
+          "sources": [
+            "Regulatory News"
+          ],
+          "verdict": "Worth reading",
+          "what_changed": "In Press Release No. 50/2569 on 24 December 2026, the Bank of Thailand (BOT) issued Circular No. BOT.W.7717/2569, titled Cyber Resilience against AI-enabled Cyberattacks, to all financial institutions and Specialized Financial Institutions (SFIs). The guidelines direct banks to maintain complete asset inventories, accelerate threat detection and automated patching, use AI-assisted penetration testing on externally accessible systems, tighten third-party vendor controls, and prepare critical data recovery for scenarios where both primary and backup systems are compromised.",
+          "why_it_matters": "Central bank supervisory circulars in Asia-Pacific frequently preview controls that Australian Prudential Regulation Authority (APRA) and Australian Securities and Investments Commission (ASIC) reviewers ask local banks about during cyber and AI-governance assessments.",
+          "caveats": "Applies directly to Thai financial institutions; English details are drawn from news coverage summarizing the Thai-language central bank circular.",
+          "how_to_try": "",
+          "links": [
+            {
+              "label": "Bank of Thailand AI cyberattack circular report",
+              "url": "https://thai.news/news/economy/bank-of-thailand-orders-banks-ai-cyberattack-readiness"
+            }
+          ]
+        },
+        {
+          "id": "sam-altman-us-frontier-ai-agency",
+          "headline": "OpenAI CEO Sam Altman calls for a new US federal agency to oversee frontier AI",
+          "takeaway": "Altman argues frontier AI now outperforms humans in key areas and urges clear federal oversight rather than fragmented rules.",
+          "tags": [
+            "US Policy",
+            "OpenAI",
+            "AI Governance"
           ],
           "sources": [
             "News"
           ],
           "verdict": "Worth reading",
-          "what_changed": "Reporting on a joint Ernst & Young (EY) and Oxford Economics survey of 1,754 senior leaders across 26 markets—including 101 Australian leaders at organisations already deploying AI agents—ARN notes that more than half of surveyed large Australian organisations allow agents to make or approve material business decisions, and 26% let agents initiate payments, refunds, or trades. However, one in three cannot stop an agent or revoke access immediately, only 16% monitor most or all agents with activity logs, and just 9% have a full \"agentic chain of control\" covering monitoring, immediate shutdown, and undoing erroneous actions.",
-          "why_it_matters": "Directly validates Nick's core remit at an Australian bank—proving that kill switches, activity audit trails, and rollback controls are the exact governance gaps boards and risk committees are scrutinizing right now.",
-          "caveats": "Based on executive self-reported survey data (101 Australian respondents) rather than technical audits, and sourced via ARN coverage of the EY study.",
+          "what_changed": "In a 23 December social media post reported on 24 December by the Associated Press (AP) via The Guardian, OpenAI Chief Executive Officer (CEO) Sam Altman called this an urgent moment for stronger United States (US) federal oversight of advanced AI. Altman stated that AI systems now outperform humans in some key areas and argued the industry would benefit from clear direction from a dedicated federal oversight structure.",
+          "why_it_matters": "Signals a renewed push by major labs for federal frontier-AI standards—contrasting with the White House task force's recent preference for enforcing existing laws—which shapes vendor compliance obligations banks inherit through third-party AI contracts.",
+          "caveats": "A policy proposal from one lab CEO rather than enacted legislation; competing industry and congressional factions remain divided on whether to create a new federal agency.",
           "how_to_try": "",
           "links": [
             {
-              "label": "ARN coverage of EY Australia AI agent survey",
-              "url": "https://www.arnnet.com.au/article/4264721/ey-warns-of-gaps-in-ai-agent-oversight-among-businesses.html"
+              "label": "The Guardian / AP report on Sam Altman's proposal",
+              "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai"
             }
           ]
         },
         {
-          "id": "difc-ai-data-protection-regulations",
-          "headline": "Dubai International Financial Centre enacts updated Data Protection Regulations for AI governance",
-          "takeaway": "Effective 22 December, DIFC clarifies provider-deployer-operator liability and adds audit and certification rules for inferential AI processing.",
+          "id": "sec-anthropic-ipo-super-intelligence",
+          "headline": "SEC correspondence shows regulators asked Anthropic to expand catastrophic AI risk disclosures and use 'super intelligence' in its IPO filing",
+          "takeaway": "Released SEC staff letters reveal both terminology requests and heightened scrutiny of frontier AI risk disclosures in public filings.",
           "tags": [
-            "Financial Regulation",
-            "AI Governance",
-            "Data Protection"
+            "SEC",
+            "Anthropic",
+            "Regulation"
           ],
           "sources": [
-            "News"
-          ],
-          "verdict": "Worth reading",
-          "what_changed": "Effective 22 December 2026, the Dubai International Financial Centre (DIFC) enacted updated Data Protection Regulations amending Regulation 10 and adding Regulation 11 on accreditation and certification. The rules explicitly separate accountability across AI providers, deployers, and operators—even when model design or training sits outside a deployer's control—and define \"inferential processing\" of personal data with enhanced governance, audit, and certification obligations taking effect from 1 January 2028.",
-          "why_it_matters": "Financial-centre regulators are converging on explicit deployer accountability and formal certification for inferential AI systems, offering a concrete preview of expectations Australian banking regulators could adopt.",
-          "caveats": "Applies within DIFC jurisdiction rather than Australia, and certification enforcement for inferential processing begins 1 January 2028.",
-          "how_to_try": "",
-          "links": [
-            {
-              "label": "Gulf Business report on DIFC AI regulations",
-              "url": "https://gulfbusiness.com/en/2026/artificial-intelligence/difc-enacts-updated-data-protection-regulations-to-strengthen-ai-governance/"
-            }
-          ]
-        },
-        {
-          "id": "mistral-vibe-max-plan",
-          "headline": "Mistral AI launches $74.99/month Max plan for Vibe coding across CLI, IDE and Web",
-          "takeaway": "New Max tier offers 5x Pro usage and priority peak access to Mistral 5 Flash and Nano at $74.99/month.",
-          "tags": [
-            "Mistral AI",
-            "Pricing",
-            "Coding Agents"
-          ],
-          "sources": [
-            "Official Docs",
-            "X"
-          ],
-          "verdict": "Monitor only",
-          "what_changed": "Mistral AI introduced a $74.99/month (excluding taxes) Max subscription tier on its Vibe pricing page, positioned above the $14.99/month Pro plan. Max includes everything in Pro, 5x Pro usage across Command-Line Interface (CLI), Integrated Development Environment (IDE), and Web coding sessions, and priority peak-time access to Mistral 5 Flash and Nano.",
-          "why_it_matters": "Tracks competitive pricing pressure in heavy-usage coding-agent subscriptions as labs expand high-tier individual plans alongside enterprise seats.",
-          "caveats": "Individual consumer/prosumer subscription tier; enterprise banking teams still need separate Team or Enterprise agreements for data governance and compliance.",
-          "how_to_try": "",
-          "links": [
-            {
-              "label": "Mistral Vibe pricing page",
-              "url": "https://mistral.ai/pricing/"
-            }
-          ]
-        },
-        {
-          "id": "amazon-instinct-ai-shopping-deal",
-          "headline": "Amazon strikes its first AI shopping-agent agreement with startup Instinct",
-          "takeaway": "Amazon agrees to let Instinct's AI assistant shop its storefront after months of blocking automated shopping bots.",
-          "tags": [
-            "Agentic Commerce",
-            "Amazon",
-            "Industry"
-          ],
-          "sources": [
+            "SEC Filing",
             "News"
           ],
           "verdict": "Monitor only",
-          "what_changed": "Bloomberg News reported on 22 December that Amazon.com reached an agreement allowing San Francisco startup Instinct's AI assistant to help users shop Amazon's online store—Amazon's first such deal after months of blocking and rejecting automated shopping bots from other AI providers.",
-          "why_it_matters": "Signals a shift from blanket bot-blocking toward sanctioned, partner-governed agent access—a pattern banks are also navigating for customer-delegated financial agents.",
-          "caveats": "Commercial and technical access terms were not disclosed in the report; limited to one startup partner so far.",
+          "what_changed": "Newly released United States Securities and Exchange Commission (SEC) staff correspondence (including a 6 November 2026 letter to Chief Executive Officer (CEO) Dario Amodei) shows regulators asked Anthropic to adopt the administration's preferred phrase 'super intelligence' in its Initial Public Offering (IPO) prospectus—which Anthropic added 27 times—while also pressing the company for stronger disclosures around catastrophic AI risks.",
+          "why_it_matters": "Shows how securities regulators are actively shaping frontier-AI risk-disclosure language in public-market filings, setting templates that financial institutions often mirror in their own annual risk reports.",
+          "caveats": "SEC staff comment letters reflect filing-review negotiations rather than formal rulemaking; verify the primary Electronic Data Gathering, Analysis, and Retrieval (EDGAR) correspondence directly for exact legal phrasing.",
           "how_to_try": "",
           "links": [
             {
-              "label": "Bloomberg Law report on Amazon–Instinct deal",
-              "url": "https://news.bloomberglaw.com/artificial-intelligence/amazon-strikes-first-ai-shopping-agreement-with-startup-instinct"
+              "label": "SEC EDGAR correspondence (PDF)",
+              "url": "https://www.sec.gov/Archives/edgar/data/2130357/000000000026010877/filename1.pdf"
+            },
+            {
+              "label": "IBTimes Australia report",
+              "url": "https://www.ibtimes.com.au/sec-anthropic-super-intelligence-ipo-prospectus-1881789"
             }
           ]
         }
@@ -536,118 +500,102 @@
       "name": "Papers Worth Reading",
       "cards": [
         {
-          "id": "paper-looping-llm-self-assessment",
-          "headline": "Looping Can Improve LLM Self-Assessment: recurrent depth beats longer chains of thought for calibration",
-          "takeaway": "Increasing recurrent depth in looped LLMs cuts overconfidence and improves calibration at lower decoding cost than longer explicit reasoning.",
+          "id": "paper-websitebench",
+          "headline": "WebsiteBench: frontier agents pass only 7.3%–26.1% of hidden tests when rebuilding websites by browsing",
+          "takeaway": "Across 70 full-stack sites and 46,916 hidden tests, even the top model drops from 71.2% on single-page checks to 21.8% on interactive workflows.",
           "tags": [
-            "Calibration",
-            "Looped LLMs",
+            "Benchmarks",
+            "Browser Agents",
+            "Coding Agents"
+          ],
+          "sources": [
+            "arXiv",
+            "Hugging Face Papers"
+          ],
+          "verdict": "Worth reading",
+          "what_changed": "Submitted on 23 December 2026, WebsiteBench tests whether AI agents can rebuild 70 expert-built full-stack websites solely by exploring them in a browser for up to 16 hours without source-code access, graded by 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall pass rates span 7.3% to 26.1%; the highest-scoring model, Claude Opus 5.5, passes 71.2% of individual page-response tests but only 21.8% of interactive workflow tests.",
+          "why_it_matters": "Highlights a critical blind spot for bank User Interface (UI) and workflow validation: agents that look strong on static single-page checks still fail nearly four in five multi-step stateful workflows.",
+          "caveats": "Preprint not yet peer-reviewed; 16-hour open-ended browser runs are expensive to replicate as a routine internal Continuous Integration (CI) gate.",
+          "how_to_try": "",
+          "links": [
+            {
+              "label": "WebsiteBench on arXiv (2612.39766)",
+              "url": "https://arxiv.org/abs/2612.39766"
+            }
+          ]
+        },
+        {
+          "id": "paper-did-your-llm-really-forget",
+          "headline": "Did Your LLM Really Forget? Tracking factual recall probabilities across full post-training trajectories",
+          "takeaway": "Individual facts' recall probabilities swing up and down throughout post-training even when aggregate benchmark accuracy looks flat.",
+          "tags": [
+            "Post-Training",
+            "Evals",
+            "Reliability"
+          ],
+          "sources": [
+            "arXiv",
+            "Hugging Face Papers"
+          ],
+          "verdict": "Worth reading",
+          "what_changed": "Researchers from the University of Trento, University of Technology Nuremberg, Inria, and Fondazione Bruno Kessler (23 December 2026) measured per-fact recall probabilities via repeated rollouts across intermediate post-training checkpoints rather than comparing only start and end checkpoints. They show individual facts repeatedly gain and lose recall probability across post-training even when aggregate accuracy stays nearly constant.",
+          "why_it_matters": "Directly challenges aggregate-score regression sign-offs in banking model validation: a model update with unchanged headline accuracy can silently regress recall on specific regulatory rules or product facts.",
+          "caveats": "Preprint focused on factual recall across open post-training checkpoints; per-fact repeated rollouts multiply evaluation compute cost.",
+          "how_to_try": "",
+          "links": [
+            {
+              "label": "Did Your LLM Really Forget? on arXiv (2612.38888)",
+              "url": "https://arxiv.org/abs/2612.38888"
+            }
+          ]
+        },
+        {
+          "id": "paper-see2work",
+          "headline": "See2Work: benchmarking working agents on 120 realistic visual workspace tasks",
+          "takeaway": "Evaluates whether multimodal agents can reconcile images, videos, and workspace files into rubric-graded professional deliverables.",
+          "tags": [
+            "Multimodal Agents",
+            "Benchmarks",
             "Evals"
           ],
           "sources": [
             "arXiv",
-            "Hugging Face"
+            "Hugging Face Papers"
           ],
           "verdict": "Worth reading",
-          "what_changed": "Researchers systematically compared increasing recurrent depth in looped Large Language Models (LLMs) against increasing explicit reasoning effort across six knowledge-intensive benchmarks including SimpleQA and GPQA (arXiv:2612.36998, code at ShiyuNee/LoopConf). They find that adding recurrent loops improves Expected Calibration Error (ECE) and Area Under the Receiver Operating Characteristic curve (AUROC) more cost-effectively than generating longer reasoning traces, which can interfere with confidence estimates.",
-          "why_it_matters": "Reliable confidence calibration is critical for banking agents that must escalate uncertain decisions to humans—and suggests looped architectures like GLM-5.4 could deliver better-calibrated uncertainty signals than long chains of thought alone.",
-          "caveats": "Evaluated on knowledge-intensive question answering rather than multi-step tool-using enterprise workflows; open-source code is available for independent reproduction.",
+          "what_changed": "See2Work (23 December 2026) introduces 120 visual working tasks spanning nine occupational domains and 24 scenarios where agents must inspect images and videos in realistic workspaces, carry decisions across stages, and produce structured deliverables. Tasks are built around human-reviewed evidence maps that ground queries and grading rubrics.",
+          "why_it_matters": "Its evidence-map-to-rubric construction pattern is a clean template for designing auditable multi-stage evaluation rubrics for bank analyst and operations agents.",
+          "caveats": "Preprint; 120 tasks provide broad occupational coverage but relatively small sample sizes per individual domain.",
           "how_to_try": "",
           "links": [
             {
-              "label": "arXiv 2612.36998",
-              "url": "https://arxiv.org/abs/2612.36998"
-            },
-            {
-              "label": "LoopConf GitHub repository",
-              "url": "https://github.com/ShiyuNee/LoopConf"
+              "label": "See2Work on arXiv (2612.39200)",
+              "url": "https://arxiv.org/abs/2612.39200"
             }
           ]
         },
         {
-          "id": "paper-workx-hybrid-desktop-agent",
-          "headline": "WorkX: Alibaba's hybrid on-device/cloud desktop agent routes per turn over a shared execution history",
-          "takeaway": "Turn-by-turn routing between local and cloud models with model-specific working contexts lowers cloud exposure and inference cost.",
+          "id": "paper-memory-as-program",
+          "headline": "Memory as Program (MemAP): replacing advisory retrieved memories with executable control policies",
+          "takeaway": "Instead of stuffing retrieved memories into prompts as hints, MemAP exposes experience through executable programs that enforce admissibility constraints.",
           "tags": [
-            "Hybrid Inference",
-            "Desktop Agents",
-            "Privacy"
+            "Agent Memory",
+            "Control Policies",
+            "Architecture"
           ],
           "sources": [
             "arXiv",
-            "Hugging Face"
+            "Hugging Face Papers"
           ],
           "verdict": "Worth reading",
-          "what_changed": "Alibaba Group's AMAP team published WorkX (arXiv:2612.36899, 94 upvotes on Hugging Face Daily Papers, code at AMAP-ML/WorkX), a desktop agent that selects between an on-device model and a cloud model at each turn based on reasoning complexity and anticipated tool use. WorkX maintains model-specific working contexts over a shared execution history to support incremental updates without resending full transcripts.",
-          "why_it_matters": "Hybrid local-plus-cloud routing with partitioned working context is a practical architectural blueprint for keeping sensitive customer data local while escalating only complex reasoning steps to frontier models.",
-          "caveats": "Research prototype evaluated on desktop-assistant tasks; production bank deployments still require strict data-classification gates before any turn routes to cloud models.",
+          "what_changed": "Researchers from Agency for Science, Technology and Research (A*STAR) and National University of Singapore (NUS) (23 December 2026) introduce Memory as Program (MemAP), expressing an agent's control policy as executable programs configured by accumulated experience. A programmable symbolic interface lets programs retrieve transferable experience, compute return-grounded action values, and enforce hard admissibility constraints rather than leaving retrieved text as advisory prompt context.",
+          "why_it_matters": "For regulated banking agents, converting past failure lessons into executable admissibility checks is far more auditable than hoping a Large Language Model (LLM) obeys retrieved text reminders in its context window.",
+          "caveats": "Early research preprint; requires designing and maintaining a symbolic interface over your agent's action space.",
           "how_to_try": "",
           "links": [
             {
-              "label": "arXiv 2612.36899",
-              "url": "https://arxiv.org/abs/2612.36899"
-            },
-            {
-              "label": "WorkX GitHub repository",
-              "url": "https://github.com/AMAP-ML/WorkX"
-            }
-          ]
-        },
-        {
-          "id": "paper-miniskydive-full-duplex-cua",
-          "headline": "MiniSkydive: training-free open-source full-duplex computer-use agent decouples perception from execution",
-          "takeaway": "Nanjing University's training-free architecture lets an open-source desktop agent act proactively while users speak instead of waiting on turn-based loops.",
-          "tags": [
-            "Computer Use",
-            "Full-Duplex",
-            "Multimodal"
-          ],
-          "sources": [
-            "arXiv",
-            "Hugging Face"
-          ],
-          "verdict": "Worth reading",
-          "what_changed": "Nanjing University's MiG Team introduced MiniSkydive (arXiv:2612.35593, 84 upvotes on Hugging Face Daily Papers, code at MiG-NJU/MiniSkydive), a training-free full-duplex Computer-Use Agent (CUA) for real-time desktop collaboration. It decouples continuous audio-visual perception from action execution so the agent can react in real time rather than pausing for turn-based reasoning cycles.",
-          "why_it_matters": "Real-time full-duplex computer-use agents introduce distinct safety and interruption-testing requirements compared with turn-based agents, making open-source reference harnesses useful for validation teams.",
-          "caveats": "Early academic release; decoupled continuous execution increases the risk of mistimed clicks unless paired with strict confirmation gates.",
-          "how_to_try": "",
-          "links": [
-            {
-              "label": "arXiv 2612.35593",
-              "url": "https://arxiv.org/abs/2612.35593"
-            },
-            {
-              "label": "MiniSkydive GitHub repository",
-              "url": "https://github.com/MiG-NJU/MiniSkydive"
-            }
-          ]
-        },
-        {
-          "id": "paper-nested-moe",
-          "headline": "Nested-MoE: Fudan and StepFun adapt one pretrained MoE into a strictly nested multi-budget model family",
-          "takeaway": "Two-stage backward intact-expert ordering lets a single MoE checkpoint serve multiple memory tiers without training separate models.",
-          "tags": [
-            "MoE",
-            "Efficiency",
-            "Serving"
-          ],
-          "sources": [
-            "arXiv",
-            "Hugging Face"
-          ],
-          "verdict": "Monitor only",
-          "what_changed": "Researchers from Fudan University, StepFun, CUHK, and Shanghai Innovation Institute proposed Nested-MoE (arXiv:2612.37744, code at Transl9/Nested-MoE), a two-stage framework that adapts one pretrained Mixture-of-Experts (MoE) checkpoint into a strictly nested family of intact-expert sub-models across memory budgets using recalibrated backward expert ordering.",
-          "why_it_matters": "Potentially useful for enterprise infrastructure teams trying to run one approved open-weight checkpoint across different Graphics Processing Unit (GPU) memory tiers without separate model validations.",
-          "caveats": "Research framework; requires adaptation training on the pretrained MoE checkpoint and independent accuracy verification at smaller memory tiers.",
-          "how_to_try": "",
-          "links": [
-            {
-              "label": "arXiv 2612.37744",
-              "url": "https://arxiv.org/abs/2612.37744"
-            },
-            {
-              "label": "Nested-MoE GitHub repository",
-              "url": "https://github.com/Transl9/Nested-MoE"
+              "label": "Memory as Program on arXiv (2612.38570)",
+              "url": "https://arxiv.org/abs/2612.38570"
             }
           ]
         }
@@ -658,74 +606,74 @@
       "name": "Repos Worth Trying",
       "cards": [
         {
-          "id": "repo-pirate-context-protocol",
-          "headline": "thom-heinrich/piratecontextprotocol: connect any web-enabled LLM to controlled apps via plain HTTPS links",
-          "takeaway": "Open MIT-licensed Python protocol exposes scoped app data and actions over ordinary HTTPS links with no custom MCP client setup.",
+          "id": "repo-inferrax",
+          "headline": "erfanzar/inferrax: native Rust and Metal 4.1 LLM inference server for Apple Silicon",
+          "takeaway": "From-scratch MIT-licensed Rust + Metal 4.1 engine with OpenAI and Anthropic server APIs, targeting 95B MoE models in ~23 GiB RAM.",
           "tags": [
-            "Agent Protocols",
-            "HTTPS",
-            "Python"
+            "Local Inference",
+            "Rust",
+            "Apple Silicon"
           ],
           "sources": [
             "GitHub"
           ],
           "verdict": "Worth trying",
-          "what_changed": "Pirate Context Protocol (PCP) reached 474 stars since its 20 December release (MIT license, Python). It lets developers expose scoped application data and follow-up actions to any web-enabled Large Language Model (LLM) through ordinary Hypertext Transfer Protocol Secure (HTTPS) links, where the landing page advertises available data and actions and per-link permissions govern follow-up requests.",
-          "why_it_matters": "Interesting lightweight alternative to Model Context Protocol (MCP) for capability-scoped, link-based agent access—worth evaluating for how link-level permissions compare with MCP server governance.",
-          "caveats": "Very new project (4 days old, 12 forks); evaluate authentication, link revocation, and audit logging carefully before considering anything beyond sandbox experiments.",
+          "what_changed": "Created on 22 December 2026 and already at 645 stars (MIT license, Rust), Inferrax is an independent inference-only Large Language Model (LLM) engine and OpenAI/Anthropic-compatible server written from scratch for Apple Silicon using Metal 4.1, designed to run 95B Mixture-of-Experts (MoE) models in roughly 23 GiB of unified memory.",
+          "why_it_matters": "An OpenAI- and Anthropic-compatible local Metal server lets you test large open-weight MoE models offline on a MacBook with Claude Code or Codex without routing internal code through external endpoints.",
+          "caveats": "Brand-new project (created 22 December); Metal 4.1 requirements, memory footprint claims (~23 GiB for 95B MoE), and quantization fidelity are author-reported and should be benchmarked locally.",
           "how_to_try": "",
           "links": [
             {
-              "label": "piratecontextprotocol on GitHub",
-              "url": "https://github.com/thom-heinrich/piratecontextprotocol"
+              "label": "erfanzar/inferrax on GitHub",
+              "url": "https://github.com/erfanzar/inferrax"
             }
           ]
         },
         {
-          "id": "repo-skyfall-macos-cua",
-          "headline": "PycKamil/skyfall: local-first macOS Swift 6 computer-use agent powered by on-device Gemma and Apple Core AI",
-          "takeaway": "Open-source Swift 6 macOS agent reads the screen, plans locally with a 3.2 GB model, and previews each action before executing.",
+          "id": "repo-skyphone",
+          "headline": "qybaihe/skyphone: single-binary Rust CLI streaming Android screens to Skydive over WebRTC",
+          "takeaway": "Streams an Android phone screen over WebRTC to ChatGPT's Skydive realtime computer-use engine for live voice or text control.",
           "tags": [
             "Computer Use",
-            "macOS",
-            "Local AI"
-          ],
-          "sources": [
-            "GitHub"
-          ],
-          "verdict": "Worth trying",
-          "what_changed": "Skyfall launched on 19 December and climbed to 1,640 stars (MIT license, Swift 6). It runs inference on-device using Apple Core AI and a 3.2 GB local model, reads the user's screen, displays each planned step in an inline card, and asks for confirmation before executing actions.",
-          "why_it_matters": "Clean open-source reference for human-in-the-loop step previews and local-first desktop agent execution without sending screen contents to external cloud Application Programming Interfaces (APIs).",
-          "caveats": "Alpha release requiring Apple silicon and macOS 27 or later; not cross-platform.",
-          "how_to_try": "",
-          "links": [
-            {
-              "label": "Skyfall on GitHub",
-              "url": "https://github.com/PycKamil/skyfall"
-            }
-          ]
-        },
-        {
-          "id": "repo-chotu-tts",
-          "headline": "zhu-j-faceonlive/Chotu-TTS: 0.99 MB streaming English TTS running offline on a single CPU core or browser",
-          "takeaway": "Apache 2.0 streaming TTS model runs at ~100x real time on one CPU core with ~5 ms time to first audio via ONNX and WebAssembly.",
-          "tags": [
-            "TTS",
-            "Edge AI",
-            "Voice Agents"
+            "Android",
+            "Rust"
           ],
           "sources": [
             "GitHub"
           ],
           "verdict": "Monitor only",
-          "what_changed": "Chotu-TTS v0.3 launched on 20 December and reached 410 stars (Apache 2.0 license, JavaScript and Python). The 0.99 MB English Text-to-Speech (TTS) model streams offline on a single Central Processing Unit (CPU) core or directly in the browser via Open Neural Network Exchange (ONNX) and WebAssembly, reporting ~5 ms first-audio latency and ~100x real-time throughput.",
-          "why_it_matters": "Shows how tiny local voice-synthesis components can eliminate cloud TTS round trips in offline or privacy-sensitive voice-agent prototypes.",
-          "caveats": "English-only and very early (7 forks); latency and speed figures are author-reported, and voice quality at 0.99 MB will trade off against larger neural TTS models.",
+          "what_changed": "Created on 20 December 2026 and at 1,085 stars (MIT license, Rust), skyphone packages a single-binary Command-Line Interface (CLI) that streams an Android device screen over Web Real-Time Communication (WebRTC) to ChatGPT's Skydive realtime computer-use engine and executes voice or text actions live.",
+          "why_it_matters": "Useful reference architecture for automated mobile-app testing and observing how realtime WebRTC screen-streaming agents interact with native Android User Interfaces (UIs).",
+          "caveats": "Third-party community integration relying on ChatGPT's Skydive endpoint; do not point it at devices holding live banking or customer data.",
           "how_to_try": "",
           "links": [
             {
-              "label": "Chotu-TTS on GitHub",
-              "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS"
+              "label": "qybaihe/skyphone on GitHub",
+              "url": "https://github.com/qybaihe/skyphone"
+            }
+          ]
+        },
+        {
+          "id": "repo-adapty-paywall-expert",
+          "headline": "adaptyteam/paywall-expert: Claude Code skill for pricing and paywall ship/hold/rollback decisions",
+          "takeaway": "Open-source MIT Claude Code skill that turns A/B pricing-test counts into structured ship, hold, or rollback recommendations with revenue math.",
+          "tags": [
+            "Claude Code",
+            "Skills",
+            "Analytics"
+          ],
+          "sources": [
+            "GitHub"
+          ],
+          "verdict": "Monitor only",
+          "what_changed": "Published on 24 December 2026 and reaching 1,037 stars (MIT license, Python), Adapty's paywall-expert is a Claude Code skill (/paywall-expert) that takes subscription pricing experiment inputs and outputs a ship, hold, or rollback decision backed by expected revenue math.",
+          "why_it_matters": "A clean, lightweight example of packaging domain-specific statistical decision logic as a repeatable Claude Code skill rather than relying on ad-hoc Large Language Model (LLM) arithmetic.",
+          "caveats": "Built around subscription-app paywall experiments; verify statistical assumptions and sample-size thresholds before adapting the pattern to internal analytics.",
+          "how_to_try": "",
+          "links": [
+            {
+              "label": "adaptyteam/paywall-expert on GitHub",
+              "url": "https://github.com/adaptyteam/paywall-expert"
             }
           ]
         }
