@@ -1,1193 +1,21 @@
 {
   "schema_version": 1,
   "type": "markets",
-  "date": "2026-12-31",
-  "generated_at_utc": "2026-12-31T05:57:24Z",
-  "title": "Markets: Thursday 31 December",
+  "date": "2027-01-01",
+  "generated_at_utc": "2026-12-31T21:30:53Z",
+  "title": "Markets: Friday 1 January",
   "edition": "weekday",
   "morning": {
-    "cutoff_local": "2026-12-31T07:30:00+11:00",
-    "session_note": "Weekday ASX edition · New Year's Eve: ASX closing auction at 2:10 pm AEDT · Data at the 7:30 am AEDT cutoff: US equities and VIX are from Tuesday 29 December, the last completed US session at that time; lagged US Treasury yields and EIA Brent spot are from 29 December; Australian bond yields are stale, from 23 December · ASX SPI 200 futures and iron ore are unavailable",
+    "cutoff_local": "2027-01-01T07:30:00+11:00",
+    "session_note": "Weekday ASX edition · New Year's Day: ASX and US markets closed; ASX reopens Monday 4 January at 10:00 am AEDT · Data at the 7:30 am AEDT cutoff: the latest completed US session is Wednesday 30 December; lagged US Treasury yields are from 29 December and EIA Brent spot from 29 December; Australian bond yields are stale, from 23 December · ASX SPI 200 futures and iron ore are unavailable",
     "summary": [
-      "US stocks fell for a third session on Wednesday, with chip and large technology shares lower, and the decline increased around the release of Fed minutes in which almost all officials saw further rate rises as likely ([AP](https://www.inquirer.com/wires/ap/us-stocks-slide-third-straight-day-wall-street-rounds-out-final-days-trading-2026-20261230.html), [Federal Reserve](https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm)). Oil fell after official data showed US crude inventories rose 5.0 million barrels ([EIA](https://ir.eia.gov/wpsr/summary.txt)).",
-      "For Australia: the Australian dollar was US$0.6493 at the RBA's Wednesday fixing ([RBA](https://www.rba.gov.au/)), while the big four banks' forecasts for the first RBA cut range from May to August 2027 ([news.com.au, 28 December](https://www.news.com.au/finance/economy/interest-rates/aussie-households-face-tough-2027-as-economists-delay-interest-rate-cut-predictions/news-story/11c4c9e8a430ce56e1c8d6887f91bf80)). Higher expected US rates and lower expected Australian rates could weigh further on the currency.",
-      "Next: China's December purchasing managers' indexes at 12:30 pm AEDT, then the ASX's early closing auction at 2:10 pm AEDT ([LynxTrades](https://www.lynxtrades.com/economic-calendar/china-pmi), [ASX](https://www.asxonline.com/content/asxonline/public/notices/2026/october/1245.26.10.html)). The ASX and US stock markets are closed on Friday for New Year's Day ([ASX](https://www.asxonline.com/content/asxonline/public/notices/2026/october/1245.26.10.html), [NYSE](https://www.nyse.com/markets/hours-calendars))."
+      "US stocks fell on the last trading day of 2026, while oil and Treasury yields rose after US reports that President Trump was weighing new strikes on Iran; Trump said no decision had been made ([AP](https://www.inquirer.com/business/stock-markets-holiday-rates-inflation-jobs-20261231.html), [Axios](https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision)). A 15% US tariff on refined copper takes effect today ([White House](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/)).",
+      "For Australia: the ASX 200 ended 2026 at 8,994.5 after falling 0.9% on Thursday ([Yahoo Finance](https://finance.yahoo.com/quote/%5EAXJO/)), and Monday's open is the first ASX session since Thursday's later moves in US oil, copper and Treasury yields. Energy producers and copper miners could be affected by those commodity moves; banks led Thursday's fall ([SMH](https://www.smh.com.au/business/markets/banks-energy-firms-miners-weigh-on-asx-20261231-p61pgw.html)).",
+      "Next: ASX and US markets are closed today. On Monday 4 January, Australia's manufacturing PMI at 9:00 am AEDT, the ASX open at 10:00 am and China's RatingDog manufacturing PMI at 12:45 pm AEDT ([S&P Global](https://www.pmi.spglobal.com/Public/Release/ReleaseDates), [ASX](https://www.asxonline.com/content/asxonline/public/notices/2026/october/1245.26.10.html))."
     ],
     "prices": {
-      "retrieved_at_utc": "2026-12-30 21:29Z",
-      "cutoff_utc": "2026-12-30T20:30:00Z",
-      "quotes": [
-        {
-          "id": "asx200",
-          "display_name": "S&P/ASX 200",
-          "tier": "primary",
-          "instrument_type": "equity_index",
-          "quote_kind": "index_close",
-          "unit": "pts",
-          "currency": "AUD",
-          "decimals": 1,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-30",
-          "observation_timezone": "Australia/Sydney",
-          "status": "ok",
-          "provider": "Yahoo Finance (^AXJO)",
-          "provider_url": "https://finance.yahoo.com/quote/%5EAXJO/",
-          "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
-          "official": false,
-          "source_label": "delayed, unofficial",
-          "value": 9075.799805,
-          "display_value": "9,075.8",
-          "market_session_date": "2026-12-30",
-          "observation_timestamp_utc": "2026-12-30T06:18:14Z",
-          "as_of_sydney": "30 Dec 2026, 17:18 AEDT",
-          "comparison_date": "2026-12-29",
-          "comparison_value": 9078.0,
-          "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-30 21:29Z",
-          "change_abs": -2.2,
-          "change_pct": -0.02,
-          "display_change": "−0.0%"
-        },
-        {
-          "id": "sp500",
-          "display_name": "S&P 500",
-          "tier": "primary",
-          "instrument_type": "equity_index",
-          "quote_kind": "index_close",
-          "unit": "pts",
-          "currency": "USD",
-          "decimals": 1,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-29",
-          "observation_timezone": "America/New_York",
-          "status": "ok",
-          "provider": "Yahoo Finance (^GSPC)",
-          "provider_url": "https://finance.yahoo.com/quote/%5EGSPC/",
-          "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
-          "official": false,
-          "source_label": "delayed, unofficial",
-          "value": 7393.399902,
-          "display_value": "7,393.4",
-          "market_session_date": "2026-12-29",
-          "observation_timestamp_utc": "2026-12-29T21:00:00Z",
-          "as_of_sydney": "30 Dec 2026, 08:00 AEDT",
-          "comparison_date": "2026-12-28",
-          "comparison_value": 7418.970215,
-          "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-30 21:29Z",
-          "change_abs": -25.6,
-          "change_pct": -0.34,
-          "display_change": "−0.3%",
-          "cross_checks": [
-            {
-              "provider": "FRED SP500 (S&P Dow Jones Indices)",
-              "value": 7393.4,
-              "session_date": "2026-12-29"
-            }
-          ]
-        },
-        {
-          "id": "audusd",
-          "display_name": "AUD/USD",
-          "tier": "primary",
-          "instrument_type": "fx",
-          "quote_kind": "spot",
-          "unit": "USD",
-          "currency": "USD",
-          "decimals": 4,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-30",
-          "observation_timezone": "Australia/Sydney",
-          "note": "RBA 4pm Sydney rate (WM/Reuters); not the overnight move.",
-          "status": "ok",
-          "provider": "RBA F11.1 (4pm AEST/AEDT)",
-          "provider_url": "https://www.rba.gov.au/statistics/tables/#exchange-rates",
-          "licence_note": "RBA statistical tables, CC BY 4.0 (attribution: Reserve Bank of Australia).",
-          "official": true,
-          "source_label": "official",
-          "value": 0.6493,
-          "display_value": "0.6493",
-          "market_session_date": "2026-12-30",
-          "observation_timestamp_utc": "2026-12-30T05:00:00Z",
-          "as_of_sydney": "30 Dec 2026, 16:00 AEDT",
-          "comparison_date": "2026-12-29",
-          "comparison_value": 0.651,
-          "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-30 21:29Z",
-          "change_abs": -0.0017,
-          "change_pct": -0.26,
-          "display_change": "−0.26%"
-        },
-        {
-          "id": "au10y",
-          "display_name": "Australia 10Y",
-          "tier": "primary",
-          "instrument_type": "government_bond",
-          "quote_kind": "yield",
-          "unit": "%",
-          "currency": "AUD",
-          "decimals": 2,
-          "change_unit": "bp",
-          "expected_session_date": "2026-12-30",
-          "observation_timezone": "Australia/Sydney",
-          "note": "RBA interpolated 10-year yield; published with a lag of about two business days.",
-          "status": "ok",
-          "provider": "RBA F2 capital market yields",
-          "provider_url": "https://www.rba.gov.au/statistics/tables/#interest-rates",
-          "licence_note": "RBA statistical tables, CC BY 4.0 (attribution: Reserve Bank of Australia).",
-          "official": true,
-          "source_label": "official",
-          "value": 4.823,
-          "display_value": "4.82%",
-          "market_session_date": "2026-12-23",
-          "observation_timestamp_utc": "2026-12-23T05:30:00Z",
-          "as_of_sydney": "23 Dec 2026, 16:30 AEDT",
-          "comparison_date": "2026-12-22",
-          "comparison_value": 4.793,
-          "freshness_state": "stale",
-          "source_vintage": "retrieved 2026-12-30 21:29Z",
-          "change_bp": 3.0,
-          "display_change": "+3 bp"
-        },
-        {
-          "id": "brent_spot",
-          "display_name": "Brent (spot)",
-          "tier": "primary",
-          "instrument_type": "commodity",
-          "quote_kind": "spot",
-          "unit": "USD/bbl",
-          "currency": "USD",
-          "decimals": 2,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-30",
-          "observation_timezone": "America/New_York",
-          "note": "EIA Europe Brent spot assessment via FRED. Not the futures price quoted in most news reports.",
-          "status": "ok",
-          "provider": "FRED DCOILBRENTEU (EIA)",
-          "provider_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-          "licence_note": "FRED DCOILBRENTEU; source US EIA (public data). Spot assessment, published with a lag of several days.",
-          "official": true,
-          "source_label": "official",
-          "value": 88.09,
-          "display_value": "88.09",
-          "market_session_date": "2026-12-29",
-          "observation_timestamp_utc": "2026-12-29T19:30:00Z",
-          "as_of_sydney": "30 Dec 2026, 06:30 AEDT",
-          "comparison_date": "2026-12-24",
-          "comparison_value": 90.11,
-          "freshness_state": "scheduled_lag",
-          "source_vintage": "retrieved 2026-12-30 21:29Z",
-          "change_abs": -2.02,
-          "change_pct": -2.24,
-          "display_change": "−2.2%"
-        },
-        {
-          "id": "vix",
-          "display_name": "VIX",
-          "tier": "primary",
-          "instrument_type": "volatility_index",
-          "quote_kind": "index_close",
-          "unit": "pts",
-          "currency": "",
-          "decimals": 2,
-          "change_unit": "pts",
-          "expected_session_date": "2026-12-29",
-          "observation_timezone": "America/New_York",
-          "status": "ok",
-          "provider": "Cboe VIX History",
-          "provider_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-          "licence_note": "Cboe Global Markets daily VIX history CSV; cite Cboe; personal non-commercial display of single closes.",
-          "official": true,
-          "source_label": "official",
-          "value": 15.55,
-          "display_value": "15.55",
-          "market_session_date": "2026-12-29",
-          "observation_timestamp_utc": "2026-12-29T21:00:00Z",
-          "as_of_sydney": "30 Dec 2026, 08:00 AEDT",
-          "comparison_date": "2026-12-28",
-          "comparison_value": 15.43,
-          "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-30 21:29Z",
-          "change_abs": 0.12,
-          "change_pct": 0.78,
-          "display_change": "+0.12 pts"
-        },
-        {
-          "id": "nasdaq",
-          "display_name": "Nasdaq Composite",
-          "tier": "expanded",
-          "instrument_type": "equity_index",
-          "quote_kind": "index_close",
-          "unit": "pts",
-          "currency": "USD",
-          "decimals": 1,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-29",
-          "observation_timezone": "America/New_York",
-          "status": "ok",
-          "provider": "Yahoo Finance (^IXIC)",
-          "provider_url": "https://finance.yahoo.com/quote/%5EIXIC/",
-          "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
-          "official": false,
-          "source_label": "delayed, unofficial",
-          "value": 24936.330078,
-          "display_value": "24,936.3",
-          "market_session_date": "2026-12-29",
-          "observation_timestamp_utc": "2026-12-29T21:00:00Z",
-          "as_of_sydney": "30 Dec 2026, 08:00 AEDT",
-          "comparison_date": "2026-12-28",
-          "comparison_value": 25090.630859,
-          "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-30 21:29Z",
-          "change_abs": -154.3,
-          "change_pct": -0.61,
-          "display_change": "−0.6%",
-          "cross_checks": [
-            {
-              "provider": "FRED NASDAQCOM (Nasdaq)",
-              "value": 24936.33,
-              "session_date": "2026-12-29"
-            }
-          ]
-        },
-        {
-          "id": "au2y",
-          "display_name": "Australia 2Y",
-          "tier": "expanded",
-          "instrument_type": "government_bond",
-          "quote_kind": "yield",
-          "unit": "%",
-          "currency": "AUD",
-          "decimals": 2,
-          "change_unit": "bp",
-          "expected_session_date": "2026-12-30",
-          "observation_timezone": "Australia/Sydney",
-          "status": "ok",
-          "provider": "RBA F2 capital market yields",
-          "provider_url": "https://www.rba.gov.au/statistics/tables/#interest-rates",
-          "licence_note": "RBA statistical tables, CC BY 4.0 (attribution: Reserve Bank of Australia).",
-          "official": true,
-          "source_label": "official",
-          "value": 4.583,
-          "display_value": "4.58%",
-          "market_session_date": "2026-12-23",
-          "observation_timestamp_utc": "2026-12-23T05:30:00Z",
-          "as_of_sydney": "23 Dec 2026, 16:30 AEDT",
-          "comparison_date": "2026-12-22",
-          "comparison_value": 4.549,
-          "freshness_state": "stale",
-          "source_vintage": "retrieved 2026-12-30 21:29Z",
-          "change_bp": 3.4,
-          "display_change": "+3 bp"
-        },
-        {
-          "id": "au_curve",
-          "display_name": "AU 10Y–2Y curve",
-          "tier": "expanded",
-          "instrument_type": "spread",
-          "quote_kind": "spread",
-          "unit": "bp",
-          "currency": "AUD",
-          "decimals": 0,
-          "change_unit": "bp",
-          "observation_timezone": "Australia/Sydney",
-          "expected_session_date": "2026-12-30",
-          "status": "ok",
-          "provider": "Derived from RBA F2 (10Y minus 2Y)",
-          "provider_url": "https://www.rba.gov.au/statistics/tables/#interest-rates",
-          "licence_note": "RBA statistical tables, CC BY 4.0 (attribution: Reserve Bank of Australia).",
-          "official": true,
-          "source_label": "official",
-          "value": 24.0,
-          "display_value": "+24 bp",
-          "market_session_date": "2026-12-23",
-          "observation_timestamp_utc": "2026-12-23T05:30:00Z",
-          "as_of_sydney": "23 Dec 2026, 16:30 AEDT",
-          "comparison_date": "2026-12-22",
-          "comparison_value": 24.4,
-          "change_bp": -0.4,
-          "display_change": "±0 bp",
-          "freshness_state": "stale",
-          "source_vintage": "retrieved 2026-12-30 21:29Z",
-          "note": "Derived from lagged RBA F2 legs; not a live curve mark."
-        },
-        {
-          "id": "us10y",
-          "display_name": "US 10Y",
-          "tier": "expanded",
-          "instrument_type": "government_bond",
-          "quote_kind": "yield",
-          "unit": "%",
-          "currency": "USD",
-          "decimals": 2,
-          "change_unit": "bp",
-          "expected_session_date": "2026-12-30",
-          "observation_timezone": "America/New_York",
-          "status": "ok",
-          "provider": "US Treasury par yield curve",
-          "provider_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-          "licence_note": "US Treasury daily par yield curve; US-government public data.",
-          "official": true,
-          "source_label": "official",
-          "value": 5.06,
-          "display_value": "5.06%",
-          "market_session_date": "2026-12-30",
-          "observation_timestamp_utc": "2026-12-30T20:30:00Z",
-          "as_of_sydney": "31 Dec 2026, 07:30 AEDT",
-          "comparison_date": "2026-12-29",
-          "comparison_value": 5.07,
-          "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-30 21:29Z",
-          "change_bp": -1.0,
-          "display_change": "−1 bp"
-        },
-        {
-          "id": "us2y",
-          "display_name": "US 2Y",
-          "tier": "expanded",
-          "instrument_type": "government_bond",
-          "quote_kind": "yield",
-          "unit": "%",
-          "currency": "USD",
-          "decimals": 2,
-          "change_unit": "bp",
-          "expected_session_date": "2026-12-30",
-          "observation_timezone": "America/New_York",
-          "status": "ok",
-          "provider": "US Treasury par yield curve",
-          "provider_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-          "licence_note": "US Treasury daily par yield curve; US-government public data.",
-          "official": true,
-          "source_label": "official",
-          "value": 4.83,
-          "display_value": "4.83%",
-          "market_session_date": "2026-12-30",
-          "observation_timestamp_utc": "2026-12-30T20:30:00Z",
-          "as_of_sydney": "31 Dec 2026, 07:30 AEDT",
-          "comparison_date": "2026-12-29",
-          "comparison_value": 4.85,
-          "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-30 21:29Z",
-          "change_bp": -2.0,
-          "display_change": "−2 bp"
-        },
-        {
-          "id": "brent_fut",
-          "display_name": "Brent (futures)",
-          "tier": "expanded",
-          "instrument_type": "commodity",
-          "quote_kind": "futures_last",
-          "unit": "USD/bbl",
-          "currency": "USD",
-          "decimals": 2,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-30",
-          "observation_timezone": "America/New_York",
-          "note": "Yahoo BZ=F: front-month Brent last-day financial futures (NYMEX), daily close. Differs from the spot assessment.",
-          "status": "ok",
-          "provider": "Yahoo Finance (BZ=F)",
-          "provider_url": "https://finance.yahoo.com/quote/BZ%3DF/",
-          "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
-          "official": false,
-          "source_label": "delayed, unofficial",
-          "value": 85.099998,
-          "display_value": "85.10",
-          "market_session_date": "2026-12-30",
-          "observation_timestamp_utc": "2026-12-30T21:03:41Z",
-          "as_of_sydney": "31 Dec 2026, 08:03 AEDT",
-          "comparison_date": "2026-12-29",
-          "comparison_value": 89.370003,
-          "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-30 21:29Z",
-          "change_abs": -4.27,
-          "change_pct": -4.78,
-          "display_change": "−4.8%"
-        },
-        {
-          "id": "gold_fut",
-          "display_name": "Gold (COMEX futures)",
-          "tier": "expanded",
-          "instrument_type": "commodity",
-          "quote_kind": "futures_last",
-          "unit": "USD/oz",
-          "currency": "USD",
-          "decimals": 1,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-30",
-          "observation_timezone": "America/New_York",
-          "note": "Yahoo GC=F: active COMEX gold futures contract, not the spot or LBMA price.",
-          "status": "ok",
-          "provider": "Yahoo Finance (GC=F)",
-          "provider_url": "https://finance.yahoo.com/quote/GC%3DF/",
-          "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
-          "official": false,
-          "source_label": "delayed, unofficial",
-          "value": 3532.399902,
-          "display_value": "3,532.4",
-          "market_session_date": "2026-12-30",
-          "observation_timestamp_utc": "2026-12-30T21:04:58Z",
-          "as_of_sydney": "31 Dec 2026, 08:04 AEDT",
-          "comparison_date": "2026-12-29",
-          "comparison_value": 3564.199951,
-          "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-30 21:29Z",
-          "change_abs": -31.8,
-          "change_pct": -0.89,
-          "display_change": "−0.9%"
-        },
-        {
-          "id": "rba_cash",
-          "display_name": "RBA cash rate target",
-          "tier": "expanded",
-          "instrument_type": "policy_rate",
-          "quote_kind": "yield",
-          "unit": "%",
-          "currency": "AUD",
-          "decimals": 2,
-          "change_unit": "bp",
-          "expected_session_date": "2026-12-30",
-          "observation_timezone": "Australia/Sydney",
-          "status": "ok",
-          "provider": "RBA F1 cash rate target",
-          "provider_url": "https://www.rba.gov.au/statistics/cash-rate/",
-          "licence_note": "RBA statistical tables, CC BY 4.0 (attribution: Reserve Bank of Australia).",
-          "official": true,
-          "source_label": "official",
-          "value": 4.85,
-          "display_value": "4.85%",
-          "market_session_date": "2026-12-29",
-          "observation_timestamp_utc": "2026-12-29T05:00:00Z",
-          "as_of_sydney": "29 Dec 2026, 16:00 AEDT",
-          "comparison_date": "2026-11-03",
-          "comparison_value": 4.6,
-          "freshness_state": "scheduled_lag",
-          "source_vintage": "retrieved 2026-12-30 21:29Z",
-          "change_bp": 25.0,
-          "display_change": "last move +25 bp (4 Nov)"
-        },
-        {
-          "id": "asx200_fut",
-          "display_name": "ASX SPI 200 futures",
-          "tier": "expanded",
-          "instrument_type": "equity_index_future",
-          "quote_kind": "futures_last",
-          "unit": "pts",
-          "currency": "AUD",
-          "decimals": 0,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-30",
-          "observation_timezone": "Australia/Sydney",
-          "status": "unavailable",
-          "freshness_state": "unavailable",
-          "unavailable_reason": "No free, permitted feed for ASX 24 SPI 200 futures (licensed exchange data).",
-          "provider": null,
-          "provider_url": null,
-          "licence_note": null,
-          "official": null
-        },
-        {
-          "id": "iron_ore",
-          "display_name": "Iron ore 62% Fe",
-          "tier": "expanded",
-          "instrument_type": "commodity",
-          "quote_kind": "futures_last",
-          "unit": "USD/t",
-          "currency": "USD",
-          "decimals": 2,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-30",
-          "observation_timezone": "America/New_York",
-          "status": "unavailable",
-          "freshness_state": "unavailable",
-          "unavailable_reason": "No free, permitted daily benchmark (SGX/Platts are licensed); the only free series (IMF via FRED) is monthly.",
-          "provider": null,
-          "provider_url": null,
-          "licence_note": null,
-          "official": null
-        }
-      ]
-    },
-    "sections": [
-      {
-        "id": "market-drivers",
-        "cards": [
-          {
-            "id": "us-stocks-third-decline-1231",
-            "headline": "US stocks fall again as technology and chip shares drop",
-            "takeaway": "US stocks fell for a third consecutive session on Wednesday.",
-            "new_since_last_issue": "A third US session of declines on Wednesday, and the 1 January start date for the chip restrictions is now one day away. China's earlier response was covered on 30 December and is repeated here only as background.",
-            "tags": [
-              "US equities",
-              "AI",
-              "chips"
-            ],
-            "what_happened": "US stock indexes fell on Wednesday in lighter-than-usual trading. Large technology companies and chipmakers declined ahead of further US restrictions on China's access to advanced chips and chipmaking equipment, due to take effect on Friday, 1 January; cybersecurity shares rose ([AP](https://www.inquirer.com/wires/ap/us-stocks-slide-third-straight-day-wall-street-rounds-out-final-days-trading-2026-20261230.html)). Global shares remained lower after the release of the Federal Reserve minutes ([Reuters via Euronext](https://live.euronext.com/en/financial-news/world-shares-stay-down-after-fed-minutes-oil-drops-us-inventories-rise)). As background, China's commerce ministry said on 25 December that it firmly opposed the US export-control legislation and would take countermeasures ([Chinese commerce ministry](https://www.mofcom.gov.cn/syxwfb/art/2026/art_9c02d085f8f9496fbd75a9a66b6f3790.html)). As further background, President Donald Trump said on 27 December that he would not sign the bill, saying it would cause serious damage to the US relationship with China; it is still due to become law on 1 January ([CNBC](https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html)).",
-            "why_it_matters": "A weaker US lead for large technology and chip shares could weigh on ASX technology and other growth shares in today's shortened session.",
-            "competing_views": [
-              {
-                "who": "Société Générale",
-                "view": "Analysts expect both the US and China to escalate over the chip restrictions and then seek a deal before industrial disruption reinforces itself.",
-                "source": {
-                  "label": "Reuters via Euronext",
-                  "url": "https://live.euronext.com/en/financial-news/world-shares-stay-down-after-fed-minutes-oil-drops-us-inventories-rise",
-                  "claim_type": "forecast",
-                  "date": "2026-12-30"
-                }
-              }
-            ],
-            "market_reaction": "In a post-close update published after the 7:30 am AEDT snapshot cutoff, the S&P 500 and the Nasdaq Composite each fell 0.8% on Wednesday 30 December, and the Dow Jones Industrial Average fell 1% ([AP](https://www.inquirer.com/wires/ap/us-stocks-slide-third-straight-day-wall-street-rounds-out-final-days-trading-2026-20261230.html)). The latest US index closes in the snapshot are from Tuesday 29 December: the S&P 500 fell 0.3% to 7,393.4 and the Nasdaq Composite fell 0.6% to 24,936.3 ([S&P 500](https://finance.yahoo.com/quote/%5EGSPC/), [Nasdaq](https://finance.yahoo.com/quote/%5EIXIC/)). The VIX was 15.55 on 29 December, a change of +0.12 pts ([Cboe](https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv)).",
-            "what_to_watch": "The next US stock session runs from 1:30 am to 8:00 am AEDT on Friday, and US markets are then closed for New Year's Day ([NYSE](https://www.nyse.com/markets/hours-calendars), [Palm Beach Post](https://www.palmbeachpost.com/story/news/2026/12/30/stock-market-new-years-holiday-schedule/93421720007/)). The US chip law and China's response follow ([CNBC](https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html)).",
-            "sources": [
-              {
-                "label": "AP: US stocks slide for third straight day",
-                "url": "https://www.inquirer.com/wires/ap/us-stocks-slide-third-straight-day-wall-street-rounds-out-final-days-trading-2026-20261230.html",
-                "claim_type": "reporting",
-                "date": "2026-12-30"
-              },
-              {
-                "label": "Reuters via Euronext: World shares stay down after Fed minutes",
-                "url": "https://live.euronext.com/en/financial-news/world-shares-stay-down-after-fed-minutes-oil-drops-us-inventories-rise",
-                "claim_type": "reporting",
-                "date": "2026-12-30"
-              },
-              {
-                "label": "China Ministry of Commerce: remarks on US export-control legislation",
-                "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_9c02d085f8f9496fbd75a9a66b6f3790.html",
-                "claim_type": "official_statement",
-                "date": "2026-12-25",
-                "perspective": "Chinese government"
-              },
-              {
-                "label": "Yahoo Finance (^GSPC): S&P 500",
-                "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-                "claim_type": "measurement",
-                "date": "2026-12-29"
-              },
-              {
-                "label": "Yahoo Finance (^IXIC): Nasdaq Composite",
-                "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-                "claim_type": "measurement",
-                "date": "2026-12-29"
-              },
-              {
-                "label": "Cboe VIX History: VIX",
-                "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-                "claim_type": "measurement",
-                "date": "2026-12-29"
-              },
-              {
-                "label": "NYSE: holidays and trading hours",
-                "url": "https://www.nyse.com/markets/hours-calendars",
-                "claim_type": "official_statement"
-              },
-              {
-                "label": "Palm Beach Post: New Year's Eve and New Year's Day market hours",
-                "url": "https://www.palmbeachpost.com/story/news/2026/12/30/stock-market-new-years-holiday-schedule/93421720007/",
-                "claim_type": "reporting",
-                "date": "2026-12-30"
-              },
-              {
-                "label": "CNBC: US chip curbs and US–China trade truce",
-                "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
-                "claim_type": "reporting",
-                "date": "2026-12-29"
-              }
-            ]
-          },
-          {
-            "id": "eia-crude-inventories-1231",
-            "headline": "Oil falls after official data show US crude inventories rose",
-            "takeaway": "Official US data showed higher crude and distillate inventories in the week to 25 December.",
-            "new_since_last_issue": "The EIA's official inventory data and Wednesday's full-session Brent moves. The February-to-March contract switch was covered in the 30 December close edition.",
-            "tags": [
-              "Oil",
-              "Energy"
-            ],
-            "key_figure": "US commercial crude inventories +5.0 million barrels, week ending 25 Dec 2026",
-            "what_happened": "US commercial crude oil inventories, excluding the Strategic Petroleum Reserve, rose by 5.0 million barrels to 428.3 million barrels in the week ending 25 December, 1% above the five-year average. Distillate inventories rose by 4.4 million barrels and gasoline inventories fell by 0.5 million barrels ([EIA](https://ir.eia.gov/wpsr/summary.txt)). Helious had listed a forecast decline of 2.1 million barrels in crude inventories; inventories rose by 0.83 million barrels in the previous week ([Helious](https://helious.io/calendar)). Oil futures fell after the release despite continuing supply risks in the Middle East ([Reuters via Euronext](https://live.euronext.com/en/financial-news/world-shares-stay-down-after-fed-minutes-oil-drops-us-inventories-rise)).",
-            "why_it_matters": "Lower oil prices could reduce costs for Australian fuel users and ease inflation pressure, while also weighing on ASX energy shares.",
-            "market_reaction": "The snapshot's continuous Brent futures series was US$84.39 a barrel at 07:04 AEDT on 31 December ([Yahoo Finance](https://finance.yahoo.com/quote/BZ%3DF/)). Its displayed change of −5.6% compares the March 2027 contract with the expired February contract's 29 December settlement, so it overstates the day's fall; see 'Different figures' below. The lagged EIA Brent spot assessment, a separate measure, was US$88.09 a barrel on 29 December, down 2.2% from 24 December ([FRED](https://fred.stlouisfed.org/series/DCOILBRENTEU)).",
-            "what_to_watch": "Further statements from Saudi Arabia and the Houthis on Red Sea shipping and energy facilities ([Al Jazeera](https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports)), and US natural gas storage data at 2:30 am AEDT on Friday, 1 January ([Helious](https://helious.io/calendar)).",
-            "sources": [
-              {
-                "label": "EIA: Weekly Petroleum Status Report summary",
-                "url": "https://ir.eia.gov/wpsr/summary.txt",
-                "claim_type": "measurement",
-                "date": "2026-12-30"
-              },
-              {
-                "label": "Helious: US economic calendar",
-                "url": "https://helious.io/calendar",
-                "claim_type": "reporting",
-                "date": "2026-12-30"
-              },
-              {
-                "label": "Reuters via Euronext: World shares stay down after Fed minutes",
-                "url": "https://live.euronext.com/en/financial-news/world-shares-stay-down-after-fed-minutes-oil-drops-us-inventories-rise",
-                "claim_type": "reporting",
-                "date": "2026-12-30"
-              },
-              {
-                "label": "Yahoo Finance (BZ=F): Brent (futures)",
-                "url": "https://finance.yahoo.com/quote/BZ%3DF/",
-                "claim_type": "measurement",
-                "date": "2026-12-30"
-              },
-              {
-                "label": "FRED DCOILBRENTEU (EIA): Brent (spot)",
-                "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-                "claim_type": "measurement",
-                "date": "2026-12-29"
-              },
-              {
-                "label": "Al Jazeera: Houthi and Saudi-led coalition statements",
-                "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
-                "claim_type": "reporting",
-                "date": "2026-12-30"
-              },
-              {
-                "label": "AP: US stocks slide for third straight day",
-                "url": "https://www.inquirer.com/wires/ap/us-stocks-slide-third-straight-day-wall-street-rounds-out-final-days-trading-2026-20261230.html",
-                "claim_type": "reporting",
-                "date": "2026-12-30"
-              }
-            ],
-            "comparison": {
-              "title": "Which Brent fall on Wednesday?",
-              "why_different": "The sources measure different contracts at different times. The February 2027 Brent contract expired on Wednesday; AP's figure matches the March 2027 contract against its own previous close, Reuters' earlier figure matches the February contract, and the snapshot's continuous series compares the March price with February's 29 December settlement.",
-              "resolution": "explained",
-              "rows": [
-                {
-                  "source": "Yahoo Finance BZ=F (snapshot)",
-                  "url": "https://finance.yahoo.com/quote/BZ%3DF/",
-                  "figure": "US$84.39/bbl, −5.6%",
-                  "measure": "Continuous front-month Brent futures (rolled to March 2027) vs February's 29 Dec settlement",
-                  "timestamp": "07:04 AEDT 31 Dec",
-                  "method": "Delayed exchange futures quote",
-                  "status": "primary measured"
-                },
-                {
-                  "source": "AP",
-                  "url": "https://www.inquirer.com/wires/ap/us-stocks-slide-third-straight-day-wall-street-rounds-out-final-days-trading-2026-20261230.html",
-                  "figure": "US$84.35/bbl, −3.2%",
-                  "measure": "Brent crude; consistent with the March 2027 contract vs its previous close",
-                  "timestamp": "30 Dec US afternoon",
-                  "method": "News report",
-                  "status": "independently reported"
-                },
-                {
-                  "source": "Reuters via Euronext",
-                  "url": "https://live.euronext.com/en/financial-news/world-shares-stay-down-after-fed-minutes-oil-drops-us-inventories-rise",
-                  "figure": "US$86.95/bbl, −2.71%",
-                  "measure": "Brent futures; consistent with the expiring February 2027 contract",
-                  "timestamp": "30 Dec, earlier in the US session",
-                  "method": "News report",
-                  "status": "independently reported"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "id": "australia-asx",
-        "cards": [
-          {
-            "id": "woolworths-facial-recognition-pause-1231",
-            "headline": "Woolworths pauses facial recognition trial after cyberattacks",
-            "takeaway": "The supermarket company paused trials in two Canberra stores until its central systems are restored.",
-            "new_since_last_issue": "Woolworths disclosed a further operational effect of the cyberattacks: the pause in its facial recognition trials.",
-            "tags": [
-              "Woolworths",
-              "Retail",
-              "Cybersecurity"
-            ],
-            "what_happened": "Woolworths said on Wednesday it had temporarily paused facial recognition trials at its Woden and Gungahlin stores in Canberra because of system disruptions from recent cyberattacks. The pause lasts until central systems are restored. Its delivery service Milkrun has resumed deliveries, while the rest of Woolworths' online shopping remains closed ([AAP via The New Daily](https://www.thenewdaily.com.au/news/2026/12/30/woolworths-halts-facial-recognition)).",
-            "why_it_matters": "The cyberattacks have disrupted Woolworths' ordering, inventory and supply chains, so the timing of system restoration is relevant to the sales and costs of one of the ASX's large consumer staples companies ([AAP via The New Daily](https://www.thenewdaily.com.au/news/2026/12/30/woolworths-halts-facial-recognition)).",
-            "what_to_watch": "Woolworths has previously said suspended online services would not return until some time in 2027; its next update on restoration is the catalyst ([AAP via The New Daily](https://www.thenewdaily.com.au/news/2026/12/30/woolworths-halts-facial-recognition)).",
-            "sources": [
-              {
-                "label": "AAP via The New Daily: Woolworths halts facial recognition",
-                "url": "https://www.thenewdaily.com.au/news/2026/12/30/woolworths-halts-facial-recognition",
-                "claim_type": "reporting",
-                "date": "2026-12-30"
-              }
-            ]
-          },
-          {
-            "id": "australia-january-rules-1231",
-            "headline": "New Australian betting and battery rules start 1 January",
-            "takeaway": "Restrictions on gambling advertising and a lower home battery subsidy begin on New Year's Day.",
-            "tags": [
-              "Regulation",
-              "Media",
-              "Energy"
-            ],
-            "what_happened": "From 1 January 2027, Australian law restricts wagering advertising on broadcasting and online services, including a ban during live sports coverage and on sporting uniforms and at sporting venues. Contracts for uniforms and venues signed before 2 July 2026 can continue until they end or until 31 December 2031, whichever is earlier. The ACMA will enforce the laws ([Department of Infrastructure](https://www.infrastructure.gov.au/media-communications/media-gambling-laws-regulation/gambling/betting-advertising)). On the same day, the baseline rate under the Cheaper Home Batteries program falls from 6.8 to 5.7 small-scale technology certificates per kilowatt hour ([ABC News](https://www.abc.net.au/news/2026-12-30/2027-new-laws-regulations-changes-come-into-effect/107529830)).",
-            "why_it_matters": "The advertising limits could affect revenue for broadcasters, online platforms and sporting organisations, and change how wagering companies reach customers. A smaller battery subsidy could reduce demand for household battery installers.",
-            "what_to_watch": "Implementation on Friday, 1 January, and any company disclosures on advertising and installation revenue ([Department of Infrastructure](https://www.infrastructure.gov.au/media-communications/media-gambling-laws-regulation/gambling/betting-advertising)).",
-            "sources": [
-              {
-                "label": "Department of Infrastructure: Betting advertising",
-                "url": "https://www.infrastructure.gov.au/media-communications/media-gambling-laws-regulation/gambling/betting-advertising",
-                "claim_type": "official_statement"
-              },
-              {
-                "label": "ABC News: new rules from New Year's Day",
-                "url": "https://www.abc.net.au/news/2026-12-30/2027-new-laws-regulations-changes-come-into-effect/107529830",
-                "claim_type": "reporting",
-                "date": "2026-12-30"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "rates-expectations",
-        "cards": [
-          {
-            "id": "fomc-minutes-december-1231",
-            "headline": "Fed minutes show most officials expect further rate rises",
-            "takeaway": "Almost all FOMC participants said further increases would likely be appropriate under their baseline outlooks.",
-            "tags": [
-              "Federal Reserve",
-              "US rates"
-            ],
-            "what_happened": "The minutes of the Federal Open Market Committee's 8–9 December meeting, released at 6:00 am AEDT today, show that almost all participants judged that further increases in the federal funds target range would likely be appropriate under their baseline outlooks. A couple of participants said increases larger than 25 basis points could become appropriate if inflation did not show convincing progress toward 2%. All members had agreed at that meeting to raise the range by a quarter of a percentage point, to 4–4.25% ([Federal Reserve minutes](https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm)). A few participants noted that policy restrictive enough to bring inflation down in time could be associated with some softening in the labour market ([Federal Reserve minutes](https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm)).",
-            "why_it_matters": "Most Fed participants indicated further increases, while Australian bank economists have forecast RBA cuts in 2027 ([news.com.au](https://www.news.com.au/finance/economy/interest-rates/aussie-households-face-tough-2027-as-economists-delay-interest-rate-cut-predictions/news-story/11c4c9e8a430ce56e1c8d6887f91bf80)). A narrower gap between Australian and US interest rates could weigh on the Australian dollar.",
-            "market_reaction": "US share declines increased around the time of the minutes' release, while Treasury yields were lower on Wednesday ([AP](https://www.inquirer.com/wires/ap/us-stocks-slide-third-straight-day-wall-street-rounds-out-final-days-trading-2026-20261230.html)). The latest US Treasury par yields in the snapshot are lagged to 29 December: the US 10-year was 5.07%, a change of +3 bp, and the US 2-year was 4.85%, unchanged ([US Treasury](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve)). COMEX gold futures were US$3,532.4 an ounce at 07:04 AEDT on 31 December, down 0.9% ([Yahoo Finance](https://finance.yahoo.com/quote/GC%3DF/)).",
-            "priced_in": "CME Group data put the probability of a quarter-point Fed increase at the January meeting at 85%, in an AP article updated on 30 December 2026 US time after the minutes ([AP](https://www.inquirer.com/wires/ap/us-stocks-slide-third-straight-day-wall-street-rounds-out-final-days-trading-2026-20261230.html)).",
-            "competing_views": [
-              {
-                "who": "Katy Huberty, Morgan Stanley",
-                "view": "Before the minutes, expected the Fed, European Central Bank and Bank of England to have more work to do early in 2027, then pause from April and potentially resume cutting rates in 2028.",
-                "source": {
-                  "label": "Reuters via Euronext",
-                  "url": "https://live.euronext.com/en/financial-news/world-shares-stay-down-after-fed-minutes-oil-drops-us-inventories-rise",
-                  "claim_type": "forecast",
-                  "date": "2026-12-30"
-                }
-              },
-              {
-                "who": "FOMC participants",
-                "view": "Almost all judged further rate increases likely appropriate under their baseline outlooks; a couple said larger increases could become appropriate if inflation progress was insufficient.",
-                "source": {
-                  "label": "Federal Reserve minutes",
-                  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
-                  "claim_type": "official_statement",
-                  "date": "2026-12-30"
-                }
-              }
-            ],
-            "what_to_watch": "US initial jobless claims at 12:30 am AEDT on Friday, 1 January ([Helious](https://helious.io/calendar)); the next FOMC meeting is on 26–27 January 2027 ([CNBC](https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html)).",
-            "sources": [
-              {
-                "label": "Federal Reserve: minutes of 8–9 December FOMC meeting",
-                "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
-                "claim_type": "official_statement",
-                "date": "2026-12-30"
-              },
-              {
-                "label": "CNBC: Fed officials see more rate hikes ahead",
-                "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-                "claim_type": "reporting",
-                "date": "2026-12-30"
-              },
-              {
-                "label": "news.com.au: big four bank forecasts for RBA rate cuts",
-                "url": "https://www.news.com.au/finance/economy/interest-rates/aussie-households-face-tough-2027-as-economists-delay-interest-rate-cut-predictions/news-story/11c4c9e8a430ce56e1c8d6887f91bf80",
-                "claim_type": "forecast",
-                "date": "2026-12-28"
-              },
-              {
-                "label": "AP: US stocks slide for third straight day",
-                "url": "https://www.inquirer.com/wires/ap/us-stocks-slide-third-straight-day-wall-street-rounds-out-final-days-trading-2026-20261230.html",
-                "claim_type": "reporting",
-                "date": "2026-12-30"
-              },
-              {
-                "label": "US Treasury par yield curve: US 2Y",
-                "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-                "claim_type": "measurement",
-                "date": "2026-12-29"
-              },
-              {
-                "label": "Yahoo Finance (GC=F): Gold (COMEX futures)",
-                "url": "https://finance.yahoo.com/quote/GC%3DF/",
-                "claim_type": "measurement",
-                "date": "2026-12-30"
-              },
-              {
-                "label": "Reuters via Euronext: World shares stay down after Fed minutes",
-                "url": "https://live.euronext.com/en/financial-news/world-shares-stay-down-after-fed-minutes-oil-drops-us-inventories-rise",
-                "claim_type": "reporting",
-                "date": "2026-12-30"
-              },
-              {
-                "label": "Helious: US economic calendar",
-                "url": "https://helious.io/calendar",
-                "claim_type": "reporting",
-                "date": "2026-12-30"
-              }
-            ]
-          },
-          {
-            "id": "aud-rba-divergence-1231",
-            "headline": "Australian dollar holds below 65 US cents at RBA fixing",
-            "takeaway": "The Australian dollar was below 65 US cents at the RBA's Wednesday 4 pm fixing.",
-            "new_since_last_issue": "The RBA's official Wednesday 4 pm fixing and RBA Rate Watch's evening update. The intraday Australian dollar fall was covered in the 30 December close edition. The bank forecasts below, reported on 28 December, are background.",
-            "tags": [
-              "AUD",
-              "RBA"
-            ],
-            "what_happened": "The Australian dollar lost ground against most major currencies on Wednesday; FXStreet attributed this to uncertainty over RBA policy, concerns about AI spending and renewed US–China trade tensions over chip exports ([FXStreet](https://www.fxstreet.com/news/australian-dollar-recovery-stalls-as-doubts-over-further-rba-rate-hikes-linger-202612301608)). The US dollar index rose on Wednesday ([Reuters via Euronext](https://live.euronext.com/en/financial-news/world-shares-stay-down-after-fed-minutes-oil-drops-us-inventories-rise)). The RBA cash rate target is 4.85%, and the next decision is on 9 February 2027 ([RBA](https://www.rba.gov.au/)).",
-            "why_it_matters": "A lower Australian dollar raises the Australian-dollar price of imported fuel and other goods, and increases the local-currency value of overseas earnings for Australian exporters.",
-            "market_reaction": "The RBA's 4 pm AUD/USD rate was 0.6493 on 30 December, down 0.26% ([RBA](https://www.rba.gov.au/)). The latest Australian bond yields in the snapshot are stale, from 23 December: the 10-year was 4.82% (+3 bp) and the 2-year was 4.58% (+3 bp) ([RBA capital market yields](https://www.rba.gov.au/statistics/tables/#interest-rates)).",
-            "priced_in": "RBA Rate Watch's model, anchored to ASX interbank futures prices, estimated at 5:39 pm AEDT on 30 December a 73.89% chance of a hold, an 18.39% chance of a cut and a 7.72% chance of a rise on 9 February 2027 ([RBA Rate Watch](https://rbaratewatch.com/rba-meeting/february-2027/)).",
-            "competing_views": [
-              {
-                "who": "NAB",
-                "view": "Forecast reported on 28 December: first RBA cut in May 2027, followed by cuts in June, August and November.",
-                "source": {
-                  "label": "news.com.au",
-                  "url": "https://www.news.com.au/finance/economy/interest-rates/aussie-households-face-tough-2027-as-economists-delay-interest-rate-cut-predictions/news-story/11c4c9e8a430ce56e1c8d6887f91bf80",
-                  "claim_type": "forecast",
-                  "date": "2026-12-28"
-                }
-              },
-              {
-                "who": "ANZ",
-                "view": "Forecast reported on 28 December: first RBA cut in June 2027, then August 2027 and February 2028.",
-                "source": {
-                  "label": "news.com.au",
-                  "url": "https://www.news.com.au/finance/economy/interest-rates/aussie-households-face-tough-2027-as-economists-delay-interest-rate-cut-predictions/news-story/11c4c9e8a430ce56e1c8d6887f91bf80",
-                  "claim_type": "forecast",
-                  "date": "2026-12-28"
-                }
-              },
-              {
-                "who": "Commonwealth Bank",
-                "view": "Forecast reported on 28 December: RBA cuts in August and November 2027.",
-                "source": {
-                  "label": "news.com.au",
-                  "url": "https://www.news.com.au/finance/economy/interest-rates/aussie-households-face-tough-2027-as-economists-delay-interest-rate-cut-predictions/news-story/11c4c9e8a430ce56e1c8d6887f91bf80",
-                  "claim_type": "forecast",
-                  "date": "2026-12-28"
-                }
-              },
-              {
-                "who": "Luke Yeaman, Commonwealth Bank",
-                "view": "Said talk of cuts in early 2027 was premature and that the RBA could still be forced to keep hiking if inflation has not eased clearly by its February meeting.",
-                "source": {
-                  "label": "news.com.au",
-                  "url": "https://www.news.com.au/finance/economy/interest-rates/aussie-households-face-tough-2027-as-economists-delay-interest-rate-cut-predictions/news-story/11c4c9e8a430ce56e1c8d6887f91bf80",
-                  "claim_type": "forecast",
-                  "date": "2026-12-28"
-                }
-              }
-            ],
-            "what_to_watch": "China's December purchasing managers' indexes today at 12:30 pm AEDT ([LynxTrades](https://www.lynxtrades.com/economic-calendar/china-pmi)), and Australian November inflation data on 6 January 2027 ([RBA](https://www.rba.gov.au/)).",
-            "sources": [
-              {
-                "label": "FXStreet: Australian dollar recovery stalls",
-                "url": "https://www.fxstreet.com/news/australian-dollar-recovery-stalls-as-doubts-over-further-rba-rate-hikes-linger-202612301608",
-                "claim_type": "reporting",
-                "date": "2026-12-30"
-              },
-              {
-                "label": "Reuters via Euronext: World shares stay down after Fed minutes",
-                "url": "https://live.euronext.com/en/financial-news/world-shares-stay-down-after-fed-minutes-oil-drops-us-inventories-rise",
-                "claim_type": "reporting",
-                "date": "2026-12-30"
-              },
-              {
-                "label": "RBA: home page key statistics",
-                "url": "https://www.rba.gov.au/",
-                "claim_type": "measurement",
-                "date": "2026-12-30"
-              },
-              {
-                "label": "RBA F2 capital market yields",
-                "url": "https://www.rba.gov.au/statistics/tables/#interest-rates",
-                "claim_type": "measurement",
-                "date": "2026-12-23"
-              },
-              {
-                "label": "RBA Rate Watch: February 2027 meeting",
-                "url": "https://rbaratewatch.com/rba-meeting/february-2027/",
-                "claim_type": "measurement",
-                "date": "2026-12-30"
-              },
-              {
-                "label": "news.com.au: big four bank forecasts for RBA rate cuts",
-                "url": "https://www.news.com.au/finance/economy/interest-rates/aussie-households-face-tough-2027-as-economists-delay-interest-rate-cut-predictions/news-story/11c4c9e8a430ce56e1c8d6887f91bf80",
-                "claim_type": "forecast",
-                "date": "2026-12-28"
-              },
-              {
-                "label": "LynxTrades: China official PMI release dates",
-                "url": "https://www.lynxtrades.com/economic-calendar/china-pmi",
-                "claim_type": "reporting",
-                "date": "2026-11-30"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "global-risk",
-        "cards": [
-          {
-            "id": "saudi-houthi-interceptions-1231",
-            "headline": "Saudi-led coalition reports intercepting Houthi missiles and drones",
-            "takeaway": "The coalition reported intercepting Houthi weapons on Wednesday, after the Houthis said they had attacked Saudi energy sites.",
-            "new_since_last_issue": "On Wednesday the Saudi-led coalition announced that it had intercepted two drones and two cruise missiles and said it would respond.",
-            "tags": [
-              "Middle East",
-              "Oil",
-              "Shipping"
-            ],
-            "what_happened": "The Saudi-led coalition said on Wednesday that it had intercepted two drones and two cruise missiles launched by Yemen's Houthis. Coalition spokesperson Turki al-Maliki said the coalition would respond militarily against sources of threats ([dpa](https://dpa-international.com/politics/urn:newsml:dpa.com:20090101:261230-930-218150)). As background, the Houthis said on Tuesday that they had carried out attacks on energy facilities in Najran and Jazan, an Aramco pumping station east of Yanbu and Abha airport, describing them as retaliation for Saudi-led attacks. Saudi authorities did not immediately confirm the Houthi statements ([Al Jazeera](https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports)). The Houthis also urged shipping companies to cancel voyages to Saudi Red Sea ports ([Al Jazeera](https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports)). The UK Maritime Trade Operations agency said a tanker was struck by an unidentified projectile at the Jazan refinery, with the crew safe and no environmental impact identified ([Al Jazeera](https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports)).",
-            "why_it_matters": "Yanbu is a Saudi Red Sea oil export hub. Further disruption to Saudi energy infrastructure or Red Sea shipping could raise oil and freight costs for Australia.",
-            "market_reaction": "Oil prices fell on Wednesday after the increase in US inventories ([Reuters via Euronext](https://live.euronext.com/en/financial-news/world-shares-stay-down-after-fed-minutes-oil-drops-us-inventories-rise)).",
-            "what_to_watch": "Whether the coalition carries out its stated response, and whether shipping continues to Saudi ports on the Red Sea ([dpa](https://dpa-international.com/politics/urn:newsml:dpa.com:20090101:261230-930-218150)).",
-            "sources": [
-              {
-                "label": "dpa: Houthi and Saudi-led coalition statements",
-                "url": "https://dpa-international.com/politics/urn:newsml:dpa.com:20090101:261230-930-218150",
-                "claim_type": "reporting",
-                "date": "2026-12-30"
-              },
-              {
-                "label": "Al Jazeera: Houthi and Saudi-led coalition statements",
-                "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
-                "claim_type": "reporting",
-                "date": "2026-12-30"
-              },
-              {
-                "label": "Reuters via Euronext: World shares stay down after Fed minutes",
-                "url": "https://live.euronext.com/en/financial-news/world-shares-stay-down-after-fed-minutes-oil-drops-us-inventories-rise",
-                "claim_type": "reporting",
-                "date": "2026-12-30"
-              }
-            ]
-          },
-          {
-            "id": "cuba-war-powers-notice-1231",
-            "headline": "White House notifies Congress of Cuba strikes",
-            "takeaway": "The US sent Congress a written notice on the 28 December strikes; Cuba's foreign minister said the US had sought support for those strikes at a regional meeting.",
-            "new_since_last_issue": "The White House sent a written notification to congressional leaders under the War Powers Resolution, and Cuban Foreign Minister Bruno Rodríguez commented on Tuesday's regional summit.",
-            "tags": [
-              "Cuba",
-              "Geopolitics"
-            ],
-            "what_happened": "The White House sent congressional leaders a written notification about Monday's US military strike on Cuba, reporting the action under the War Powers Resolution ([Fox News](https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-30); [The Jerusalem Post](https://www.jpost.com/international/article-919879)). The White House had described Cuba's drone capabilities as a national security threat in a 28 December fact sheet ([White House](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/)). President Donald Trump wrote that the strikes were a response to threats from Cuba's unmanned weapons systems ([Fox News](https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-30)). On Wednesday, Cuban Foreign Minister Bruno Rodríguez said the US government had convened Tuesday's Shield of the Americas meeting to impose or buy the complicity of governments in what he called \"criminal aggression\" against Cuba ([The Guardian](https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates)). Trump said on Tuesday that Secretary of State Marco Rubio was delivering US terms to Cuba ([UPI](https://www.upi.com/Top_News/US/2026/12/30/latam-us-Rubio-delivering-terms-Cuba/1101798606295/)).",
-            "why_it_matters": "Further military action could add to selling pressure in global and Australian shares, while progress in talks could reduce geopolitical risk for investors.",
-            "what_to_watch": "Any response from Cuba to the US terms, and whether either side takes up Switzerland's offer to mediate ([Fox News](https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-30)).",
-            "sources": [
-              {
-                "label": "Fox News: US–Cuba updates",
-                "url": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-30",
-                "claim_type": "reporting",
-                "date": "2026-12-30",
-                "perspective": "Includes US government statements"
-              },
-              {
-                "label": "The Guardian: Cuban foreign minister on US-led summit",
-                "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-                "claim_type": "reporting",
-                "date": "2026-12-30",
-                "perspective": "Includes Cuban government statements"
-              },
-              {
-                "label": "UPI: Trump says Rubio delivering US terms to Cuba",
-                "url": "https://www.upi.com/Top_News/US/2026/12/30/latam-us-Rubio-delivering-terms-Cuba/1101798606295/",
-                "claim_type": "reporting",
-                "date": "2026-12-29"
-              },
-              {
-                "label": "The Jerusalem Post: Trump letter notifying Congress of Cuba strikes",
-                "url": "https://www.jpost.com/international/article-919879",
-                "claim_type": "reporting",
-                "date": "2026-12-30",
-                "perspective": "Includes US government statements"
-              },
-              {
-                "label": "White House: fact sheet on Cuba strikes",
-                "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/",
-                "claim_type": "official_statement",
-                "date": "2026-12-28",
-                "perspective": "US government"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "rates": {
-      "rba": {
-        "status": "available",
-        "summary": "RBA Rate Watch's model estimated a 73.89% chance of a hold, an 18.39% chance of a cut and a 7.72% chance of a rise at the 9 February 2027 meeting.",
-        "as_of": "30 Dec 2026, 5:39 pm AEDT",
-        "source": {
-          "label": "RBA Rate Watch",
-          "url": "https://rbaratewatch.com/rba-meeting/february-2027/",
-          "claim_type": "measurement",
-          "date": "2026-12-30"
-        },
-        "forecasts": [
-          {
-            "who": "NAB",
-            "view": "First cut in May 2027, then June, August and November.",
-            "source": {
-              "label": "news.com.au",
-              "url": "https://www.news.com.au/finance/economy/interest-rates/aussie-households-face-tough-2027-as-economists-delay-interest-rate-cut-predictions/news-story/11c4c9e8a430ce56e1c8d6887f91bf80",
-              "claim_type": "forecast",
-              "date": "2026-12-28"
-            }
-          },
-          {
-            "who": "ANZ",
-            "view": "First cut in June 2027, then August 2027 and February 2028.",
-            "source": {
-              "label": "news.com.au",
-              "url": "https://www.news.com.au/finance/economy/interest-rates/aussie-households-face-tough-2027-as-economists-delay-interest-rate-cut-predictions/news-story/11c4c9e8a430ce56e1c8d6887f91bf80",
-              "claim_type": "forecast",
-              "date": "2026-12-28"
-            }
-          },
-          {
-            "who": "Westpac",
-            "view": "First cut in August 2027, another by end-2027 and two in the first half of 2028.",
-            "source": {
-              "label": "news.com.au",
-              "url": "https://www.news.com.au/finance/economy/interest-rates/aussie-households-face-tough-2027-as-economists-delay-interest-rate-cut-predictions/news-story/11c4c9e8a430ce56e1c8d6887f91bf80",
-              "claim_type": "forecast",
-              "date": "2026-12-28"
-            }
-          },
-          {
-            "who": "Commonwealth Bank",
-            "view": "Cuts in August and November 2027.",
-            "source": {
-              "label": "news.com.au",
-              "url": "https://www.news.com.au/finance/economy/interest-rates/aussie-households-face-tough-2027-as-economists-delay-interest-rate-cut-predictions/news-story/11c4c9e8a430ce56e1c8d6887f91bf80",
-              "claim_type": "forecast",
-              "date": "2026-12-28"
-            }
-          }
-        ]
-      },
-      "fed": {
-        "status": "available",
-        "summary": "CME Group data put the odds of a quarter-point Fed increase at the January 2027 meeting at 85%, up from 63% a month earlier.",
-        "as_of": "30 Dec 2026 (AP, after the FOMC minutes)",
-        "source": {
-          "label": "AP, citing CME Group data",
-          "url": "https://www.inquirer.com/wires/ap/us-stocks-slide-third-straight-day-wall-street-rounds-out-final-days-trading-2026-20261230.html",
-          "claim_type": "measurement",
-          "date": "2026-12-30"
-        }
-      }
-    },
-    "calendar": [
-      {
-        "when": "Thu 31 Dec, 12:30 pm AEDT",
-        "event": "China official manufacturing and non-manufacturing PMIs (December)",
-        "country": "CN",
-        "importance": "high",
-        "source": {
-          "label": "LynxTrades: China official PMI release dates",
-          "url": "https://www.lynxtrades.com/economic-calendar/china-pmi",
-          "claim_type": "reporting",
-          "date": "2026-11-30"
-        }
-      },
-      {
-        "when": "Thu 31 Dec, 2:10 pm AEDT",
-        "event": "ASX early closing auction (New Year's Eve)",
-        "country": "AU",
-        "importance": "high",
-        "source": {
-          "label": "ASX: trading hours for Christmas and New Year",
-          "url": "https://www.asxonline.com/content/asxonline/public/notices/2026/october/1245.26.10.html",
-          "claim_type": "official_statement",
-          "date": "2026-10-30"
-        }
-      },
-      {
-        "when": "Fri 1 Jan, 12:30 am AEDT",
-        "event": "US initial jobless claims (week to 26 Dec)",
-        "country": "US",
-        "importance": "medium",
-        "prior": "181K",
-        "consensus": "185K",
-        "consensus_source": "Helious (30 Dec 2026, 5:02 pm AEDT)",
-        "source": {
-          "label": "Helious: US economic calendar",
-          "url": "https://helious.io/calendar",
-          "claim_type": "reporting",
-          "date": "2026-12-30"
-        }
-      },
-      {
-        "when": "Fri 1 Jan, 1:30 am to 8:00 am AEDT",
-        "event": "US stocks trade normal hours on New Year's Eve; SIFMA recommends an early close for US bonds",
-        "country": "US",
-        "importance": "medium",
-        "source": {
-          "label": "SIFMA: bond market holiday schedule",
-          "url": "https://www.sifma.org/resources/general/holiday-schedule/",
-          "claim_type": "official_statement"
-        }
-      },
-      {
-        "when": "Fri 1 Jan, 2:30 am AEDT",
-        "event": "US EIA weekly natural gas storage",
-        "country": "US",
-        "importance": "low",
-        "source": {
-          "label": "Helious: US economic calendar",
-          "url": "https://helious.io/calendar",
-          "claim_type": "reporting",
-          "date": "2026-12-30"
-        }
-      },
-      {
-        "when": "Fri 1 Jan, all day",
-        "event": "New Year's Day: ASX closed; US stocks and bonds closed in the US session beginning early Saturday 2 January AEDT",
-        "country": "AU/US",
-        "importance": "high",
-        "source": {
-          "label": "NYSE: holidays and trading hours",
-          "url": "https://www.nyse.com/markets/hours-calendars",
-          "claim_type": "official_statement"
-        }
-      },
-      {
-        "when": "Fri 1 to Sun 3 Jan",
-        "event": "Japan Exchange Group markets closed for New Year holidays",
-        "country": "JP",
-        "importance": "low",
-        "source": {
-          "label": "Japan Exchange Group: market holidays",
-          "url": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/index.html",
-          "claim_type": "official_statement"
-        }
-      }
-    ]
-  },
-  "close": {
-    "cutoff_local": "2026-12-31T16:30:00+11:00",
-    "session_note": "Weekday ASX edition · after the shortened New Year's Eve close (closing auction 2:10 pm AEDT) · data cutoff 16:30 AEDT 31 Dec 2026 · ASX 200 close as of 14:17 AEDT; watchlist closes 14:10–14:13 AEDT · Hong Kong, Shanghai, AUD/USD and Brent, gold and copper futures are labelled live/delayed, 15:08–16:31 AEDT · US equities, iron ore, Nikkei and KOSPI are from the previous session, 30 December; Japan and South Korea were closed on 31 December · VIX (30 Dec) and RBA Australian yields (23 Dec) are stale; US Treasury yields (30 Dec), RBA cash rate (30 Dec) and EIA Brent spot (29 Dec) are lagged · ASX SPI 200 futures are unavailable",
-    "summary": [
-      "The S&P/ASX 200 closed down 0.9% at 8,994.5 (31 Dec, 14:17 AEDT; delayed, unofficial) in its shortened final session, and gained 3.22% over 2026 ([Yahoo Finance](https://finance.yahoo.com/quote/%5EAXJO/), [AAP](https://aapnews.aap.com.au/news/aussie-bourse-to-end-the-year-higher-but-not-by-much)).",
-      "Copper futures rose 18.2% to US$6.423 a pound before a US copper tariff starts on 1 January; Brent futures were US$87.27 a barrel, up 0.3%, with other oil quotes differing (both 16:04 AEDT; live/delayed, unofficial) ([copper](https://finance.yahoo.com/quote/HG%3DF/), [Brent](https://finance.yahoo.com/quote/BZ%3DF/), [White House](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/)).",
-      "Tonight, London closes early and Xetra is closed, while US stocks trade normal hours; the ASX is closed on Friday, 1 January, and the next briefing is on Monday, 4 January ([London Stock Exchange](https://www.londonstockexchange.com/equities-trading/business-days), [NYSE](https://www.nyse.com/markets/hours-calendars), [ASX](https://www.asxonline.com/content/asxonline/public/notices/2026/october/1245.26.10.html))."
-    ],
-    "prices": {
-      "retrieved_at_utc": "2026-12-31 05:33Z",
-      "cutoff_utc": "2026-12-31T05:30:00Z",
+      "retrieved_at_utc": "2026-12-31 21:26Z",
+      "cutoff_utc": "2026-12-31T20:30:00Z",
       "quotes": [
         {
           "id": "asx200",
@@ -1215,7 +43,7 @@
           "comparison_date": "2026-12-30",
           "comparison_value": 9075.799805,
           "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-31 05:33Z",
+          "source_vintage": "retrieved 2026-12-31 21:26Z",
           "change_abs": -81.3,
           "change_pct": -0.9,
           "display_change": "−0.9%"
@@ -1230,9 +58,8 @@
           "currency": "USD",
           "decimals": 1,
           "change_unit": "pct",
-          "expected_session_date": "2026-12-31",
+          "expected_session_date": "2026-12-30",
           "observation_timezone": "America/New_York",
-          "note": "No Yahoo session for 2026-12-31; showing last available close 2026-12-30.",
           "status": "ok",
           "provider": "Yahoo Finance (^GSPC)",
           "provider_url": "https://finance.yahoo.com/quote/%5EGSPC/",
@@ -1242,12 +69,12 @@
           "value": 7331.439941,
           "display_value": "7,331.4",
           "market_session_date": "2026-12-30",
-          "observation_timestamp_utc": "2026-12-30T21:31:57Z",
-          "as_of_sydney": "31 Dec 2026, 08:31 AEDT",
+          "observation_timestamp_utc": "2026-12-30T21:00:00Z",
+          "as_of_sydney": "31 Dec 2026, 08:00 AEDT",
           "comparison_date": "2026-12-29",
           "comparison_value": 7393.399902,
           "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-31 05:33Z",
+          "source_vintage": "retrieved 2026-12-31 21:26Z",
           "change_abs": -62.0,
           "change_pct": -0.84,
           "display_change": "−0.8%",
@@ -1271,25 +98,25 @@
           "change_unit": "pct",
           "expected_session_date": "2026-12-31",
           "observation_timezone": "Australia/Sydney",
-          "note": "Yahoo AUDUSD=X last (intraday). RBA F11.1 4pm is the lagged official fallback.",
+          "note": "RBA 4pm Sydney rate (WM/Reuters); not the overnight move.",
           "status": "ok",
-          "provider": "Yahoo Finance (AUDUSD=X)",
-          "provider_url": "https://finance.yahoo.com/quote/AUDUSD%3DX/",
-          "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
-          "official": false,
-          "source_label": "delayed, unofficial",
-          "value": 0.649098,
+          "provider": "RBA F11.1 (4pm AEST/AEDT)",
+          "provider_url": "https://www.rba.gov.au/statistics/tables/#exchange-rates",
+          "licence_note": "RBA statistical tables, CC BY 4.0 (attribution: Reserve Bank of Australia).",
+          "official": true,
+          "source_label": "official",
+          "value": 0.6491,
           "display_value": "0.6491",
           "market_session_date": "2026-12-31",
-          "observation_timestamp_utc": "2026-12-31T05:31:43Z",
-          "as_of_sydney": "31 Dec 2026, 16:31 AEDT",
+          "observation_timestamp_utc": "2026-12-31T05:00:00Z",
+          "as_of_sydney": "31 Dec 2026, 16:00 AEDT",
           "comparison_date": "2026-12-30",
-          "comparison_value": 0.64953,
-          "freshness_state": "live_or_delayed",
-          "source_vintage": "retrieved 2026-12-31 05:33Z",
-          "change_abs": -0.0004,
-          "change_pct": -0.07,
-          "display_change": "−0.07%"
+          "comparison_value": 0.6493,
+          "freshness_state": "latest_official_close",
+          "source_vintage": "retrieved 2026-12-31 21:26Z",
+          "change_abs": -0.0002,
+          "change_pct": -0.03,
+          "display_change": "−0.03%"
         },
         {
           "id": "au10y",
@@ -1303,7 +130,7 @@
           "change_unit": "bp",
           "expected_session_date": "2026-12-31",
           "observation_timezone": "Australia/Sydney",
-          "note": "RBA interpolated yield (F2); published with a lag of about two business days. No reliable free same-day ASX bond-futures yield (YT=F/XT=F unavailable).",
+          "note": "RBA interpolated 10-year yield; published with a lag of about two business days.",
           "status": "ok",
           "provider": "RBA F2 capital market yields",
           "provider_url": "https://www.rba.gov.au/statistics/tables/#interest-rates",
@@ -1318,7 +145,7 @@
           "comparison_date": "2026-12-22",
           "comparison_value": 4.793,
           "freshness_state": "stale",
-          "source_vintage": "retrieved 2026-12-31 05:33Z",
+          "source_vintage": "retrieved 2026-12-31 21:26Z",
           "change_bp": 3.0,
           "display_change": "+3 bp"
         },
@@ -1349,7 +176,7 @@
           "comparison_date": "2026-12-24",
           "comparison_value": 90.11,
           "freshness_state": "scheduled_lag",
-          "source_vintage": "retrieved 2026-12-31 05:33Z",
+          "source_vintage": "retrieved 2026-12-31 21:26Z",
           "change_abs": -2.02,
           "change_pct": -2.24,
           "display_change": "−2.2%"
@@ -1364,7 +191,7 @@
           "currency": "",
           "decimals": 2,
           "change_unit": "pts",
-          "expected_session_date": "2026-12-31",
+          "expected_session_date": "2026-12-30",
           "observation_timezone": "America/New_York",
           "status": "ok",
           "provider": "Cboe VIX History",
@@ -1379,8 +206,8 @@
           "as_of_sydney": "31 Dec 2026, 08:00 AEDT",
           "comparison_date": "2026-12-29",
           "comparison_value": 15.55,
-          "freshness_state": "stale",
-          "source_vintage": "retrieved 2026-12-31 05:33Z",
+          "freshness_state": "latest_official_close",
+          "source_vintage": "retrieved 2026-12-31 21:26Z",
           "change_abs": 1.27,
           "change_pct": 8.17,
           "display_change": "+1.27 pts"
@@ -1395,9 +222,8 @@
           "currency": "USD",
           "decimals": 1,
           "change_unit": "pct",
-          "expected_session_date": "2026-12-31",
+          "expected_session_date": "2026-12-30",
           "observation_timezone": "America/New_York",
-          "note": "No Yahoo session for 2026-12-31; showing last available close 2026-12-30.",
           "status": "ok",
           "provider": "Yahoo Finance (^IXIC)",
           "provider_url": "https://finance.yahoo.com/quote/%5EIXIC/",
@@ -1407,12 +233,12 @@
           "value": 24729.820312,
           "display_value": "24,729.8",
           "market_session_date": "2026-12-30",
-          "observation_timestamp_utc": "2026-12-30T22:15:59Z",
-          "as_of_sydney": "31 Dec 2026, 09:15 AEDT",
+          "observation_timestamp_utc": "2026-12-30T21:00:00Z",
+          "as_of_sydney": "31 Dec 2026, 08:00 AEDT",
           "comparison_date": "2026-12-29",
           "comparison_value": 24936.330078,
           "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-31 05:33Z",
+          "source_vintage": "retrieved 2026-12-31 21:26Z",
           "change_abs": -206.5,
           "change_pct": -0.83,
           "display_change": "−0.8%",
@@ -1436,7 +262,6 @@
           "change_unit": "bp",
           "expected_session_date": "2026-12-31",
           "observation_timezone": "Australia/Sydney",
-          "note": "RBA interpolated yield (F2); published with a lag of about two business days. No reliable free same-day ASX bond-futures yield (YT=F/XT=F unavailable).",
           "status": "ok",
           "provider": "RBA F2 capital market yields",
           "provider_url": "https://www.rba.gov.au/statistics/tables/#interest-rates",
@@ -1451,7 +276,7 @@
           "comparison_date": "2026-12-22",
           "comparison_value": 4.549,
           "freshness_state": "stale",
-          "source_vintage": "retrieved 2026-12-31 05:33Z",
+          "source_vintage": "retrieved 2026-12-31 21:26Z",
           "change_bp": 3.4,
           "display_change": "+3 bp"
         },
@@ -1483,7 +308,7 @@
           "change_bp": -0.4,
           "display_change": "±0 bp",
           "freshness_state": "stale",
-          "source_vintage": "retrieved 2026-12-31 05:33Z",
+          "source_vintage": "retrieved 2026-12-31 21:26Z",
           "note": "Derived from lagged RBA F2 legs; not a live curve mark."
         },
         {
@@ -1499,9 +324,9 @@
           "expected_session_date": "2026-12-31",
           "observation_timezone": "America/New_York",
           "status": "ok",
-          "provider": "US Treasury par yield curve",
-          "provider_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-          "licence_note": "US Treasury daily par yield curve; US-government public data.",
+          "provider": "FRED DGS10 (US Treasury)",
+          "provider_url": "https://fred.stlouisfed.org/series/DGS10",
+          "licence_note": "FRED (St. Louis Fed); underlying series is US-government public data.",
           "official": true,
           "source_label": "official",
           "value": 5.06,
@@ -1512,7 +337,7 @@
           "comparison_date": "2026-12-29",
           "comparison_value": 5.07,
           "freshness_state": "scheduled_lag",
-          "source_vintage": "retrieved 2026-12-31 05:33Z",
+          "source_vintage": "retrieved 2026-12-31 21:26Z",
           "change_bp": -1.0,
           "display_change": "−1 bp"
         },
@@ -1529,9 +354,9 @@
           "expected_session_date": "2026-12-31",
           "observation_timezone": "America/New_York",
           "status": "ok",
-          "provider": "US Treasury par yield curve",
-          "provider_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-          "licence_note": "US Treasury daily par yield curve; US-government public data.",
+          "provider": "FRED DGS2 (US Treasury)",
+          "provider_url": "https://fred.stlouisfed.org/series/DGS2",
+          "licence_note": "FRED (St. Louis Fed); underlying series is US-government public data.",
           "official": true,
           "source_label": "official",
           "value": 4.83,
@@ -1542,7 +367,7 @@
           "comparison_date": "2026-12-29",
           "comparison_value": 4.85,
           "freshness_state": "scheduled_lag",
-          "source_vintage": "retrieved 2026-12-31 05:33Z",
+          "source_vintage": "retrieved 2026-12-31 21:26Z",
           "change_bp": -2.0,
           "display_change": "−2 bp"
         },
@@ -1558,25 +383,25 @@
           "change_unit": "pct",
           "expected_session_date": "2026-12-31",
           "observation_timezone": "America/New_York",
-          "note": "Yahoo BZ=F: front-month Brent last-day financial futures (NYMEX), daily close. Differs from the spot assessment. Close-mode uses the Yahoo same-day last/daily bar with an as-of timestamp.",
+          "note": "Yahoo BZ=F: front-month Brent last-day financial futures (NYMEX), daily close. Differs from the spot assessment.",
           "status": "ok",
           "provider": "Yahoo Finance (BZ=F)",
           "provider_url": "https://finance.yahoo.com/quote/BZ%3DF/",
           "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
           "official": false,
           "source_label": "delayed, unofficial",
-          "value": 87.269997,
-          "display_value": "87.27",
+          "value": 90.160004,
+          "display_value": "90.16",
           "market_session_date": "2026-12-31",
-          "observation_timestamp_utc": "2026-12-31T05:04:30Z",
-          "as_of_sydney": "31 Dec 2026, 16:04 AEDT",
+          "observation_timestamp_utc": "2026-12-31T21:03:13Z",
+          "as_of_sydney": "1 Jan 2027, 08:03 AEDT",
           "comparison_date": "2026-12-30",
           "comparison_value": 87.029999,
-          "freshness_state": "live_or_delayed",
-          "source_vintage": "retrieved 2026-12-31 05:33Z",
-          "change_abs": 0.24,
-          "change_pct": 0.28,
-          "display_change": "+0.3%"
+          "freshness_state": "latest_official_close",
+          "source_vintage": "retrieved 2026-12-31 21:26Z",
+          "change_abs": 3.13,
+          "change_pct": 3.6,
+          "display_change": "+3.6%"
         },
         {
           "id": "gold_fut",
@@ -1590,25 +415,25 @@
           "change_unit": "pct",
           "expected_session_date": "2026-12-31",
           "observation_timezone": "America/New_York",
-          "note": "Yahoo GC=F: active COMEX gold futures contract, not the spot or LBMA price. Close-mode uses the Yahoo same-day last/daily bar with an as-of timestamp.",
+          "note": "Yahoo GC=F: active COMEX gold futures contract, not the spot or LBMA price.",
           "status": "ok",
           "provider": "Yahoo Finance (GC=F)",
           "provider_url": "https://finance.yahoo.com/quote/GC%3DF/",
           "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
           "official": false,
           "source_label": "delayed, unofficial",
-          "value": 3588.0,
-          "display_value": "3,588.0",
+          "value": 3584.800049,
+          "display_value": "3,584.8",
           "market_session_date": "2026-12-31",
-          "observation_timestamp_utc": "2026-12-31T05:04:43Z",
-          "as_of_sydney": "31 Dec 2026, 16:04 AEDT",
+          "observation_timestamp_utc": "2026-12-31T21:04:58Z",
+          "as_of_sydney": "1 Jan 2027, 08:04 AEDT",
           "comparison_date": "2026-12-30",
           "comparison_value": 3533.600098,
-          "freshness_state": "live_or_delayed",
-          "source_vintage": "retrieved 2026-12-31 05:33Z",
-          "change_abs": 54.4,
-          "change_pct": 1.54,
-          "display_change": "+1.5%"
+          "freshness_state": "latest_official_close",
+          "source_vintage": "retrieved 2026-12-31 21:26Z",
+          "change_abs": 51.2,
+          "change_pct": 1.45,
+          "display_change": "+1.4%"
         },
         {
           "id": "rba_cash",
@@ -1636,7 +461,7 @@
           "comparison_date": "2026-11-03",
           "comparison_value": 4.6,
           "freshness_state": "scheduled_lag",
-          "source_vintage": "retrieved 2026-12-31 05:33Z",
+          "source_vintage": "retrieved 2026-12-31 21:26Z",
           "change_bp": 25.0,
           "display_change": "last move +25 bp (4 Nov)"
         },
@@ -1672,716 +497,151 @@
           "change_unit": "pct",
           "expected_session_date": "2026-12-31",
           "observation_timezone": "America/New_York",
-          "note": "Yahoo TIO=F SGX/TSI 62% Fe CFR China proxy; dropped if the print looks broken. No Yahoo session for 2026-12-31; showing last available close 2026-12-30.",
-          "status": "ok",
-          "provider": "Yahoo Finance (TIO=F)",
-          "provider_url": "https://finance.yahoo.com/quote/TIO%3DF/",
-          "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
-          "official": false,
-          "source_label": "delayed, unofficial",
-          "value": 88.300003,
-          "display_value": "88.30",
-          "market_session_date": "2026-12-30",
-          "observation_timestamp_utc": "2026-12-30T18:30:00Z",
-          "as_of_sydney": "31 Dec 2026, 05:30 AEDT",
-          "comparison_date": "2026-12-29",
-          "comparison_value": 88.5,
-          "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-31 05:33Z",
-          "change_abs": -0.2,
-          "change_pct": -0.23,
-          "display_change": "−0.2%"
-        },
-        {
-          "id": "nikkei",
-          "display_name": "Nikkei 225",
-          "tier": "primary",
-          "instrument_type": "equity_index",
-          "quote_kind": "index_close",
-          "unit": "pts",
-          "currency": "JPY",
-          "decimals": 1,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-31",
-          "observation_timezone": "Asia/Tokyo",
-          "note": "No Yahoo session for 2026-12-31; showing last available close 2026-12-30.",
-          "status": "ok",
-          "provider": "Yahoo Finance (^N225)",
-          "provider_url": "https://finance.yahoo.com/quote/%5EN225/",
-          "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
-          "official": false,
-          "source_label": "delayed, unofficial",
-          "value": 61060.460938,
-          "display_value": "61,060.5",
-          "market_session_date": "2026-12-30",
-          "observation_timestamp_utc": "2026-12-30T06:45:03Z",
-          "as_of_sydney": "30 Dec 2026, 17:45 AEDT",
-          "comparison_date": "2026-12-29",
-          "comparison_value": 60755.808594,
-          "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-31 05:33Z",
-          "change_abs": 304.7,
-          "change_pct": 0.5,
-          "display_change": "+0.5%"
-        },
-        {
-          "id": "hang_seng",
-          "display_name": "Hang Seng",
-          "tier": "primary",
-          "instrument_type": "equity_index",
-          "quote_kind": "index_close",
-          "unit": "pts",
-          "currency": "HKD",
-          "decimals": 1,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-31",
-          "observation_timezone": "Asia/Hong_Kong",
-          "note": "Live: HK still trading at the Sydney 16:30 cutoff (closes 16:00 HKT / 19:00 AEDT).",
-          "status": "ok",
-          "provider": "Yahoo Finance (^HSI)",
-          "provider_url": "https://finance.yahoo.com/quote/%5EHSI/",
-          "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
-          "official": false,
-          "source_label": "delayed, unofficial",
-          "value": 22773.480469,
-          "display_value": "22,773.5",
-          "market_session_date": "2026-12-31",
-          "observation_timestamp_utc": "2026-12-31T04:08:52Z",
-          "as_of_sydney": "31 Dec 2026, 15:08 AEDT",
-          "comparison_date": "2026-12-30",
-          "comparison_value": 22723.810547,
-          "freshness_state": "live_or_delayed",
-          "source_vintage": "retrieved 2026-12-31 05:33Z",
-          "change_abs": 49.7,
-          "change_pct": 0.22,
-          "display_change": "+0.2%"
-        },
-        {
-          "id": "shanghai",
-          "display_name": "Shanghai Composite",
-          "tier": "expanded",
-          "instrument_type": "equity_index",
-          "quote_kind": "index_close",
-          "unit": "pts",
-          "currency": "CNY",
-          "decimals": 1,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-31",
-          "observation_timezone": "Asia/Shanghai",
-          "status": "ok",
-          "provider": "Yahoo Finance (000001.SS)",
-          "provider_url": "https://finance.yahoo.com/quote/000001.SS/",
-          "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
-          "official": false,
-          "source_label": "delayed, unofficial",
-          "value": 3592.336426,
-          "display_value": "3,592.3",
-          "market_session_date": "2026-12-31",
-          "observation_timestamp_utc": "2026-12-31T05:18:45Z",
-          "as_of_sydney": "31 Dec 2026, 16:18 AEDT",
-          "comparison_date": "2026-12-30",
-          "comparison_value": 3583.569092,
-          "freshness_state": "live_or_delayed",
-          "source_vintage": "retrieved 2026-12-31 05:33Z",
-          "change_abs": 8.8,
-          "change_pct": 0.24,
-          "display_change": "+0.2%"
-        },
-        {
-          "id": "kospi",
-          "display_name": "KOSPI",
-          "tier": "expanded",
-          "instrument_type": "equity_index",
-          "quote_kind": "index_close",
-          "unit": "pts",
-          "currency": "KRW",
-          "decimals": 1,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-31",
-          "observation_timezone": "Asia/Seoul",
-          "note": "No Yahoo session for 2026-12-31; showing last available close 2026-12-30.",
-          "status": "ok",
-          "provider": "Yahoo Finance (^KS11)",
-          "provider_url": "https://finance.yahoo.com/quote/%5EKS11/",
-          "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
-          "official": false,
-          "source_label": "delayed, unofficial",
-          "value": 5177.799805,
-          "display_value": "5,177.8",
-          "market_session_date": "2026-12-30",
-          "observation_timestamp_utc": "2026-12-30T11:05:40Z",
-          "as_of_sydney": "30 Dec 2026, 22:05 AEDT",
-          "comparison_date": "2026-12-29",
-          "comparison_value": 5238.439941,
-          "freshness_state": "latest_official_close",
-          "source_vintage": "retrieved 2026-12-31 05:33Z",
-          "change_abs": -60.6,
-          "change_pct": -1.16,
-          "display_change": "−1.2%"
-        },
-        {
-          "id": "copper_fut",
-          "display_name": "Copper (COMEX futures)",
-          "tier": "expanded",
-          "instrument_type": "commodity",
-          "quote_kind": "futures_last",
-          "unit": "USD/lb",
-          "currency": "USD",
-          "decimals": 3,
-          "change_unit": "pct",
-          "expected_session_date": "2026-12-31",
-          "observation_timezone": "America/New_York",
-          "note": "Yahoo HG=F: active COMEX copper futures contract. Close-mode uses the Yahoo same-day last/daily bar with an as-of timestamp.",
-          "status": "ok",
-          "provider": "Yahoo Finance (HG=F)",
-          "provider_url": "https://finance.yahoo.com/quote/HG%3DF/",
-          "licence_note": "Yahoo Finance chart data: delayed, unofficial; Yahoo terms restrict redistribution. Shown as a cited single quote only.",
-          "official": false,
-          "source_label": "delayed, unofficial",
-          "value": 6.423,
-          "display_value": "6.423",
-          "market_session_date": "2026-12-31",
-          "observation_timestamp_utc": "2026-12-31T05:04:58Z",
-          "as_of_sydney": "31 Dec 2026, 16:04 AEDT",
-          "comparison_date": "2026-12-30",
-          "comparison_value": 5.4325,
-          "freshness_state": "live_or_delayed",
-          "source_vintage": "retrieved 2026-12-31 05:33Z",
-          "change_abs": 0.99,
-          "change_pct": 18.23,
-          "display_change": "+18.2%"
+          "status": "unavailable",
+          "freshness_state": "unavailable",
+          "unavailable_reason": "No free, permitted daily benchmark (SGX/Platts are licensed); the only free series (IMF via FRED) is monthly.",
+          "provider": null,
+          "provider_url": null,
+          "licence_note": null,
+          "official": null
         }
       ]
     },
     "sections": [
       {
-        "id": "asx-close",
+        "id": "market-drivers",
         "cards": [
           {
-            "id": "asx-close-1231",
-            "headline": "ASX 200 falls in shortened final session of 2026",
-            "takeaway": "The S&P/ASX 200 fell on the last trading day and recorded a gain for 2026.",
+            "id": "iran-strike-report-oil-0101",
+            "headline": "Brent rises; Trump says no decision on new Iran strikes",
+            "takeaway": "Brent futures rose on Thursday, when US outlets reported that President Trump was considering renewed strikes on Iran.",
             "tags": [
-              "ASX",
-              "Sectors",
-              "Year end"
+              "oil",
+              "Iran",
+              "geopolitics"
             ],
-            "key_figure": "8,994.5 points, −0.9%, 31 December 2026 close",
-            "what_happened": "The S&P/ASX 200 closed at 8,994.5, down 0.9% (31 Dec 2026, 14:17 AEDT; delayed, unofficial close), in the shortened New Year's Eve session, whose closing auction began at 2:10 pm AEDT ([Yahoo Finance](https://finance.yahoo.com/quote/%5EAXJO/), [ASX hours notice](https://www.asxonline.com/content/asxonline/public/notices/2026/october/1245.26.10.html)). The index fell 81.3 points and gained 3.22% over 2026 ([AAP](https://aapnews.aap.com.au/news/aussie-bourse-to-end-the-year-higher-but-not-by-much)). AFR gave the closing level as 8,993.3, also down 0.9% ([AFR](https://www.afr.com/markets/equity-markets/asx-slides-into-year-end-as-miners-banks-drag-20261231-p61pha.html)).\n\nThe four major banks each fell between 1.49% and 1.55%, while BHP rose 1.03% to A$58.93. Woolworths fell 1.23% to A$36.89 amid reports of A$1 billion in lost sales between 8 and 30 December following a cyberattack ([AAP](https://aapnews.aap.com.au/news/aussie-bourse-to-end-the-year-higher-but-not-by-much)). Lendlease announced an agreement to sell its interest in a Milan development to Intesa Sanpaolo, with completion subject to conditions ([Lendlease announcement](https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03179486-2A1719616)).\n\nAccounts of the sectors differ: nine of 11 sectors fell, with materials and information technology described as relative bright spots ([AAP](https://aapnews.aap.com.au/news/aussie-bourse-to-end-the-year-higher-but-not-by-much)), whereas delayed Yahoo Finance data at 14:17 AEDT show only materials rising (+0.56%), with information technology down 0.24% ([materials](https://finance.yahoo.com/quote/%5EAXMJ/), [information technology](https://finance.yahoo.com/quote/%5EAXIJ/)).",
-            "why_it_matters": "The ASX is closed on Friday, 1 January, so this close is the reference point for Australian shares when trading resumes on Monday, 4 January. Changes in banks and the large miners affect broad Australian equity funds, while materials shares are exposed to commodity prices.",
-            "comparison": {
-              "title": "Which ASX sectors rose on 31 December?",
-              "why_different": "AAP said nine of 11 sectors closed down and named materials and information technology as bright spots, without giving percentage changes for those sectors. In Yahoo Finance data for 11 sectors, only materials rose; information technology fell slightly. Neither source explains the difference.",
-              "resolution": "unresolved",
-              "rows": [
-                {
-                  "source": "AAP",
-                  "url": "https://aapnews.aap.com.au/news/aussie-bourse-to-end-the-year-higher-but-not-by-much",
-                  "figure": "9 of 11 sectors fell; materials and information technology named as bright spots",
-                  "measure": "ASX sector performance at the close",
-                  "timestamp": "31 Dec 2026 close",
-                  "method": "News report",
-                  "status": "independently reported"
-                },
-                {
-                  "source": "Yahoo Finance",
-                  "url": "https://finance.yahoo.com/quote/%5EAXIJ/",
-                  "figure": "Only materials rose (+0.56%); information technology −0.24%",
-                  "measure": "S&P/ASX 200 sector indexes; 11 indexes, including materials and information technology",
-                  "timestamp": "31 Dec 2026, 14:17 AEDT",
-                  "method": "Delayed, unofficial market quotes compared with 30 December",
-                  "status": "primary measured"
-                }
-              ]
-            },
+            "new_since_last_issue": "New since the 31 December morning issue: reports of a meeting on Iran strike options, Trump's comment that no decision has been made, and Iran's response.",
+            "what_happened": "President Donald Trump met senior national security officials on Wednesday to discuss military options on Iran, including a possible return to major strikes, according to US officials cited by CNN and Axios ([CNN](https://www.cnn.com/2026/12/30/politics/iran-strikes-meeting-trump), [Axios](https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision)). Trump told Axios on Thursday: \"We haven't made a decision. No decisions yet\" ([Axios](https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision)). Advisers are split between major combat operations and limited strikes around the Strait of Hormuz, according to a Wall Street Journal report cited by Fox Business ([Fox Business](https://www.foxbusiness.com/video/6410357363112)). Iran's foreign minister Abbas Araghchi said Iran's armed forces were \"locked and loaded to confront any new aggression\" ([BBC](https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko)), and a senior Iranian security source told CNN a new attack would bring a \"painful\" wider war ([CNN](https://www.cnn.com/2026/12/30/politics/iran-strikes-meeting-trump)).",
+            "why_it_matters": "Higher oil prices can lift Australian energy producers while adding to fuel costs for airlines and travel companies, and could add to inflation pressure that keeps rate expectations elevated.",
+            "market_reaction": "Brent front-month futures were at US$90.16, +3.6%, in the snapshot at 1 Jan 2027, 07:04 AEDT ([Yahoo Finance BZ=F](https://finance.yahoo.com/quote/BZ%3DF/)); that change is measured against a different contract, see the figures below. Brent rose 6.9% to US$90.17 a barrel in AP's afternoon report ([AP](https://www.inquirer.com/business/stock-markets-holiday-rates-inflation-jobs-20261231.html)). US airline shares fell, with the US Global Jets ETF down 3.7% ([Benzinga](https://www.benzinga.com/markets/equities/26/12/64537621/stock-market-today-copper-tariff-oil-iran-sp500-final-day-2026)). When rechecked on 1 January, Yahoo Finance showed the same US$90.16 price as up 6.93%, consistent with the March 2027 contract ([Yahoo Finance](https://finance.yahoo.com/quote/BZ%3DF/)).",
+            "what_to_watch": "Trump has said he would decide next steps on Iran in January ([Axios](https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision)).",
             "sources": [
               {
-                "label": "Yahoo Finance: S&P/ASX 200",
-                "url": "https://finance.yahoo.com/quote/%5EAXJO/",
-                "claim_type": "measurement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "AAP: ASX final session of 2026",
-                "url": "https://aapnews.aap.com.au/news/aussie-bourse-to-end-the-year-higher-but-not-by-much",
+                "label": "CNN: Trump weighs new Iran strikes; Iran warns of wider war",
+                "url": "https://www.cnn.com/2026/12/30/politics/iran-strikes-meeting-trump",
                 "claim_type": "reporting",
                 "date": "2026-12-31"
               },
               {
-                "label": "AFR: ASX final session of 2026",
-                "url": "https://www.afr.com/markets/equity-markets/asx-slides-into-year-end-as-miners-banks-drag-20261231-p61pha.html",
+                "label": "Axios: Trump says no decision yet on new Iran strikes",
+                "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
                 "claim_type": "reporting",
                 "date": "2026-12-31"
               },
               {
-                "label": "ASX notice 1245.26.10",
-                "url": "https://www.asxonline.com/content/asxonline/public/notices/2026/october/1245.26.10.html",
-                "claim_type": "official_statement",
-                "date": "2026-10-30"
-              },
-              {
-                "label": "Yahoo Finance: ASX 200 materials",
-                "url": "https://finance.yahoo.com/quote/%5EAXMJ/",
-                "claim_type": "measurement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "Yahoo Finance: ASX 200 information technology",
-                "url": "https://finance.yahoo.com/quote/%5EAXIJ/",
-                "claim_type": "measurement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "Lendlease: sale of MSG North",
-                "url": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03179486-2A1719616",
-                "claim_type": "official_statement",
-                "date": "2026-12-31"
-              }
-            ]
-          },
-          {
-            "id": "watchlist-close-1231",
-            "headline": "Watchlist shares: three lower, IDP Education higher",
-            "takeaway": "No new verified news was found for ZIP, CSL, FLT or IEL.",
-            "tags": [
-              "Watchlist",
-              "Reader picks"
-            ],
-            "what_happened": "In delayed, unofficial Yahoo Finance closing data:\n\n- **ZIP:** Closed at A$11.140, down 0.3% (31 Dec 2026, 14:11 AEDT; delayed, unofficial Yahoo Finance close). No new verified news ([ASX announcements](https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=ZIP&timeframe=D&period=M)).\n- **CSL:** Closed at A$202.58, down 0.5% (31 Dec 2026, 14:10 AEDT; delayed, unofficial Yahoo Finance close). No new verified news ([ASX announcements](https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=CSL&timeframe=D&period=M)).\n- **FLT:** Closed at A$10.82, down 0.4% (31 Dec 2026, 14:13 AEDT; delayed, unofficial Yahoo Finance close). No new verified news ([ASX announcements](https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=FLT&timeframe=D&period=M)).\n- **IEL:** Closed at A$2.63, up 0.8% (31 Dec 2026, 14:10 AEDT; delayed, unofficial Yahoo Finance close). No new verified news ([ASX announcements](https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=IEL&timeframe=D&period=M)).\n\nReader picks: A2M (a2 Milk) lodged a notice, marked not price-sensitive, that an investor had become a substantial holder, at 9:24 am AEDT on 31 December. No new verified news was found for AIA (Auckland Airport), AMC (Amcor), IPH, SPK (Spark New Zealand), SUN (Suncorp) or WEB (Webjet). Closing prices for these seven reader picks are unavailable in this edition's dashboard ([A2M](https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=A2M&timeframe=D&period=M), [AIA](https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=AIA&timeframe=D&period=M), [AMC](https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=AMC&timeframe=D&period=M), [IPH](https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=IPH&timeframe=D&period=M), [SPK](https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=SPK&timeframe=D&period=M), [SUN](https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=SUN&timeframe=D&period=M), [WEB](https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=WEB&timeframe=D&period=M)).",
-            "why_it_matters": "Three of the four default watchlist shares moved in the same direction as the ASX 200, which fell; IDP Education rose. CSL's new plasma agreement starts before the ASX reopens.",
-            "what_to_watch": "CSL's Australian plasma fractionation agreement starts on 1 January 2027 ([CSL announcement](https://www.listcorp.com/asx/csl/csl-limited/news/csl-enters-new-australian-plasma-fractionation-agreement-3456230.html)).",
-            "sources": [
-              {
-                "label": "ASX: ZIP announcements",
-                "url": "https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=ZIP&timeframe=D&period=M",
-                "claim_type": "official_statement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "Yahoo Finance (ZIP.AX): Zip Co",
-                "url": "https://finance.yahoo.com/quote/ZIP.AX/",
-                "claim_type": "measurement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "ASX: CSL announcements",
-                "url": "https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=CSL&timeframe=D&period=M",
-                "claim_type": "official_statement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "Yahoo Finance (CSL.AX): CSL",
-                "url": "https://finance.yahoo.com/quote/CSL.AX/",
-                "claim_type": "measurement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "ASX: FLT announcements",
-                "url": "https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=FLT&timeframe=D&period=M",
-                "claim_type": "official_statement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "Yahoo Finance (FLT.AX): Flight Centre",
-                "url": "https://finance.yahoo.com/quote/FLT.AX/",
-                "claim_type": "measurement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "ASX: IEL announcements",
-                "url": "https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=IEL&timeframe=D&period=M",
-                "claim_type": "official_statement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "Yahoo Finance (IEL.AX): IDP Education",
-                "url": "https://finance.yahoo.com/quote/IEL.AX/",
-                "claim_type": "measurement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "ASX: A2M announcements",
-                "url": "https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=A2M&timeframe=D&period=M",
-                "claim_type": "official_statement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "ASX: AIA announcements",
-                "url": "https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=AIA&timeframe=D&period=M",
-                "claim_type": "official_statement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "ASX: AMC announcements",
-                "url": "https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=AMC&timeframe=D&period=M",
-                "claim_type": "official_statement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "ASX: IPH announcements",
-                "url": "https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=IPH&timeframe=D&period=M",
-                "claim_type": "official_statement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "ASX: SPK announcements",
-                "url": "https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=SPK&timeframe=D&period=M",
-                "claim_type": "official_statement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "ASX: SUN announcements",
-                "url": "https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=SUN&timeframe=D&period=M",
-                "claim_type": "official_statement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "ASX: WEB announcements",
-                "url": "https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=WEB&timeframe=D&period=M",
-                "claim_type": "official_statement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "CSL: Australian plasma fractionation agreement",
-                "url": "https://www.listcorp.com/asx/csl/csl-limited/news/csl-enters-new-australian-plasma-fractionation-agreement-3456230.html",
-                "claim_type": "reporting",
-                "date": "2026-12-24"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "asia-close",
-        "cards": [
-          {
-            "id": "asia-close-1231",
-            "headline": "Hong Kong and Shanghai rise; Tokyo and Seoul closed",
-            "takeaway": "Hong Kong and Shanghai were higher on 31 December, while China reported another month of contracting manufacturing.",
-            "tags": [
-              "Asia",
-              "China"
-            ],
-            "what_happened": "The Hang Seng was at 22,773.5, up 0.2% (15:08 AEDT), and the Shanghai Composite was at 3,592.3, up 0.2% (16:18 AEDT), in delayed, unofficial data labelled live/delayed in the dashboard ([Hang Seng](https://finance.yahoo.com/quote/%5EHSI/), [Shanghai](https://finance.yahoo.com/quote/000001.SS/)). Hong Kong traded a half-day, and the Hang Seng closed at 22,773.48, up 0.22% ([Xinhua](https://english.news.cn/20261231/), [Trading Economics](https://tradingeconomics.com/hong-kong/stock-market)). For Shanghai, a Trading Economics summary on 31 December described a fall of 0.1%, while the quote table on the same page showed the index up 0.33% ([Trading Economics](https://tradingeconomics.com/china/stock-market)).\n\nJapan and South Korea were closed on 31 December ([Japan Exchange Group](https://www.jpx.co.jp/english/corporate/about-jpx/calendar/index.html), [WSJ](https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447)). Their dashboard values are from 30 December: the Nikkei 225 closed at 61,060.5, up 0.5% (30 Dec, 17:45 AEDT), and the KOSPI at 5,177.8, down 1.2% (30 Dec, 22:05 AEDT), both delayed and unofficial ([Nikkei](https://finance.yahoo.com/quote/%5EN225/), [KOSPI](https://finance.yahoo.com/quote/%5EKS11/)).\n\nChina's official manufacturing purchasing managers' index was 49.5 in December, up from 49.4 in November and below the 50 level separating contraction from expansion, for a third consecutive month. The non-manufacturing index rose to 50 from 49.7 ([CNBC](https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html), [Trading Economics](https://tradingeconomics.com/china/stock-market)).",
-            "why_it_matters": "China and other Asian economies buy Australian iron ore, coal and other exports, so changes in Asian activity and shares can affect ASX miners and the Australian dollar when the ASX reopens.",
-            "sources": [
-              {
-                "label": "Yahoo Finance: Hang Seng",
-                "url": "https://finance.yahoo.com/quote/%5EHSI/",
-                "claim_type": "measurement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "Yahoo Finance: Shanghai Composite",
-                "url": "https://finance.yahoo.com/quote/000001.SS/",
-                "claim_type": "measurement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "Xinhua: Hong Kong half-day close",
-                "url": "https://english.news.cn/20261231/",
+                "label": "Fox Business: Oil jumps as Trump reportedly weighs Iran strikes",
+                "url": "https://www.foxbusiness.com/video/6410357363112",
                 "claim_type": "reporting",
                 "date": "2026-12-31"
               },
               {
-                "label": "Trading Economics: Hong Kong stocks",
-                "url": "https://tradingeconomics.com/hong-kong/stock-market",
+                "label": "BBC: Iran says it is 'locked and loaded'",
+                "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
                 "claim_type": "reporting",
                 "date": "2026-12-31"
               },
               {
-                "label": "Trading Economics: Shanghai stocks",
-                "url": "https://tradingeconomics.com/china/stock-market",
+                "label": "AP: Markets dip, oil prices soar, Treasury yields rise",
+                "url": "https://www.inquirer.com/business/stock-markets-holiday-rates-inflation-jobs-20261231.html",
                 "claim_type": "reporting",
                 "date": "2026-12-31"
               },
               {
-                "label": "CNBC: China factory activity",
-                "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+                "label": "Benzinga: S&P 500 slides on final day of 2026",
+                "url": "https://www.benzinga.com/markets/equities/26/12/64537621/stock-market-today-copper-tariff-oil-iran-sp500-final-day-2026",
                 "claim_type": "reporting",
                 "date": "2026-12-31"
               },
               {
-                "label": "WSJ: Asian stocks and oil",
-                "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447",
-                "claim_type": "reporting",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "Japan Exchange Group: market holidays",
-                "url": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/index.html",
-                "claim_type": "official_statement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "Yahoo Finance: Nikkei 225",
-                "url": "https://finance.yahoo.com/quote/%5EN225/",
-                "claim_type": "measurement",
-                "date": "2026-12-30"
-              },
-              {
-                "label": "Yahoo Finance: KOSPI",
-                "url": "https://finance.yahoo.com/quote/%5EKS11/",
-                "claim_type": "measurement",
-                "date": "2026-12-30"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "rates-fx",
-        "cards": [
-          {
-            "id": "rates-fx-1231",
-            "headline": "February RBA hold remains the most priced outcome",
-            "takeaway": "Market-based estimates favour no change to the 4.85% cash rate in February.",
-            "tags": [
-              "RBA",
-              "Fed",
-              "Currency",
-              "Bonds"
-            ],
-            "what_happened": "At 2:42 pm AEDT on 31 December, RBA Rate Watch's model, based on ASX interbank futures, estimated a 76.34% chance of a hold, a 14.44% chance of a cut and a 9.22% chance of a rise at the RBA's 9 February 2027 meeting ([RBA Rate Watch](https://rbaratewatch.com/rba-meeting/february-2027/)). The RBA cash rate target was 4.85% (30 Dec 2026, 16:00 AEDT; lagged official data); its last move was an increase of 25 bp on 4 November ([RBA cash rate](https://www.rba.gov.au/statistics/cash-rate/)).\n\nAUD/USD was 0.6491, down 0.07% (31 Dec, 16:31 AEDT; live/delayed, unofficial) ([Yahoo Finance](https://finance.yahoo.com/quote/AUDUSD%3DX/)). Trading Economics showed a similar level of 0.6490 on 31 December but recorded a rise of 0.28%, so the direction of the day's change differs between the two sources ([Trading Economics](https://tradingeconomics.com/australia/currency)).\n\nAustralian government bond yields were 4.82% for 10-year bonds (+3 bp) and 4.58% for 2-year bonds (+3 bp), both stale RBA data from 23 Dec 2026, 16:30 AEDT ([RBA yields](https://www.rba.gov.au/statistics/tables/#interest-rates)). US Treasury yields were 5.06% for 10-year notes (−1 bp) and 4.83% for 2-year notes (−2 bp), lagged official data for 30 December (31 Dec, 07:30 AEDT) ([US Treasury](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve)).\n\nCME FedWatch priced an 85% chance of a Federal Reserve rate increase in January, as of 31 December ([Reuters via CNBC](https://www.cnbc.com/2026/12/31/dollar-price-today-federal-reserve-forex.html)). Almost all Fed officials agreed that further increases would be needed in their baseline outlook, according to the minutes of the 8–9 December meeting released on 30 December ([Federal Reserve minutes](https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm), [Bloomberg via SWI](https://www.swissinfo.ch/eng/oil-gains-on-iran-report%2c-copper-jumps-on-tariff%3a-markets-wrap/92616744)).",
-            "why_it_matters": "Interest rates affect Australian bank lending, property trusts and bond funds. The Australian dollar affects the returns, in Australian dollars, of overseas shares and ETFs, as well as the earnings of exporters.",
-            "sources": [
-              {
-                "label": "RBA Rate Watch: February 2027 meeting",
-                "url": "https://rbaratewatch.com/rba-meeting/february-2027/",
-                "claim_type": "measurement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "RBA: cash rate target",
-                "url": "https://www.rba.gov.au/statistics/cash-rate/",
-                "claim_type": "measurement",
-                "date": "2026-12-30"
-              },
-              {
-                "label": "Yahoo Finance: AUD/USD",
-                "url": "https://finance.yahoo.com/quote/AUDUSD%3DX/",
-                "claim_type": "measurement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "Trading Economics: Australian dollar",
-                "url": "https://tradingeconomics.com/australia/currency",
-                "claim_type": "measurement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "RBA: capital market yields",
-                "url": "https://www.rba.gov.au/statistics/tables/#interest-rates",
-                "claim_type": "measurement",
-                "date": "2026-12-23"
-              },
-              {
-                "label": "US Treasury: par yield curve",
-                "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-                "claim_type": "measurement",
-                "date": "2026-12-30"
-              },
-              {
-                "label": "Reuters via CNBC: markets on 31 December",
-                "url": "https://www.cnbc.com/2026/12/31/dollar-price-today-federal-reserve-forex.html",
-                "claim_type": "reporting",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "Federal Reserve: FOMC minutes",
-                "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
-                "claim_type": "official_statement",
-                "date": "2026-12-30"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "commodities",
-        "cards": [
-          {
-            "id": "brent-close-1231",
-            "headline": "Brent oil price reports differ on year-end readings",
-            "takeaway": "Published Brent figures for 31 December differ in level and size of change; an earlier morning report cited the previous settlement.",
-            "tags": [
-              "Oil",
-              "Geopolitics"
-            ],
-            "what_happened": "Brent futures were US$87.27 a barrel, up 0.3% (31 Dec 2026, 16:04 AEDT; live/delayed, unofficial) ([Yahoo Finance](https://finance.yahoo.com/quote/BZ%3DF/)). Brent was also quoted at US$86.34 a barrel on 31 December, up nearly 3% ([Reuters via CNBC](https://www.cnbc.com/2026/12/31/dollar-price-today-federal-reserve-forex.html)). An article published at 11:14 am AEDT on 31 December said Brent had settled at US$87.03, down 2.6% ([SMH](https://www.smh.com.au/business/markets/banks-energy-firms-miners-weigh-on-asx-20261231-p61pgw.html)).\n\nOil prices rose on 31 December after reports that US President Donald Trump was considering new military strikes on Iran ([WSJ](https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447), [Bloomberg via SWI](https://www.swissinfo.ch/eng/oil-gains-on-iran-report%2c-copper-jumps-on-tariff%3a-markets-wrap/92616744)). Trump convened a meeting of his national security team at Mar-a-Lago on 30 December (US time) to discuss Iran; an unnamed US official said no decision on new strikes had been made ([Fox News](https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago), [The Guardian](https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports)).",
-            "why_it_matters": "Brent is a reference price for Australian oil and gas producers such as Woodside and Santos, and for fuel costs faced by airlines and other transport companies. Supply risk in the Middle East can also affect inflation and interest-rate expectations.",
-            "comparison": {
-              "title": "Which Brent price?",
-              "why_different": "The SMH figure matches Yahoo Finance's 30 December comparison price of US$87.03, so it is consistent with the previous session's settlement, although SMH did not state the settlement date. The Yahoo and Reuters figures are both from 31 December and show gains of different sizes. Reuters did not specify the contract or the quote time; the reason for that remaining difference is unresolved.",
-              "resolution": "unresolved",
-              "rows": [
-                {
-                  "source": "Yahoo Finance BZ=F (close snapshot)",
-                  "url": "https://finance.yahoo.com/quote/BZ%3DF/",
-                  "figure": "US$87.27/bbl, +0.3%",
-                  "measure": "Brent futures, compared with US$87.03 on 30 December",
-                  "timestamp": "31 Dec 2026, 16:04 AEDT",
-                  "method": "Delayed, unofficial last price",
-                  "status": "primary measured"
-                },
-                {
-                  "source": "Reuters via CNBC",
-                  "url": "https://www.cnbc.com/2026/12/31/dollar-price-today-federal-reserve-forex.html",
-                  "figure": "US$86.34/bbl, up nearly 3%",
-                  "measure": "Brent futures; contract not specified",
-                  "timestamp": "31 Dec 2026",
-                  "method": "News report",
-                  "status": "independently reported"
-                },
-                {
-                  "source": "Sydney Morning Herald",
-                  "url": "https://www.smh.com.au/business/markets/banks-energy-firms-miners-weigh-on-asx-20261231-p61pgw.html",
-                  "figure": "US$87.03/bbl, −2.6%",
-                  "measure": "Brent settlement",
-                  "timestamp": "Published 31 Dec 2026, 11:14 am AEDT; settlement time not stated",
-                  "method": "News report citing a settlement price",
-                  "status": "independently reported"
-                }
-              ]
-            },
-            "sources": [
-              {
-                "label": "Yahoo Finance: Brent futures",
+                "label": "Yahoo Finance: Brent futures (BZ=F)",
                 "url": "https://finance.yahoo.com/quote/BZ%3DF/",
                 "claim_type": "measurement",
                 "date": "2026-12-31"
-              },
-              {
-                "label": "Reuters via CNBC: markets on 31 December",
-                "url": "https://www.cnbc.com/2026/12/31/dollar-price-today-federal-reserve-forex.html",
-                "claim_type": "reporting",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "SMH: Australian sharemarket on 31 December",
-                "url": "https://www.smh.com.au/business/markets/banks-energy-firms-miners-weigh-on-asx-20261231-p61pgw.html",
-                "claim_type": "reporting",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "WSJ: Asian stocks and oil",
-                "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447",
-                "claim_type": "reporting",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "Bloomberg via SWI swissinfo.ch: markets wrap",
-                "url": "https://www.swissinfo.ch/eng/oil-gains-on-iran-report%2c-copper-jumps-on-tariff%3a-markets-wrap/92616744",
-                "claim_type": "reporting",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "Fox News: national security meeting on Iran",
-                "url": "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago",
-                "claim_type": "reporting",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "The Guardian: US and possible Iran strikes",
-                "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-                "claim_type": "reporting",
-                "date": "2026-12-31"
               }
-            ]
+            ],
+            "comparison": {
+              "title": "How much did Brent rise on Thursday?",
+              "why_different": "The figures compare different contracts and times. The February 2027 Brent contract expired on Wednesday. The snapshot's continuous series compares the March 2027 price with the 30 December reference price of the expired contract, which was higher, so it shows a smaller rise. AP's figure is consistent with the March contract against its own previous close. BBC's figure is from Thursday morning, before the later gains. On review, Yahoo's continuous series also showed +6.93%, the same change as the March 2027 contract; the saved snapshot still shows +3.6% because it uses the earlier reference price. These figures are shown separately and are not averaged.",
+              "resolution": "explained",
+              "rows": [
+                {
+                  "source": "Yahoo Finance BZ=F (snapshot)",
+                  "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+                  "figure": "US$90.16/bbl, +3.6%",
+                  "measure": "Continuous front-month Brent futures vs 30 Dec reference (prior contract)",
+                  "timestamp": "1 Jan 2027, 07:04 AEDT",
+                  "method": "Delayed exchange futures quote",
+                  "status": "primary measured"
+                },
+                {
+                  "source": "AP",
+                  "url": "https://www.inquirer.com/business/stock-markets-holiday-rates-inflation-jobs-20261231.html",
+                  "figure": "US$90.17/bbl, +6.9%",
+                  "measure": "Brent crude, consistent with the March 2027 contract vs its previous close",
+                  "timestamp": "31 Dec, US afternoon",
+                  "method": "News report",
+                  "status": "independently reported"
+                },
+                {
+                  "source": "BBC",
+                  "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
+                  "figure": "US$89.46/bbl",
+                  "measure": "Brent crude, intraday level",
+                  "timestamp": "31 Dec, morning",
+                  "method": "News report",
+                  "status": "independently reported"
+                },
+                {
+                  "source": "Yahoo Finance March 2027 Brent (BZH27.NYM)",
+                  "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+                  "figure": "US$90.16/bbl, +6.93%",
+                  "measure": "March 2027 Brent futures versus that contract's own previous price",
+                  "timestamp": "Rechecked 1 Jan 2027, after the cutoff; quote time 07:04 AEDT",
+                  "method": "Delayed exchange futures quote",
+                  "status": "primary measured"
+                }
+              ]
+            }
           },
           {
-            "id": "metals-close-1231",
-            "headline": "Copper and gold futures rise ahead of US copper tariff",
-            "takeaway": "Copper futures rose sharply before a new US tariff takes effect on 1 January.",
+            "id": "us-stocks-final-session-0101",
+            "headline": "US stocks fall in final session of 2026 as yields rise",
+            "takeaway": "US stocks fell broadly on Thursday as oil prices and Treasury yields rose.",
             "tags": [
-              "Metals",
-              "Tariffs"
+              "US equities",
+              "bonds"
             ],
-            "what_happened": "COMEX copper futures were US$6.423 a pound, up 18.2% from US$5.4325 on 30 December, and COMEX gold futures were US$3,588.0 an ounce, up 1.5% (both 31 Dec 2026, 16:04 AEDT; live/delayed, unofficial) ([copper](https://finance.yahoo.com/quote/HG%3DF/), [gold](https://finance.yahoo.com/quote/GC%3DF/)). A separate Trading Economics quote on 31 December showed copper at US$6.2724 a pound, up 15.46%, and gold at US$3,563.16 an ounce, up 1.10% ([Trading Economics](https://tradingeconomics.com/australia/currency)). The dashboard retains the snapshot figures; the size of the copper move differs by provider.\n\nPresident Donald Trump signed a proclamation on 30 December imposing a 15% tariff on US imports of refined copper from 1 January 2027 and a 30% tariff from 1 January 2028. The White House gave national security and domestic refining as the reasons for the measure ([White House fact sheet](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/), [Investor's Business Daily](https://www.investors.com/news/copper-futures-mining-stocks-freeport-mcmoran-new-trump-tariff/)).\n\nIron ore (62% Fe) was US$88.30 a tonne, down 0.2%, for 30 December (31 Dec, 05:30 AEDT; previous session, delayed and unofficial) ([Yahoo Finance](https://finance.yahoo.com/quote/TIO%3DF/)); Trading Economics showed the same iron ore price and daily change ([Trading Economics](https://tradingeconomics.com/australia/currency)).",
-            "why_it_matters": "Materials was among the better-performing ASX sectors on 31 December. Higher copper and gold prices can increase revenue for Australian miners, while copper prices differ between US and other markets when import tariffs apply.",
+            "new_since_last_issue": "New: a fourth straight session of declines on Thursday, with oil and yields rising.",
+            "what_happened": "The S&P 500 was down 1.2% in Thursday afternoon trading, with about 95% of its members lower, and was on pace for a 5.8% gain in 2026, its smallest annual rise since 2022 ([AP](https://www.inquirer.com/business/stock-markets-holiday-rates-inflation-jobs-20261231.html)). Technology shares were the largest drag; Microsoft fell 1.5% and Nvidia 1.8% in AP's report ([AP](https://www.inquirer.com/business/stock-markets-holiday-rates-inflation-jobs-20261231.html)). The 10-year Treasury yield rose to 5.21% from 5.06% late Wednesday and the 2-year yield to 4.99% from 4.83%, according to AP ([AP](https://www.inquirer.com/business/stock-markets-holiday-rates-inflation-jobs-20261231.html)); Benzinga reported the 10-year at 5.18% earlier in the session ([Benzinga](https://www.benzinga.com/markets/equities/26/12/64537621/stock-market-today-copper-tariff-oil-iran-sp500-final-day-2026)). The US session closed after this issue's 7:30 am AEDT data cutoff.",
+            "why_it_matters": "ASX trading resumes on Monday, so Australian shares will open against a weaker US lead and higher US yields, which tend to weigh on growth and technology stocks and support the US dollar.",
+            "market_reaction": "The latest completed US session in the snapshot is Wednesday 30 December: the S&P 500 closed at 7,331.4 (−0.8%) and the Nasdaq Composite at 24,729.8 (−0.8%) ([S&P 500](https://finance.yahoo.com/quote/%5EGSPC/), [Nasdaq](https://finance.yahoo.com/quote/%5EIXIC/)). The VIX closed on 30 December at 16.82 (+1.27 pts) ([Cboe VIX](https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv)).",
+            "what_to_watch": "US markets are closed for New Year's Day and reopen on Monday 4 January US time ([NYSE](https://www.nyse.com/markets/hours-calendars)).",
             "sources": [
               {
-                "label": "Yahoo Finance: COMEX copper",
-                "url": "https://finance.yahoo.com/quote/HG%3DF/",
-                "claim_type": "measurement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "Yahoo Finance: COMEX gold",
-                "url": "https://finance.yahoo.com/quote/GC%3DF/",
-                "claim_type": "measurement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "Yahoo Finance: iron ore",
-                "url": "https://finance.yahoo.com/quote/TIO%3DF/",
-                "claim_type": "measurement",
-                "date": "2026-12-30"
-              },
-              {
-                "label": "Trading Economics: Australian dollar and commodity quotes",
-                "url": "https://tradingeconomics.com/australia/currency",
-                "claim_type": "measurement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "White House: refined copper tariff fact sheet",
-                "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
-                "claim_type": "official_statement",
-                "date": "2026-12-30"
-              },
-              {
-                "label": "Investor's Business Daily: copper futures",
-                "url": "https://www.investors.com/news/copper-futures-mining-stocks-freeport-mcmoran-new-trump-tariff/",
+                "label": "AP: Markets dip, oil prices soar, Treasury yields rise",
+                "url": "https://www.inquirer.com/business/stock-markets-holiday-rates-inflation-jobs-20261231.html",
                 "claim_type": "reporting",
-                "date": "2026-12-30"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "tonight",
-        "cards": [
-          {
-            "id": "tonight-1231",
-            "headline": "London closes early as US stocks trade full session",
-            "takeaway": "European trading is shortened or closed tonight, ahead of the New Year's Day holiday.",
-            "tags": [
-              "Calendar",
-              "Europe",
-              "US"
-            ],
-            "what_happened": "London's closing process begins early, at 11:30 pm AEDT on Thursday, 31 December, and Germany's Xetra is closed for the day ([London Stock Exchange](https://www.londonstockexchange.com/equities-trading/business-days), [Deutsche Börse](https://www.cashmarket.deutsche-boerse.com/cash-en/trading/trading-calendar-and-trading-hours)).\n\nUS initial jobless claims are due at 12:30 am AEDT on Friday, 1 January, followed by Treasury bill auctions at 2:00 am and EIA natural gas storage data at 2:30 am ([Helious calendar](https://helious.io/calendar)). The NYSE will trade its normal hours, from 1:30 am to 8:00 am AEDT on Friday. SIFMA recommends that the US bond market close early, at 6:00 am AEDT on Friday ([NYSE](https://www.nyse.com/markets/hours-calendars), [SIFMA](https://www.sifma.org/resources/general/holiday-schedule/)).\n\nIn the previous US session, on 30 December, the S&P 500 closed at 7,331.4, down 0.8% (31 Dec, 08:31 AEDT), and the Nasdaq Composite at 24,729.8, down 0.8% (31 Dec, 09:15 AEDT), both delayed and unofficial and matching official FRED closing values ([S&P 500](https://finance.yahoo.com/quote/%5EGSPC/), [Nasdaq](https://finance.yahoo.com/quote/%5EIXIC/), [AP](https://www.inquirer.com/wires/ap/us-stocks-slide-third-straight-day-wall-street-rounds-out-final-days-trading-2026-20261230.html)).",
-            "why_it_matters": "Overnight US and European moves, together with the jobless claims data, set the starting point for global ETFs and for the ASX when markets reopen. Holiday trading can involve lower volumes.",
-            "sources": [
-              {
-                "label": "London Stock Exchange: business days",
-                "url": "https://www.londonstockexchange.com/equities-trading/business-days",
-                "claim_type": "official_statement",
                 "date": "2026-12-31"
               },
               {
-                "label": "Deutsche Börse: Xetra trading calendar",
-                "url": "https://www.cashmarket.deutsche-boerse.com/cash-en/trading/trading-calendar-and-trading-hours",
-                "claim_type": "official_statement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "Helious: US economic calendar",
-                "url": "https://helious.io/calendar",
+                "label": "Benzinga: S&P 500 slides on final day of 2026",
+                "url": "https://www.benzinga.com/markets/equities/26/12/64537621/stock-market-today-copper-tariff-oil-iran-sp500-final-day-2026",
                 "claim_type": "reporting",
-                "date": "2026-12-30"
+                "date": "2026-12-31"
               },
               {
-                "label": "NYSE: hours and calendars",
+                "label": "NYSE: holidays and trading hours",
                 "url": "https://www.nyse.com/markets/hours-calendars",
-                "claim_type": "official_statement",
-                "date": "2026-12-31"
-              },
-              {
-                "label": "SIFMA: holiday recommendations",
-                "url": "https://www.sifma.org/resources/general/holiday-schedule/",
                 "claim_type": "official_statement"
               },
               {
@@ -2389,76 +649,307 @@
                 "url": "https://finance.yahoo.com/quote/%5EGSPC/",
                 "claim_type": "measurement",
                 "date": "2026-12-30"
-              },
+              }
+            ]
+          },
+          {
+            "id": "us-copper-tariff-0101",
+            "headline": "US imposes 15% tariff on refined copper from 1 January",
+            "takeaway": "A US tariff on refined copper imports takes effect today and doubles in 2028.",
+            "tags": [
+              "copper",
+              "tariffs",
+              "miners"
+            ],
+            "what_happened": "President Trump signed a Section 232 proclamation imposing a 15% tariff on imports of refined copper, including copper alloys, from 1 January 2027, rising to 30% from 1 January 2028; the Commerce Department will propose adding copper derivative products in coming weeks ([White House](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/)). The White House said the measure addresses national security risks from reliance on imported refined copper ([White House](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/)).",
+            "why_it_matters": "Australian copper producers such as BHP and Sandfire are exposed to global copper prices; a higher US price could lift sentiment, while the effect on copper exporters to the US depends on how trade flows adjust.",
+            "market_reaction": "Copper rose 10% on Thursday and Freeport-McMoRan rose 12.7% ([AP](https://www.inquirer.com/business/stock-markets-holiday-rates-inflation-jobs-20261231.html)); New York copper futures were up 9.9% at US$6.02 a pound at midday ([Benzinga](https://www.benzinga.com/markets/equities/26/12/64537621/stock-market-today-copper-tariff-oil-iran-sp500-final-day-2026)). On the ASX on Thursday, materials was the only sector to rise clearly, up 0.56%, and BHP gained 1.03% ([The Market Floor](https://themarketfloor.news/markets/asx-200-slides-0-9pct-last-day-2026-banks-property-drag-small-cap/), [SMH](https://www.smh.com.au/business/markets/banks-energy-firms-miners-weigh-on-asx-20261231-p61pgw.html)). Copper figures varied during the day: futures had risen as much as 18% after the announcement before giving back part of that gain ([Quartz](https://qz.com/what-to-know-about-the-us-refined-copper-tariff)).",
+            "what_to_watch": "The Commerce Department's proposal on copper derivatives, due in the coming weeks ([White House](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/)), and the ASX resources sector on Monday.",
+            "sources": [
               {
-                "label": "Yahoo Finance: Nasdaq Composite",
-                "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-                "claim_type": "measurement",
+                "label": "White House fact sheet: refined copper tariff",
+                "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+                "claim_type": "official_statement",
                 "date": "2026-12-30"
               },
               {
-                "label": "AP: US stocks on 30 December",
-                "url": "https://www.inquirer.com/wires/ap/us-stocks-slide-third-straight-day-wall-street-rounds-out-final-days-trading-2026-20261230.html",
+                "label": "AP: Markets dip, oil prices soar, Treasury yields rise",
+                "url": "https://www.inquirer.com/business/stock-markets-holiday-rates-inflation-jobs-20261231.html",
                 "claim_type": "reporting",
-                "date": "2026-12-30"
+                "date": "2026-12-31"
+              },
+              {
+                "label": "Benzinga: S&P 500 slides on final day of 2026",
+                "url": "https://www.benzinga.com/markets/equities/26/12/64537621/stock-market-today-copper-tariff-oil-iran-sp500-final-day-2026",
+                "claim_type": "reporting",
+                "date": "2026-12-31"
+              },
+              {
+                "label": "The Market Floor: ASX 200 slides 0.9% on last day of 2026",
+                "url": "https://themarketfloor.news/markets/asx-200-slides-0-9pct-last-day-2026-banks-property-drag-small-cap/",
+                "claim_type": "reporting",
+                "date": "2026-12-31"
+              },
+              {
+                "label": "SMH: ASX slips on New Year's Eve",
+                "url": "https://www.smh.com.au/business/markets/banks-energy-firms-miners-weigh-on-asx-20261231-p61pgw.html",
+                "claim_type": "reporting",
+                "date": "2026-12-31"
+              },
+              {
+                "label": "Quartz: US refined copper tariff",
+                "url": "https://qz.com/what-to-know-about-the-us-refined-copper-tariff",
+                "claim_type": "reporting",
+                "date": "2026-12-31"
+              }
+            ],
+            "new_since_last_issue": "New: the tariff takes effect today, and US copper and mining shares rose during Thursday's US session.",
+            "competing_views": [
+              {
+                "who": "Ewa Manthey, ING",
+                "view": "ING expects US copper prices to trade at a higher premium to London prices in the short term, but said a 15% tariff does not necessarily mean a 15% rise in US copper prices because existing inventories could limit near-term import demand. Over the longer term, ING expects higher costs for US manufacturers and more investment in domestic production.",
+                "source": {
+                  "label": "Quartz, citing CNBC and NBC News: US refined copper tariff",
+                  "url": "https://qz.com/what-to-know-about-the-us-refined-copper-tariff",
+                  "claim_type": "forecast",
+                  "date": "2026-12-31"
+                }
               }
             ]
           }
         ]
       },
       {
-        "id": "still-open",
+        "id": "australia-asx",
         "cards": [
           {
-            "id": "still-open-1231",
-            "headline": "What remains open before Monday's briefing",
-            "takeaway": "For the next briefing on Monday, 4 January: final US 2026 closes, new-year policy changes and unresolved commodity price differences.",
+            "id": "asx-ends-2026-0101",
+            "headline": "ASX 200 falls 0.9% in final session, up 3.2% for 2026",
+            "takeaway": "Banks led the ASX lower on New Year's Eve; the market is closed today and reopens on Monday.",
             "tags": [
-              "Next briefing"
+              "ASX",
+              "banks"
             ],
-            "what_happened": "The ASX, London Stock Exchange and NYSE do not trade on Friday, 1 January ([ASX](https://www.asxonline.com/content/asxonline/public/notices/2026/october/1245.26.10.html), [London Stock Exchange](https://www.londonstockexchange.com/equities-trading/business-days), [NYSE](https://www.nyse.com/markets/hours-calendars)). Tonight's US session will set the final US stock closes of 2026.\n\nFrom 1 January, the US tariff on refined copper and further US restrictions on China's access to advanced chips and chipmaking equipment take effect ([White House](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/), [AP](https://www.inquirer.com/wires/ap/us-stocks-slide-third-straight-day-wall-street-rounds-out-final-days-trading-2026-20261230.html)). Minimum wages also rise in 16 US states on 1 January, covering more than 6.6 million workers according to the Economic Policy Institute ([Fox Business](https://www.foxbusiness.com/economy/millions-americans-get-pay-bump-days-states-minimum-wage-increases-2027)).\n\nDifferences between Brent quotes, and between accounts of ASX sector performance, remain unresolved. ASX SPI 200 futures data are unavailable in this edition because no free, permitted feed was available.",
-            "why_it_matters": "Any developments over the long weekend will be reflected in ASX prices only when trading resumes on Monday, 4 January. Copper tariffs and chip restrictions are relevant to Australian miners and technology shares.",
-            "what_to_watch": "Monday's briefing can check the final 2026 US closes, oil and copper prices, any US decision on Iran, and responses to the new trade measures.",
+            "what_happened": "The S&P/ASX 200 closed Thursday's shortened session at 8,994.5, −0.9% ([Yahoo Finance ^AXJO](https://finance.yahoo.com/quote/%5EAXJO/)). Banks fell 1.55%, with Commonwealth Bank down 1.55% to $160.59, while materials rose 0.56% ([The Market Floor](https://themarketfloor.news/markets/asx-200-slides-0-9pct-last-day-2026-banks-property-drag-small-cap/), [SMH](https://www.smh.com.au/business/markets/banks-energy-firms-miners-weigh-on-asx-20261231-p61pgw.html)). The index gained 3.22% over 2026, its weakest year since 2022, and Woodside and Santos rose about 50% and 65% over the year ([SMH](https://www.smh.com.au/business/markets/banks-energy-firms-miners-weigh-on-asx-20261231-p61pgw.html)). SMH also described information technology as a relative bright spot ([SMH](https://www.smh.com.au/business/markets/banks-energy-firms-miners-weigh-on-asx-20261231-p61pgw.html)), while The Market Floor recorded technology down 0.24% ([The Market Floor](https://themarketfloor.news/markets/asx-200-slides-0-9pct-last-day-2026-banks-property-drag-small-cap/)).",
+            "why_it_matters": "Monday's session will be the first ASX session since Thursday's later moves in oil, copper and US yields.",
+            "competing_views": [
+              {
+                "who": "Tapas Strickland, Moomoo",
+                "view": "Including dividends, the ASX 200 returned about 6% in 2026, below its 10-year average of about 9 to 10% a year.",
+                "source": {
+                  "label": "SMH: ASX slips on New Year's Eve",
+                  "url": "https://www.smh.com.au/business/markets/banks-energy-firms-miners-weigh-on-asx-20261231-p61pgw.html",
+                  "claim_type": "opinion",
+                  "date": "2026-12-31"
+                }
+              }
+            ],
+            "what_to_watch": "ASX trading resumes at 10:00 am AEDT on Monday 4 January ([ASX](https://www.asxonline.com/content/asxonline/public/notices/2026/october/1245.26.10.html)).",
             "sources": [
               {
-                "label": "ASX notice 1245.26.10",
+                "label": "SMH: ASX slips on New Year's Eve",
+                "url": "https://www.smh.com.au/business/markets/banks-energy-firms-miners-weigh-on-asx-20261231-p61pgw.html",
+                "claim_type": "reporting",
+                "date": "2026-12-31"
+              },
+              {
+                "label": "The Market Floor: ASX 200 slides 0.9% on last day of 2026",
+                "url": "https://themarketfloor.news/markets/asx-200-slides-0-9pct-last-day-2026-banks-property-drag-small-cap/",
+                "claim_type": "reporting",
+                "date": "2026-12-31"
+              },
+              {
+                "label": "ASX: trading hours for Christmas and New Year",
                 "url": "https://www.asxonline.com/content/asxonline/public/notices/2026/october/1245.26.10.html",
                 "claim_type": "official_statement",
                 "date": "2026-10-30"
               },
               {
-                "label": "London Stock Exchange: business days",
-                "url": "https://www.londonstockexchange.com/equities-trading/business-days",
+                "label": "Yahoo Finance: S&P/ASX 200",
+                "url": "https://finance.yahoo.com/quote/%5EAXJO/",
+                "claim_type": "measurement",
+                "date": "2026-12-31"
+              }
+            ],
+            "new_since_last_issue": "New since the 31 December morning issue: Thursday's final close and the index's result for 2026."
+          },
+          {
+            "id": "woolworths-cyber-sales-hit-0101",
+            "headline": "Woolworths puts cyberattack sales hit at about $1 billion",
+            "takeaway": "Woolworths said online shopping in Australia should return before the end of January.",
+            "tags": [
+              "Woolworths",
+              "cyber",
+              "retail"
+            ],
+            "new_since_last_issue": "New: the company's first estimate of lost sales and its restoration timeline.",
+            "what_happened": "Woolworths Group said sales from 8 to 30 December were reduced by about $1.0 billion, including about $860 million in Australian Food, and that all core retail systems are expected to be operational by the end of January, with Woolworths online shopping in Australia expected back before then ([Woolworths](https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/ASX-annoucement-31-dec-update-on-Woolworths-Group-cyber-incidents.html)). The broader systems environment is expected to be fully restored during the third quarter ([Woolworths](https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/ASX-annoucement-31-dec-update-on-Woolworths-Group-cyber-incidents.html)).",
+            "why_it_matters": "Woolworths is one of the largest consumer staples stocks on the ASX; the estimate covers reduced sales, while the company said it would update on the first-half financial impact no later than its half-year results in February ([Woolworths](https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/ASX-annoucement-31-dec-update-on-Woolworths-Group-cyber-incidents.html)).",
+            "market_reaction": "Woolworths shares fell 1.23% to $36.89 on Thursday ([SMH](https://www.smh.com.au/business/markets/banks-energy-firms-miners-weigh-on-asx-20261231-p61pgw.html)).",
+            "what_to_watch": "Restoration of online shopping before the end of January.",
+            "sources": [
+              {
+                "label": "Woolworths ASX announcement: cyber incidents update",
+                "url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/ASX-annoucement-31-dec-update-on-Woolworths-Group-cyber-incidents.html",
                 "claim_type": "official_statement",
                 "date": "2026-12-31"
               },
               {
-                "label": "NYSE: hours and calendars",
-                "url": "https://www.nyse.com/markets/hours-calendars",
-                "claim_type": "official_statement",
+                "label": "SMH: ASX slips on New Year's Eve",
+                "url": "https://www.smh.com.au/business/markets/banks-energy-firms-miners-weigh-on-asx-20261231-p61pgw.html",
+                "claim_type": "reporting",
+                "date": "2026-12-31"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rates-expectations",
+        "cards": [
+          {
+            "id": "us-jobless-claims-0101",
+            "headline": "US jobless claims rise to 188,000",
+            "takeaway": "Weekly US jobless claims rose slightly and remain low.",
+            "tags": [
+              "US data",
+              "labour"
+            ],
+            "what_happened": "Initial jobless claims rose by 6,000 to 188,000 in the week ending 26 December, from a revised 182,000; continuing claims fell by 1,000 to 1.637 million in the week ending 19 December ([US Labor Department](https://www.dol.gov/ui/data.pdf)). The median estimate of 27 economists surveyed by Bloomberg was 190,000 ([Bloomberg Law](https://news.bloomberglaw.com/daily-labor-report/us-weekly-jobless-claims-rise-6k-to-188k-est-190k)).",
+            "why_it_matters": "A continued low level of layoffs could support the case for the Fed to keep raising rates, which could affect the US dollar and Australian bond yields.",
+            "what_to_watch": "US December employment report, due later in January.",
+            "sources": [
+              {
+                "label": "US Labor Department: weekly claims",
+                "url": "https://www.dol.gov/ui/data.pdf",
+                "claim_type": "measurement",
                 "date": "2026-12-31"
               },
               {
-                "label": "White House: refined copper tariff fact sheet",
-                "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
-                "claim_type": "official_statement",
-                "date": "2026-12-30"
-              },
-              {
-                "label": "AP: US stocks on 30 December",
-                "url": "https://www.inquirer.com/wires/ap/us-stocks-slide-third-straight-day-wall-street-rounds-out-final-days-trading-2026-20261230.html",
+                "label": "Bloomberg Law: jobless claims vs median estimate",
+                "url": "https://news.bloomberglaw.com/daily-labor-report/us-weekly-jobless-claims-rise-6k-to-188k-est-190k",
                 "claim_type": "reporting",
-                "date": "2026-12-30"
+                "date": "2026-12-31"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "global-risk",
+        "cards": [
+          {
+            "id": "china-pmi-december-0101",
+            "headline": "China's official manufacturing PMI edges up to 49.5",
+            "takeaway": "China's factory index rose slightly in December but stayed below 50.",
+            "tags": [
+              "China",
+              "PMI"
+            ],
+            "new_since_last_issue": "New: the December data, flagged as a catalyst in the 31 December issue.",
+            "what_happened": "China's official manufacturing purchasing managers' index rose to 49.5 in December from 49.4 in November, according to the National Bureau of Statistics; large manufacturers' index rose to 50.8, while medium and small manufacturers fell to 48.1 and 47.0 ([Xinhua via SCIO](http://english.scio.gov.cn/pressroom/2026-12/31/content_118834928.html)).",
+            "why_it_matters": "China is the main buyer of Australian iron ore and other resources; a reading below 50 indicates manufacturing activity contracted.",
+            "what_to_watch": "The private RatingDog/S&P Global manufacturing PMI on Monday 4 January.",
+            "sources": [
+              {
+                "label": "Xinhua via SCIO: China's December manufacturing PMI (NBS data)",
+                "url": "http://english.scio.gov.cn/pressroom/2026-12/31/content_118834928.html",
+                "claim_type": "measurement",
+                "date": "2026-12-31"
+              }
+            ]
+          },
+          {
+            "id": "us-china-chip-auto-laws-0101",
+            "headline": "US chip export law takes effect as Trump signs vehicle ban",
+            "takeaway": "A US law restricting China's access to chips takes effect today, and Trump has signed a separate law restricting vehicles linked to China.",
+            "tags": [
+              "US-China",
+              "chips",
+              "autos"
+            ],
+            "new_since_last_issue": "New: the vehicle ban signing and China's response to it; the chip law takes effect today.",
+            "what_happened": "A US law further restricting China's access to advanced chips and chipmaking equipment is due to become law on Friday 1 January without Trump's signature ([AP](https://www.inquirer.com/business/stock-markets-holiday-rates-inflation-jobs-20261231.html), [CBS News](https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/)). An AI Weekly summary of a Bloomberg report instead gave 2 January for the law taking effect ([AI Weekly](https://aiweekly.co/alerts/china-plans-early-warning-response-to-us-chip-law-advisers-say)). Trump said in a 27 December post that the law was \"not necessary, and does serious damage to our relationship with China\" ([CBS News](https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/)). Trump signed the separate Connected Vehicle Security Act, which bans the import, manufacture and sale of vehicles linked to China, Russia, Iran or North Korea for at least 15 years ([AP via Nikkei Asia](https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-signs-bill-banning-chinese-autos-from-us-for-at-least-15-years)). AP's market report said the vehicle bill was signed early Thursday ([AP](https://www.inquirer.com/business/stock-markets-holiday-rates-inflation-jobs-20261231.html)), while its separate report on the bill said Wednesday ([AP via Nikkei Asia](https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-signs-bill-banning-chinese-autos-from-us-for-at-least-15-years)). A sponsor, Senator Bernie Moreno, said the vehicle law protects against unfair Chinese competition; critics cited in the same report said it could raise prices for US consumers. Chinese foreign ministry spokesperson Mao Ning said China \"firmly opposes and strongly deplores this\" and said the US had overstretched the concept of national security ([AP via Nikkei Asia](https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-signs-bill-banning-chinese-autos-from-us-for-at-least-15-years)).",
+            "why_it_matters": "US-China trade measures can affect Chinese demand and global chip supply chains, both relevant to Australian resources and technology stocks.",
+            "competing_views": [
+              {
+                "who": "Wu Xinbo, Fudan University",
+                "view": "China will first send an early warning, and more substantive responses will follow if the Trump administration starts to implement the law.",
+                "source": {
+                  "label": "AI Weekly, citing Bloomberg: China's planned response to chip law",
+                  "url": "https://aiweekly.co/alerts/china-plans-early-warning-response-to-us-chip-law-advisers-say",
+                  "claim_type": "forecast",
+                  "date": "2026-12-31"
+                }
               },
               {
-                "label": "Fox Business: US state minimum wage increases",
-                "url": "https://www.foxbusiness.com/economy/millions-americans-get-pay-bump-days-states-minimum-wage-increases-2027",
+                "who": "Zhou Mi, Chinese Academy of International Trade and Economic Cooperation",
+                "view": "Zhou did not necessarily agree that rare earths are China's biggest lever or that they have to be held back until last.",
+                "source": {
+                  "label": "AI Weekly, citing Bloomberg: China's planned response to chip law",
+                  "url": "https://aiweekly.co/alerts/china-plans-early-warning-response-to-us-chip-law-advisers-say",
+                  "claim_type": "opinion",
+                  "date": "2026-12-31"
+                }
+              }
+            ],
+            "what_to_watch": "China's suspension of its October 2025 rare earth export controls is due to end on 10 January 2027 ([AI Weekly](https://aiweekly.co/alerts/china-plans-early-warning-response-to-us-chip-law-advisers-say)).",
+            "sources": [
+              {
+                "label": "AP: Markets dip, oil prices soar, Treasury yields rise",
+                "url": "https://www.inquirer.com/business/stock-markets-holiday-rates-inflation-jobs-20261231.html",
                 "claim_type": "reporting",
-                "date": "2026-12-30"
+                "date": "2026-12-31"
               },
               {
-                "label": "Trading Economics: Australian dollar",
-                "url": "https://tradingeconomics.com/australia/currency",
+                "label": "Nikkei Asia (AP): Trump signs Chinese vehicle ban",
+                "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-signs-bill-banning-chinese-autos-from-us-for-at-least-15-years",
+                "claim_type": "reporting",
+                "date": "2026-12-31"
+              },
+              {
+                "label": "AI Weekly, citing Bloomberg: China's planned response to chip law",
+                "url": "https://aiweekly.co/alerts/china-plans-early-warning-response-to-us-chip-law-advisers-say",
+                "claim_type": "reporting",
+                "date": "2026-12-31"
+              },
+              {
+                "label": "CBS News: chip law and Trump's position",
+                "url": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/",
+                "claim_type": "reporting",
+                "date": "2026-12-31"
+              }
+            ]
+          },
+          {
+            "id": "houthi-riyadh-tower-threat-0101",
+            "headline": "Houthis threaten Riyadh tower; Saudi-led coalition intercepts missile",
+            "takeaway": "The Saudi-led coalition said it intercepted a missile after the Houthis called for people to leave a Riyadh commercial tower.",
+            "tags": [
+              "Saudi Arabia",
+              "Yemen",
+              "oil"
+            ],
+            "new_since_last_issue": "New: the threat against a Riyadh commercial tower and a missile interception over Riyadh on Thursday.",
+            "what_happened": "The Houthis called for the evacuation of Al Majdoul, a 54-storey commercial tower in Riyadh, saying it was a legitimate target; the Saudi-led coalition later said it intercepted a Houthi ballistic missile fired toward the Riyadh area ([Geopolitiki](https://geopolitiki.com/military/houthis-threaten-riyadh-al-majdoul-tower-coalition-downs-missile/), [AFP via Gulf Times](https://www.gulf-times.com/article/741227/region/saudis-say-intercepted-missile-after-blast-heard-houthi-threat)). The coalition did not say whether the tower was the missile's target ([Geopolitiki](https://geopolitiki.com/military/houthis-threaten-riyadh-al-majdoul-tower-coalition-downs-missile/)). The Houthis said earlier attacks were in response to Saudi air strikes on petroleum facilities in Yemen; separately on Wednesday, coalition spokesman Turki Al-Malki said air defences destroyed two drones launched by the Houthis ([China Daily](https://www.chinadaily.com.cn/a/202612/31/WS6b35b912e4b03ebf851a5655.html)).",
+            "why_it_matters": "Attacks on Saudi Arabia, the largest Gulf oil exporter, add to oil supply risk alongside the Iran tensions.",
+            "what_to_watch": "Any attacks on Saudi energy or port facilities.",
+            "sources": [
+              {
+                "label": "Geopolitiki: Houthis threaten Riyadh tower; coalition downs missile",
+                "url": "https://geopolitiki.com/military/houthis-threaten-riyadh-al-majdoul-tower-coalition-downs-missile/",
+                "claim_type": "reporting",
+                "date": "2026-12-31"
+              },
+              {
+                "label": "China Daily: Saudi-Houthi tensions persist",
+                "url": "https://www.chinadaily.com.cn/a/202612/31/WS6b35b912e4b03ebf851a5655.html",
+                "claim_type": "reporting",
+                "date": "2026-12-31"
+              },
+              {
+                "label": "AFP via Gulf Times: Saudi coalition says it intercepted missile after Houthi threat",
+                "url": "https://www.gulf-times.com/article/741227/region/saudis-say-intercepted-missile-after-blast-heard-houthi-threat",
                 "claim_type": "reporting",
                 "date": "2026-12-31"
               }
@@ -2470,142 +961,135 @@
     "rates": {
       "rba": {
         "status": "available",
-        "summary": "RBA Rate Watch estimated a 76.34% chance of a hold, a 14.44% chance of a cut and a 9.22% chance of a rise at the 9 February 2027 meeting.",
-        "as_of": "31 Dec 2026, 2:42 pm AEDT",
+        "summary": "RBA Rate Watch's model, based on ASX interbank futures, estimated a 76.34% chance of a hold, a 14.44% chance of a cut and a 9.22% chance of a rise at the 9 February 2027 meeting.",
+        "as_of": "31 Dec 2026, 5:34 pm AEDT",
         "source": {
           "label": "RBA Rate Watch: February 2027 meeting",
           "url": "https://rbaratewatch.com/rba-meeting/february-2027/",
           "claim_type": "measurement",
           "date": "2026-12-31"
         },
-        "forecasts": []
+        "forecasts": [
+          {
+            "who": "NAB",
+            "view": "First cut in May 2027.",
+            "source": {
+              "label": "news.com.au (28 Dec 2026)",
+              "url": "https://www.news.com.au/finance/economy/interest-rates/aussie-households-face-tough-2027-as-economists-delay-interest-rate-cut-predictions/news-story/11c4c9e8a430ce56e1c8d6887f91bf80",
+              "claim_type": "forecast",
+              "date": "2026-12-28"
+            }
+          },
+          {
+            "who": "ANZ",
+            "view": "First cut in June 2027.",
+            "source": {
+              "label": "news.com.au (28 Dec 2026)",
+              "url": "https://www.news.com.au/finance/economy/interest-rates/aussie-households-face-tough-2027-as-economists-delay-interest-rate-cut-predictions/news-story/11c4c9e8a430ce56e1c8d6887f91bf80",
+              "claim_type": "forecast",
+              "date": "2026-12-28"
+            }
+          },
+          {
+            "who": "Westpac and Commonwealth Bank",
+            "view": "First cut in August 2027.",
+            "source": {
+              "label": "news.com.au (28 Dec 2026)",
+              "url": "https://www.news.com.au/finance/economy/interest-rates/aussie-households-face-tough-2027-as-economists-delay-interest-rate-cut-predictions/news-story/11c4c9e8a430ce56e1c8d6887f91bf80",
+              "claim_type": "forecast",
+              "date": "2026-12-28"
+            }
+          }
+        ]
       },
       "fed": {
         "status": "available",
-        "summary": "CME FedWatch priced an 85% chance of a Federal Reserve rate increase in January.",
-        "as_of": "31 Dec 2026",
+        "summary": "Frenzy Capital reported that Fed funds futures implied an 88% chance of a quarter-point rise at the 27 January 2027 FOMC meeting and a 12% chance of no change.",
+        "as_of": "31 Dec 2026, 3:38 pm ET",
         "source": {
-          "label": "Reuters via CNBC: markets on 31 December",
-          "url": "https://www.cnbc.com/2026/12/31/dollar-price-today-federal-reserve-forex.html",
-          "claim_type": "reporting",
+          "label": "Frenzy Capital: January 2027 FOMC probabilities (futures-implied)",
+          "url": "https://www.frenzycap.com/fedwatch/2027-01-27",
+          "claim_type": "measurement",
           "date": "2026-12-31"
-        },
-        "forecasts": []
+        }
       }
     },
     "calendar": [
       {
-        "when": "Thu 31 Dec, all day AEDT",
-        "event": "Germany's Xetra stock exchange closed",
-        "country": "EU",
-        "importance": "medium",
+        "when": "Fri 1 Jan, all day",
+        "event": "New Year's Day: ASX closed; US stock markets closed in the US session",
+        "country": "AU/US",
+        "importance": "high",
         "source": {
-          "label": "Deutsche Börse: Xetra trading calendar",
-          "url": "https://www.cashmarket.deutsche-boerse.com/cash-en/trading/trading-calendar-and-trading-hours",
-          "claim_type": "official_statement",
-          "date": "2026-12-31"
-        }
-      },
-      {
-        "when": "Thu 31 Dec, 11:30 pm AEDT",
-        "event": "London Stock Exchange early close: closing process begins",
-        "country": "UK",
-        "importance": "medium",
-        "source": {
-          "label": "London Stock Exchange: business days",
-          "url": "https://www.londonstockexchange.com/equities-trading/business-days",
-          "claim_type": "official_statement",
-          "date": "2026-12-31"
-        }
-      },
-      {
-        "when": "Fri 1 Jan, 12:30 am AEDT",
-        "event": "US initial jobless claims",
-        "country": "US",
-        "importance": "medium",
-        "prior": "181K",
-        "consensus": "185K",
-        "consensus_source": "Helious",
-        "source": {
-          "label": "Helious: US economic calendar",
-          "url": "https://helious.io/calendar",
-          "claim_type": "reporting",
-          "date": "2026-12-30"
-        }
-      },
-      {
-        "when": "Fri 1 Jan, 1:30 am AEDT",
-        "event": "NYSE opens for a normal session (31 December, US date)",
-        "country": "US",
-        "importance": "medium",
-        "source": {
-          "label": "NYSE: hours and calendars",
+          "label": "NYSE: holidays and trading hours",
           "url": "https://www.nyse.com/markets/hours-calendars",
-          "claim_type": "official_statement",
-          "date": "2026-12-31"
+          "claim_type": "official_statement"
         }
       },
       {
-        "when": "Fri 1 Jan, 2:00 am AEDT",
-        "event": "US Treasury 4-week and 8-week bill auctions",
+        "when": "Fri 1 Jan",
+        "event": "US 15% tariff on refined copper imports takes effect",
         "country": "US",
-        "importance": "low",
+        "importance": "high",
         "source": {
-          "label": "Helious: US economic calendar",
-          "url": "https://helious.io/calendar",
-          "claim_type": "reporting",
+          "label": "White House fact sheet: refined copper tariff",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+          "claim_type": "official_statement",
           "date": "2026-12-30"
         }
       },
       {
-        "when": "Fri 1 Jan, 2:30 am AEDT",
-        "event": "US EIA natural gas storage change",
-        "country": "US",
-        "importance": "low",
+        "when": "Fri 1 Jan",
+        "event": "US law restricting China's access to advanced chips takes effect",
+        "country": "US/CN",
+        "importance": "medium",
         "source": {
-          "label": "Helious: US economic calendar",
-          "url": "https://helious.io/calendar",
+          "label": "AP: Markets dip, oil prices soar, Treasury yields rise",
+          "url": "https://www.inquirer.com/business/stock-markets-holiday-rates-inflation-jobs-20261231.html",
           "claim_type": "reporting",
-          "date": "2026-12-30"
-        }
-      },
-      {
-        "when": "Fri 1 Jan, 6:00 am AEDT",
-        "event": "US bond market early close recommended by SIFMA",
-        "country": "US",
-        "importance": "medium",
-        "source": {
-          "label": "SIFMA: holiday recommendations",
-          "url": "https://www.sifma.org/resources/general/holiday-schedule/",
-          "claim_type": "official_statement",
           "date": "2026-12-31"
         }
       },
       {
-        "when": "Fri 1 Jan, 8:00 am AEDT",
-        "event": "NYSE closes (31 December, US date)",
-        "country": "US",
-        "importance": "medium",
-        "source": {
-          "label": "NYSE: hours and calendars",
-          "url": "https://www.nyse.com/markets/hours-calendars",
-          "claim_type": "official_statement",
-          "date": "2026-12-31"
-        }
-      },
-      {
-        "when": "Fri 1 Jan, all day AEDT",
-        "event": "ASX closed for New Year's Day",
+        "when": "Mon 4 Jan, 9:00 am AEDT",
+        "event": "S&P Global Australia manufacturing PMI (December, final)",
         "country": "AU",
         "importance": "medium",
         "source": {
-          "label": "ASX notice 1245.26.10",
+          "label": "S&P Global: PMI release calendar",
+          "url": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates",
+          "claim_type": "official_statement"
+        }
+      },
+      {
+        "when": "Mon 4 Jan, 10:00 am AEDT",
+        "event": "ASX reopens",
+        "country": "AU",
+        "importance": "high",
+        "source": {
+          "label": "ASX: trading hours for Christmas and New Year",
           "url": "https://www.asxonline.com/content/asxonline/public/notices/2026/october/1245.26.10.html",
           "claim_type": "official_statement",
           "date": "2026-10-30"
         }
+      },
+      {
+        "when": "Mon 4 Jan, 12:45 pm AEDT",
+        "event": "China RatingDog/S&P Global manufacturing PMI (December)",
+        "country": "CN",
+        "importance": "high",
+        "prior": "51.6",
+        "consensus": "51.3",
+        "consensus_source": "Longbridge (28 Dec 2026)",
+        "source": {
+          "label": "Longbridge: China S&P Global manufacturing PMI",
+          "url": "https://longbridge.com/en/events/10000297",
+          "claim_type": "reporting",
+          "date": "2026-12-28"
+        }
       }
     ]
   },
+  "close": null,
   "disclaimer": "Information only, not financial advice. Prices are delayed and unofficial."
 }
